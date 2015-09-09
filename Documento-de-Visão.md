@@ -8,7 +8,7 @@ Introdução
 	O sistema tem por objetivo informatizar a escolha de fornecedores de produtos para um mercado. Esse sistema é capaz de gerar um pregão com produtos solicitados e permite que fornecedores cadastrados ofertem os valores que eles possuem para um ou mais produtos. Assim, o gerente do mercado pode escolher de quais fornecedores ele vai adquirir cada produto.
  
 Problema
-	Visão Geral
+	<h1>Visão Geral</h1>
 	Este projeto beneficiará o mercado através da informatização da escolha de fornecedores, tornando possível a escolha destes sem realizar uma pesquisa presencial, o que consome tempo, além de permitir a participação de fornecedores que antes o mercado não tinha acesso, como por exemplo, um geograficamente distante.
 
 	Descrição do Problema
