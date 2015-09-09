@@ -60,15 +60,15 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
 | Apresentação do Incremento do Software | Todos | 14/09/2015 | 14/09/2015 |
 
-# Recursos
+# 3. Recursos
 
-## Equipe
+## 3.1. Equipe
 A equipe de trabalho conta com quatro profissionais para o desenvolvimento:
 Iago Rodrigues
 Jonathan Rufino
 Lucas Mattioli
 Tiago Assunção
-## Finanças
+## 3.2. Finanças
 O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
 
 >ETA = CH x QE x MHD x DD <br><br>
@@ -84,10 +84,10 @@ Serão alocados quatro estudantes da Universidade de Brasília - Faculdade Gama 
 ETA = 10 x 4 x 3 x 90
 ETA = R$ 10800,00
 
-# Casos de Uso
+# 4. Casos de Uso
 Na Iteração 1: Concepção serão desenvolvidos os primeiros casos de uso do projeto, dentre eles:
 * UC01: Fazer Login
 * UC02: Autenticar Fornecedor
 
-# Critérios de Avaliação
+# 5. Critérios de Avaliação
 A iteração 1: Concepção tem como objetivo consolidar o escopo do projeto, descrever os requisitos, analisar as vontades do cliente e gerar uma base de conceitos sobre o contexto, possibilitando o desenvolvimento das fazes de elaboração e construção.
