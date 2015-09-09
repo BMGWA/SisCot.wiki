@@ -53,3 +53,17 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Produção da Apresentação dos Resultados | Tiago | 12/09/2015 | 12/09/2015 |
 | Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
 | Apresentação do Incremento do Software | Todos | 14/09/2015 | 14/09/2015 |
+
+# Recursos
+## Pessoal
+O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
+
+>ET = CH x QE x MHD x DD
+>> *Onde:
+>> ET = Esforço Total
+>> CH = Custo de uma hora de um Estudante
+>> QE = Quantidade de estudantes no projeto
+>> MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia
+>> DD = Dias de Desenvolvimento
+
+Serão alocados quatro estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto. 
