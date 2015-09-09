@@ -3,9 +3,9 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | :---: | :---: |
 | 08/09/2015 | 0.1 | Elaboração Inicial | Iago Rodrigues |
-| 09/09/2015 | 0.2 | descrever | Jonathan Rufino |
+| 09/09/2015 | 0.2 | Levantamento do Problema, Descrição dos Usuários, Definições & Termos & Abreviações  | Jonathan Rufino |
 
-Sumário
+***
 
 ## 1 Introdução
 
@@ -16,7 +16,9 @@ Este documento tem como objetivo definir a intenção estratégica do programa. 
 ### 1.2 Visão Geral da Solução
 
 O sistema tem por objetivo informatizar a escolha de fornecedores de produtos para um mercado. Esse sistema é capaz de gerar um pregão com produtos solicitados e permite que fornecedores cadastrados ofertem os valores que eles possuem para um ou mais produtos. Assim, o gerente do mercado pode escolher de quais fornecedores ele vai adquirir cada produto.
- 
+
+***
+
 ## 2 Problema
 
 ### 2.1 Visão Geral
@@ -29,35 +31,42 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 
 ### 2.3 Levantamento do Problema
 
-|O problema é|
-|Que afeta|
-|Cujo impacto é|
-|Uma solução bem sucedida seria|
+| | |
+| :---: | :--- |
+| O problema de | Procurar fornecedores de produtos de forma manual |
+| Que afeta | O gerente do mercado |
+| Cujo impacto é | Desperdício de tempo do gerente, e grande esforço |
+| Uma solução bem sucedida seria | Um sistema informatizado que permita que os fornecedores indiquem seus preços para os produtos que o gerente tem interesse em comprar |
 
+***
 
 ## 3 Descrição dos Usuários
 
-### 3.1 Usuários
-
 ### 3.2 Gerente
 
-É o responsável por montar o pregão com os produtos solicitados, escolher os fornecedores para cada produto e realizar a venda.
+É o responsável por montar o pregão, composto pelos produtos que deseja comprar. Possibilitando assim que os interessados em venderem aquele produto possam se manifestar.
 
 ### 3.3 Fornecedores
 
-São responsáveis por realizar ofertas nos pregões.
+São os vendedores de produtos. Capazes de fornecer ao mercado o produto desejado em grande quantidade.
+
+***
 
 ## 4 Stakeholders
 
 Stakeholders são as partes interessadas no projeto. Aqui temos a descrição dos mesmos bem como suas respectivas responsabilidades.
 
-|Nome|Descrição|Responsabilidade|
-|Equipe de Desenvolvimento | Estudantes da disciplina de Desenho de Software (DS) | Identificar os requisitos e desenvolver uma solução de software que atenda aos mesmos|
-|Professora/Orientadora | Professora da disciplina de Desenho de Software (DS) | Orientar a equipe e verificar e validar os artefatos e a solução gerada|
+| Nome | Descrição | Responsabilidade |
+| :---: | :---: | :---: |
+| Equipe de Desenvolvimento | Estudantes da disciplina de Desenho de Software (DS) | Identificar os requisitos e desenvolver uma solução de software que atenda aos mesmos |
+| Professora/Orientadora | Professora da disciplina de Desenho de Software (DS) | Orientar a equipe e verificar e validar os artefatos e a solução gerada |
+| Gerente do Mercado | Cliente da Equipe de Desenvolvimento | Prover informações do processo de escolha de fornecedor |
+
+***
 
 ## 5 Visão Geral do Produto
 
-A implementação do produto permitirá a realização de pregões via on-line, e assim escolher os melhores fornecedores para cada produto.
+A implementação do produto permitirá a realização de pregões on-line em tempo real, para que assim o gerente do mercado possa encontrar fornecedores, e obter os melhores preços para cada produto.
 
 ### 5.1 Perspectiva do Produto
 
@@ -65,8 +74,11 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 
 ### 5.2 Resumo das Capacidades do Sistema
 
+***
+
 ## 6 Features do Produto
 
+***
 ## 7 Requisitos Não-Funcionais
 
 ### 7.1 Usabilidade
@@ -80,5 +92,12 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 ### 7.5 Outros Requisitos
 
 ## 8 Definições, Termos e Abreviações
-	
+
+| Termo | Descrição |
+| :---: | :---: |
+| DSW | Disciplina de Desenho de Software |
+| SisCot | Sistema de Cotações |
+| Fornecedor | Empresa capaz de fornecer os produtos solicitados pelos mercado |
+| Gerente | Pessoa responsável pela aquisição dos produtos vendidos pelo mercado |
+| Pregão | Espécie de Leilão, onde quem oferta o menor valor ganha a disputa |
 
