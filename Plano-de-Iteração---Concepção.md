@@ -39,18 +39,18 @@ Na concepção do projeto serão abordados alguns pontos, dentre eles:
 ### 2.2. Tabela de Representação das Atividades
 A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: Concepção, bem como suas respectivas datas de início e término e seus responsáveis.
 
-| Atividade | Responsável | Início | Término |
-|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| Reunião para escolha do escopo | Todos | 25/08/2015 | 25/08/2015 |
-| Início do Projeto | Todos | 05/09/2015 | 05/09/2015 |
-| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 |
-| Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 |
-| Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 |
+| Atividade | Responsável | Início | Término | Status |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|:---:|
+| Reunião para escolha do escopo | Todos | 25/08/2015 | 25/08/2015 | 100% |
+| Início do Projeto | Todos | 05/09/2015 | 05/09/2015 | 100% |
+| Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 | 100% |
+| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 100% |
+| Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 | 100% |
 | Preparar Kanban | Tiago | 09/09/2015 | 09/09/2015 |
-| Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 |
-| Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 |
-| Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 |
-| Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 |
+| Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 | 100% |
+| Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
+| Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
+| Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
 | Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 |
 | Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 |
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
