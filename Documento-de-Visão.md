@@ -1,13 +1,3 @@
-Histórico de Revisão
-Data
-Versão
-Descrição
-Autor(es)
-08/09/15
-1.0
-Versão Inicial
-Iago Rodrigues
-
 
 Sumário
 
