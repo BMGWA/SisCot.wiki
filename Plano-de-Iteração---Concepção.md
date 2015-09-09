@@ -29,4 +29,4 @@ Na concepção do projeto serão abordados alguns pontos, dentre eles:
 ## 2.2. Tabela de Representação das Atividades
 A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:Concepção, bem como suas respectivas datas de início e término e seus responsáveis.
 
-|Atividade|Responsável|Data de Início| Data de Término|
+| Atividade | Responsável | Data de Início | Data de Término |
