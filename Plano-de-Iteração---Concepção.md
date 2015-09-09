@@ -30,3 +30,7 @@ Na concepção do projeto serão abordados alguns pontos, dentre eles:
 A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:Concepção, bem como suas respectivas datas de início e término e seus responsáveis.
 
 | Atividade | Responsável | Data de Início | Data de Término |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| Início do Projeto | Todos | 05/09/2015 | 05/09/2015 |
+| Definir Visão | Todos | 05/09/2015 | 09/09/2015 |
+|  |  |  |  |
