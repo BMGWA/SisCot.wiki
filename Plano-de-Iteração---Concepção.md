@@ -32,7 +32,15 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:C
 | Atividade | Responsável | Data de Início | Data de Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | Início do Projeto | Todos | 05/09/2015 | 05/09/2015 |
-| Definir Visão | Todos | 05/09/2015 | 09/09/2015 |
+| Definição da Visão | Iago | 05/09/2015 | 09/09/2015 |
+| Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 |
+| Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 |
+| Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
+| Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
+| Definição do Glossário |  |  |  |
+| Desenvolvimento do Modelo de Caso de Uso |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
