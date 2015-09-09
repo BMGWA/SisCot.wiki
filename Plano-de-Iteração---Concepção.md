@@ -58,12 +58,17 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 ## Pessoal
 O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
 
->ET = CH x QE x MHD x DD
->> *Onde:
->> ET = Esforço Total
->> CH = Custo de uma hora de um Estudante
->> QE = Quantidade de estudantes no projeto
->> MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia
->> DD = Dias de Desenvolvimento
+>ETA = CH x QE x MHD x DD <br><br>
+> <strong>Onde:</strong><br>
+> ET = Esforço Total Aproximado<br>
+> CH = Custo de uma hora de um Estudante<br>
+> QE = Quantidade de estudantes no projeto<br>
+> MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia<br>
+> DD = Dias de Desenvolvimento<br>
 
-Serão alocados quatro estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto. 
+Serão alocados quatro estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 90 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
+
+ETA = 10 x 4 x 3 x 90
+ETA = R$ 10800,00
+
+# Casos de Uso
