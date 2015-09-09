@@ -79,6 +79,7 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 ## 6 Features do Produto
 
 ***
+
 ## 7 Requisitos Não-Funcionais
 
 ### 7.1 Usabilidade
@@ -90,6 +91,8 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 ### 7.4 Portabilidade
 
 ### 7.5 Outros Requisitos
+
+***
 
 ## 8 Definições, Termos e Abreviações
 
