@@ -34,3 +34,5 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:C
 | Início do Projeto | Todos | 05/09/2015 | 05/09/2015 |
 | Definir Visão | Todos | 05/09/2015 | 09/09/2015 |
 |  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
