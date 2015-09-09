@@ -27,7 +27,7 @@ Na concepção do projeto serão abordados alguns pontos, dentre eles:
 * Pequeno incremento inicial de _software_
 
 ## 2.2. Tabela de Representação das Atividades
-A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:Concepção, bem como suas respectivas datas de início e término e seus responsáveis.
+A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: Concepção, bem como suas respectivas datas de início e término e seus responsáveis.
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
@@ -36,6 +36,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:C
 | Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 |
 | Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 |
 | Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 |
+| Preparar Kanban | Tiago | 09/09/2015 | 09/09/2015 |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
 | Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 |
 | Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 |
