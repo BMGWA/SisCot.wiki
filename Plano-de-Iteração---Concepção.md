@@ -95,3 +95,4 @@ Na Iteração 1: Concepção serão desenvolvidos os primeiros casos de uso do p
 
 # 5. Critérios de Avaliação
 A iteração 1: Concepção tem como objetivo consolidar o escopo do projeto, descrever os requisitos, analisar as vontades do cliente e gerar uma base de conceitos sobre o contexto, possibilitando o desenvolvimento das fazes de elaboração e construção.
+Sendo assim, esta iteração será aceita mediante aceitação dos requisitos por parte do cliente e da equipe de desenvolvimento e 90% de cobertura de testes aceitos no código.
