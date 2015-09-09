@@ -1,3 +1,9 @@
+## Histórico de Atualização
+| Data | Versão | Descrição | Responsável |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| 09/09/2015 | 1.0 | Criação do Documento | Tiago |
+| 09/09/2015 | 1.1 | Elaboração do planejamento | Tiago |
+
 # 1. Introdução
 Plano de Iteração 1 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de concepção.
 ## 1.1 Finalidade
@@ -55,7 +61,14 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Apresentação do Incremento do Software | Todos | 14/09/2015 | 14/09/2015 |
 
 # Recursos
-## Pessoal
+
+## Equipe
+A equipe de trabalho conta com quatro profissionais para o desenvolvimento:
+Iago Rodrigues
+Jonathan Rufino
+Lucas Mattioli
+Tiago Assunção
+## Finanças
 O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
 
 >ETA = CH x QE x MHD x DD <br><br>
@@ -72,3 +85,9 @@ ETA = 10 x 4 x 3 x 90
 ETA = R$ 10800,00
 
 # Casos de Uso
+Na Iteração 1: Concepção serão desenvolvidos os primeiros casos de uso do projeto, dentre eles:
+* UC01: Fazer Login
+* UC02: Autenticar Fornecedor
+
+# Critérios de Avaliação
+A iteração 1: Concepção tem como objetivo consolidar o escopo do projeto, descrever os requisitos, analisar as vontades do cliente e gerar uma base de conceitos sobre o contexto, possibilitando o desenvolvimento das fazes de elaboração e construção.
