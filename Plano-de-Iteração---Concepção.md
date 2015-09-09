@@ -16,4 +16,7 @@ Atividades executadas
 Datas de Início e Término
 Responsáveis
 #Plano
-Na concepção do projeto serão aborda
+Na concepção do projeto serão abordados alguns pontos, dentre eles:
+Escopo do Negócio
+Requisitos funcionais e não funcionais
+Pequeno incremento inicial de _software_
