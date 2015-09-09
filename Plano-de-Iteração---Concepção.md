@@ -31,16 +31,23 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:C
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| Reunião para escolha do escopo | Todos | 25/08/2015 | 25/08/2015 |
 | Início do Projeto | Todos | 05/09/2015 | 05/09/2015 |
-| Definição da Visão | Iago | 05/09/2015 | 09/09/2015 |
+| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 |
 | Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 |
 | Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
+| Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 |
+| Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 |
+| Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 |
+| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 |
+| Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
+| Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 |
+| Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 |
+| Preparar Ambiente de Desenvolvimento | Tiago | 10/09/2015 | 11/09/2015 |
+| Desenvolver Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
+| Desenvolver Casos de Testes | Iago | 10/09/2015 | 11/09/2015 |
+| Desenvolvimento do Incremento de Software | Lucas | 11/09/2015 | 13/09/2015 |
+| Produção da Apresentação dos Resultados | Tiago | 12/09/2015 | 12/09/2015 |
 | Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
-| Definição do Glossário |  |  |  |
-| Desenvolvimento do Modelo de Caso de Uso |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Apresentação do Incremento do Software | Todos | 14/09/2015 | 14/09/2015 |
