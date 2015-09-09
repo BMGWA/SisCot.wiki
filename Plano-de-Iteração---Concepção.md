@@ -51,12 +51,12 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
-| Desenvolvimento da Folha de Estilos | Lucas | 10/09/2015 | 11/09/2015 |
+| Desenvolvimento da Folha de Estilos | Iago | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 |
 | Preparar Ambiente de Desenvolvimento | Tiago | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 |
-| Desenvolvimento do Incremento de Software | Lucas | 11/09/2015 | 13/09/2015 |
+| Desenvolvimento do Incremento de Software | Jonathan | 11/09/2015 | 13/09/2015 |
 | Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Diagrama de Sequências | Jonathan | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 |
@@ -68,10 +68,9 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 # 3. Recursos
 
 ## 3.1. Equipe
-A equipe de trabalho conta com quatro profissionais para o desenvolvimento:
+A equipe de trabalho conta com três profissionais para o desenvolvimento:
 Iago Rodrigues
 Jonathan Rufino
-Lucas Mattioli
 Tiago Assunção
 ## 3.2. Finanças
 O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
@@ -84,9 +83,9 @@ O time estabeleceu uma fórmula para calcular o preço do projeto executado conf
 > MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia<br>
 > DD = Dias de Desenvolvimento<br>
 
-Serão alocados quatro estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 90 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
+Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 90 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
 
-ETA = 10 x 4 x 3 x 90
+ETA = 10 x 3 x 4 x 90
 ETA = R$ 10800,00
 
 # 4. Casos de Uso
