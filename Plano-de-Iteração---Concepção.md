@@ -10,6 +10,8 @@ Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
 Este Plano de Itereção foi escrito de acordo com as diretrizes e templates apresentados pelo RUP e estão descritos nas seguintes bibliotecas:
 * WThreex: http://www.wthreex.com/rup/
 * Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
+
+
 ## 1.5. Visão Geral
 Os pontos abordados neste documento serão os seguintes ao longo da fase de concepção:
 Atividades executadas
