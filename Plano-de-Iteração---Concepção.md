@@ -14,11 +14,14 @@ Este Plano de Itereção foi escrito de acordo com as diretrizes e templates apr
 
 ## 1.5. Visão Geral
 Os pontos abordados neste documento serão os seguintes ao longo da fase de concepção:
-Atividades executadas
-Datas de Início e Término
-Responsáveis
-# 2 Plano
+* Atividades executadas
+* Datas de Início e Término
+* Responsáveis
+
+***
+
+# 2. Plano
 Na concepção do projeto serão abordados alguns pontos, dentre eles:
-Escopo do Negócio
-Requisitos funcionais e não funcionais
-Pequeno incremento inicial de _software_
+* Escopo do Negócio
+* Requisitos funcionais e não funcionais
+* Pequeno incremento inicial de _software_
