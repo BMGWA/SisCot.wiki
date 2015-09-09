@@ -43,6 +43,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1:C
 | Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 |
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 |
+| Desenvolvimento da Folha de Estilos | Lucas | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 |
 | Preparar Ambiente de Desenvolvimento | Tiago | 10/09/2015 | 11/09/2015 |
 | Desenvolver Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
