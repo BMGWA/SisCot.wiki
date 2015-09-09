@@ -1,4 +1,4 @@
-# Wiki
+# SisCOT - Artefatos
 
 > [Documento de Visão](https://github.com/BMGWA/SisCot/wiki/Documento-de-Vis%C3%A3o)
 
