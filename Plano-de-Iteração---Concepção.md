@@ -1,4 +1,4 @@
-## Histórico de Atualização
+### Histórico de Atualização
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
