@@ -74,27 +74,19 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 
 ### 5.2 Resumo das Capacidades do Sistema
 
-***
+* Cadastro de Fornecedores: Permite o cadastro de vários fornecedores, para que estes possam ofertar seus produtos para o mercado.
 
-## 6 Features do Produto
+* Cadasto de Produtos: Diz respeito ao cadastro dos produtos que o mercado deseja comprar. De tal forma que cada cada fornecedor pode ofertar valores individualmente entre tais produtos.
 
-***
+* Realização de Pregões: Se refere à aberta de uma espécie de leilão. Onde os diversos produtos desejados pelo mercado são listados, e através de lances sucessivos os fornecedores informam o menor valor que estão dispostos a vender tal produto. Ao final do pregão cada produto poderá ter um vencedor diferente. 
 
-## 7 Requisitos Não-Funcionais
+* Pedido de Produtos: Com o encerramento do pregão, e os fornecedores definidos, o gerente do mercado poderá solicitar a compra dos produtos, informando quais produtos necessita e a sua quantidade.
 
-### 7.1 Usabilidade
-
-### 7.2 Desempenho
-
-### 7.3 Confiança
-
-### 7.4 Portabilidade
-
-### 7.5 Outros Requisitos
+* Relatório de Pregões: Ao final do pregão um relatório com todos os lances e os produtos presentes será gerado, para que o gerente possa fazer um acompanhamento das ofertas posteriormente.
 
 ***
 
-## 8 Definições, Termos e Abreviações
+## 7 Definições, Termos e Abreviações
 
 | Termo | Descrição |
 | :---: | :---: |
