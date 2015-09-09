@@ -1,4 +1,4 @@
-### SisCot!
+# SisCot!
 
 ### Equipe
 
