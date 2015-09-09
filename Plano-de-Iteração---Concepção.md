@@ -3,4 +3,17 @@ Plano de Iteração para apresentar as etapas em ordem cronológica do desenvolv
 ## 1.1 Finalidade
 Tem como finalidade deixar transparente para todos os interessados quais são as etapas de desenvolvimento na fase de concepção do projeto.
 ## 1.2. Escopo
-Plano de Iteração da Concepção do projeto aplica-se ao projeto SisCot, no processo de entendimento do contexto até o momento em que o escopo é fechado. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - FGA como requisito parcial para obtenção curricular da disciplina de Desenho de Software.
+Plano de Iteração da Concepção do projeto aplica-se ao projeto SisCot, no processo de entendimento do contexto até o momento em que o escopo é fechado. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
+## 1.3. Definições, Acrônimos e Abreviações
+Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
+## 1.4. Referências
+Este Plano de Itereção foi escrito de acordo com as diretrizes e templates apresentados pelo RUP e estão descritos nas seguintes bibliotecas:
+* WThreex: http://www.wthreex.com/rup/
+* Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
+## Visão Geral
+Os pontos abordados neste documento serão os seguintes ao longo da fase de concepção:
+Atividades executadas
+Datas de Início e Término
+Responsáveis
+#Plano
+Na concepção do projeto serão aborda
