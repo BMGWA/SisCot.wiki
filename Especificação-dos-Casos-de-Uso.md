@@ -10,4 +10,6 @@
 
 ###Casos de Uso
 >[Cadastrar Produto] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Produtos)<br>
+>[Consultar Produto] (https://github.com/BMGWA/SisCot/wiki/Consultar-Produto)<br>
 >[Alterar Produto] (https://github.com/BMGWA/SisCot/wiki/Alterar-Produto)<br>
+>[Excluir Produto] (https://github.com/BMGWA/SisCot/wiki/Excluir-Produto)<br>
