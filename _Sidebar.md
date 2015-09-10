@@ -9,7 +9,8 @@
 > [Regras de Negócio](https://github.com/BMGWA/SisCot/wiki/Regras-de-Neg%C3%B3cio)<br>
 > [Diagrama de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)<br>
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Dom%C3%ADnio)<br>
-> [Iterações](https://github.com/BMGWA/SisCot/wiki/Itera%C3%A7%C3%B5es)
+> [Iterações](https://github.com/BMGWA/SisCot/wiki/Itera%C3%A7%C3%B5es)<br>
+
 ### Implementação
 
 > [Diagrama de Classe](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Classe)<br>
