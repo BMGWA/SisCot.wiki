@@ -49,3 +49,5 @@ O projeto de desenvolvimento será cancelado nas seguintes situações:
 * Greve por tempo indeterminado, culminando no cancelamento do presente semestre
 * Desistência de dois ou mais membros da equipe de desenvolvimento
 * Cancelamento do trabalho pelo docente por motivos de força maior
+### 2.3 Produtos Liberados do Projeto
+Os produtos gerados pelo projeto estão especificados em [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
