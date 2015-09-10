@@ -108,7 +108,7 @@ Nosso projeto tem uma duração total entre o dia que foi iniciado e o dia da su
 Dessa forma, separamos em várias iterações de sete dias cada até o término do Projeto.<br>
 
 |Iteração|Data de Início | Data de Término|
-|---|---|---|
+|:---:|---|---|
 | 1 | 07/09/2015 | 13/09/2015 |
 | 2 | 14/09/2015 | 20/09/2015 |
 | 3 | 21/09/2015 | 27/09/2015 |
@@ -120,3 +120,10 @@ Dessa forma, separamos em várias iterações de sete dias cada até o término 
 | 9 | 07/11/2015 | 08/11/2015 |
 | 10 | 14/11/2015 | 15/11/2015 |
 | 11 | 21/11/2015 | 22/11/2015 |
+
+### 4.2.2. Objetivos das Iterações
+
+|Iteração|Casos de Uso|
+|:---:|---|
+| 1 | Manter Produtos|
+| 2 | Fazer Login |
