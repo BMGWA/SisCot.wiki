@@ -10,7 +10,6 @@
 > [Glossário](https://github.com/BMGWA/SisCot/wiki/Gloss%C3%A1rio)<br>
 > [Modelagem de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Modelo-de-Caso-de-Uso)<br>
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Dom%C3%ADnio)<br>
-> [Iterações](https://github.com/BMGWA/SisCot/wiki/Itera%C3%A7%C3%B5es)<br>
 > [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
 > [Plano de Desenvolvimento de Software](https://github.com/BMGWA/SisCot/wiki/Plano-de-Desenvolvimento-de-Software)
 
@@ -19,3 +18,7 @@
 > [Diagrama de Classe](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Classe)<br>
 > [Diagrama de Fluxo](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Fluxo)<br>
 > [Folha de Estilo](https://github.com/BMGWA/SisCot/wiki/Folha-de-Estilo)<br>
+
+### Iterações
+
+> [Iteração 1: Concepção](https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o---Concep%C3%A7%C3%A3o)
