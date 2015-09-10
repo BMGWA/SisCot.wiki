@@ -27,3 +27,25 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 * Fronteiras do Sistema
 
 ***
+
+## 2. Modelo de Caso de Uso
+O sistema tem interface com os seguintes atores:
+* Gerente
+* Fornecedor
+* Tempo*
+
+O sistema é responsável por fazer o pregão dos produtos solicitados aos fornecedores, automatizando o processo de verificação dos vencedores ao final do prazo estipulado pelo gerente.
+
+### 2.1. Especificação dos Casos de Uso
+UC01 - Efetuar Login
+UC02 - Aprovar Cadastro do Fornecedor
+UC03 - Solicitar Fornecimento de Produtos
+UC04 - Encerrar Solicitações de Produtos
+UC05 - Manter Produtos
+UC06 - Gerar Relatórios da Solicitação
+UC07 - Acompanhar Ofertas
+UC08 - Fazer Oferta de Fornecimento
+UC09 - Realizar Cadastro
+UC10 - Notificar Resultado de Solicitação de Produto
+
+### 2.2. Diagrama de Caso de Uso
