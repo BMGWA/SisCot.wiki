@@ -2,7 +2,8 @@
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
-| 09/09/2015 | 1.1 | Elaboração do planejamento | Tiago |[
+| 09/09/2015 | 1.1 | Definição dos Objetivos do Projeto | Tiago |
+| 10/09/2015 | 1.2 | Especificação das Capacidades Individuais | Tiago |
 ## 1. Introdução
 Plano de Desenvolvimento de Software reúne todas as informações necessárias ao gerenciamento do projeto. Ele inclui vários artefatos separados, desenvolvidos durante a Fase de Iniciação, e é mantido durante todo o projeto.
 
@@ -71,8 +72,8 @@ O projeto está ligado com algumas interfaces externas que influenciam no andame
 ### 3.3. Papéis e Responsabilidades
 | Integrante da Equipe | Papel(is) no AUP |
 |:---:|:---:|
-| Iago Rodrigues | Agile Modeler<br> Configuration Maneger <br> Reviewer<br> Tester <br>|
-| Jonathan Rufino | Agile Modeler<br> Deployer <br>Configuration Maneger <br> Reviewer<br>Tester <br>|
-| Milene Serrano | Interessada<br> |
-| Alex Lima | Dono do Produto <br>Interessado<br> |
-| Tiago Assunção | Agile DBA <br> Agile Modeler<br>  Developer<br> Project Manager<br> Reviewer<br> |
+| Iago Rodrigues, Engenheiro de Software Júnior | Agile Modeler<br> Configuration Maneger <br> Reviewer<br> Tester <br>|
+| Jonathan Rufino, Engenheiro de Software Júnior | Agile Modeler<br> Deployer <br>Configuration Maneger <br> Reviewer<br>Tester <br>|
+| Milene Serrano, Docente da UnB | Interessada<br> |
+| Alex Lima, Dono do Produto |Interessado<br> |
+| Tiago Assunção, Engenheiro de Software Júnior | Agile DBA <br> Agile Modeler<br>  Developer<br> Project Manager<br> Reviewer<br> |
