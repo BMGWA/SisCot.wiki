@@ -2,9 +2,7 @@
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
-| 09/09/2015 | 1.1 | Elaboração do planejamento | Tiago |
-| 09/09/2015 | 1.2 | Revisão | Jonathan Rufino |
-
+| 09/09/2015 | 1.1 | Elaboração do planejamento | Tiago |[
 ## 1. Introdução
 Plano de Desenvolvimento de Software reúne todas as informações necessárias ao gerenciamento do projeto. Ele inclui vários artefatos separados, desenvolvidos durante a Fase de Iniciação, e é mantido durante todo o projeto.
 
@@ -41,3 +39,13 @@ Processo de Gerenciamento - explica a programação e os custos estimados, defin
 Planos e Diretrizes Aplicáveis - fornecem uma visão geral do processo de desenvolvimento de software, incluindo métodos, ferramentas e técnicas a serem seguidas.
 
 ***
+
+## 2. Visão Geral do Projeto
+### 2.1 Finalidade, Escopo e Objetivos do Projeto
+O projeto tem por finalidade construir uma solução de software para automatizar o processo de pregões na compra de produtos de fornecedores por parte de qualquer comércio demandante de produtos. <br>
+Tem-se como objetivo facilitar o processo de negociação entre gerentes de mercado e fornecedores na compra e venda de produtos.
+### 2.2 Suposições e Restrições
+O projeto de desenvolvimento será cancelado nas seguintes situações:
+* Greve por tempo indeterminado, culminando no cancelamento do presente semestre
+* Desistência de dois ou mais membros da equipe de desenvolvimento
+* Cancelamento do trabalho pelo docente por motivos de força maior
