@@ -10,7 +10,7 @@
 
 ### 1. Descrição
 
-Este caso de uso permite ao gerente que encerre uma solicitação de produto pendente.
+Este caso de uso permite ao gerente que escolha a quantidade de cada produto que ele vai querer, e assim encerre a solicitação de fornecimento de produtos pendente.
 
 ### 2. Ator
 Gerente
