@@ -10,7 +10,7 @@
 
 ### 1. Descrição
 
-Este caso de uso permite ao usuário que cadastre um produto dentro do sistema, com seus respectivos atributos.
+Este caso de uso permite ao usuário que consulte um produto já cadastro no sistema, visualizando seus respectivos dados.
 
 ### 2. Ator
 Gerente
