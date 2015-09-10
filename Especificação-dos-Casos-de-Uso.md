@@ -14,3 +14,4 @@
 >[Alterar Produto] (https://github.com/BMGWA/SisCot/wiki/Alterar-Produto)<br>
 >[Excluir Produto] (https://github.com/BMGWA/SisCot/wiki/Excluir-Produto)<br>
 >[Aprovar Cadastro do Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Aprovar-Cadastro-do-Fornecedor)<br>
+>[Solicitar Fornecimento de Produtos] (https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos)<br>
