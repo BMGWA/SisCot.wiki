@@ -4,6 +4,7 @@
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
 | 09/09/2015 | 1.1 | Elaboração do planejamento | Tiago |
 | 09/09/2015 | 1.2 | Revisão | Jonathan Rufino |
+| 10/09/2015 | 1.2 | Update das Finanças | Tiago |
 
 ## 1. Introdução
 Plano de Iteração 1 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de concepção.
