@@ -10,9 +10,9 @@
 > [Glossário](https://github.com/BMGWA/SisCot/wiki/Gloss%C3%A1rio)<br>
 > [Modelagem de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Modelo-de-Caso-de-Uso)<br>
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Dom%C3%ADnio)<br>
-> [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
-> [Plano de Desenvolvimento de Software](https://github.com/BMGWA/SisCot/wiki/Plano-de-Desenvolvimento-de-Software)
-> [Especificação dos Casos de Uso] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)
+> [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)<br>
+> [Plano de Desenvolvimento de Software](https://github.com/BMGWA/SisCot/wiki/Plano-de-Desenvolvimento-de-Software)<br>
+> [Especificação dos Casos de Uso] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Uso)<br>
 
 ### Implementação
 
