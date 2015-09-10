@@ -17,3 +17,4 @@
 >[Solicitar Fornecimento de Produtos] (https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos)<br>
 >[Encerrar Solicitação de Produtos] (https://github.com/BMGWA/SisCot/wiki/Encerrar-Solicita%C3%A7%C3%A3o-de-Produtos)<br>
 >[Gerar Relatório da Solicitação] (https://github.com/BMGWA/SisCot/wiki/Gerar-Relat%C3%B3rio-da-Solicita%C3%A7%C3%A3o)<br>
+>[Acompanhar Ofertas] (https://github.com/BMGWA/SisCot/wiki/Acompanhar-Ofertas)<br>
