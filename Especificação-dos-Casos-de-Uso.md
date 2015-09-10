@@ -19,3 +19,4 @@
 >[Gerar Relatório da Solicitação] (https://github.com/BMGWA/SisCot/wiki/Gerar-Relat%C3%B3rio-da-Solicita%C3%A7%C3%A3o)<br>
 >[Acompanhar Ofertas] (https://github.com/BMGWA/SisCot/wiki/Acompanhar-Ofertas)<br>
 >[Fazer Oferta de Fornecimento] (https://github.com/BMGWA/SisCot/wiki/Fazer-Oferta-de-Fornecimento)<br>
+>[Realizar Cadastro] (https://github.com/BMGWA/SisCot/wiki/Realizar-Cadastro)<br>
