@@ -83,16 +83,3 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 * Pedido de Produtos: Com o encerramento do pregão, e os fornecedores definidos, o gerente do mercado poderá solicitar a compra dos produtos, informando quais produtos necessita e a sua quantidade.
 
 * Relatório de Pregões: Ao final do pregão um relatório com todos os lances e os produtos presentes será gerado, para que o gerente possa fazer um acompanhamento das ofertas posteriormente.
-
-***
-
-## 7. Definições, Termos e Abreviações
-
-| Termo | Descrição |
-| :---: | :---: |
-| DSW | Disciplina de Desenho de Software |
-| SisCot | Sistema de Cotações |
-| Fornecedor | Empresa capaz de fornecer os produtos solicitados pelos mercado |
-| Gerente | Pessoa responsável pela aquisição dos produtos vendidos pelo mercado |
-| Pregão | Espécie de Leilão, onde quem oferta o menor valor ganha a disputa |
-
