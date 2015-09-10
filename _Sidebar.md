@@ -12,6 +12,7 @@
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Dom%C3%ADnio)<br>
 > [Iterações](https://github.com/BMGWA/SisCot/wiki/Itera%C3%A7%C3%B5es)<br>
 > [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
+> [Plano de Desenvolvimento de Software](https://github.com/BMGWA/SisCot/wiki/Plano-de-Desenvolvimento-de-Software)
 
 ### Implementação
 
