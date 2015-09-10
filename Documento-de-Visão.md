@@ -40,21 +40,21 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 
 ***
 
-## 3. Descrição dos Usuários
+## 4. Descrição dos Usuários
 
-### 3.2. Gerente
+### 4.1. Gerente
 
 É o responsável por montar o pregão, composto pelos produtos que deseja comprar. Possibilitando assim que os interessados em venderem aquele produto possam se manifestar.
 
-### 3.3. Fornecedores
+### 4.2. Fornecedores
 
 São os vendedores de produtos. Capazes de fornecer ao mercado o produto desejado em grande quantidade.
 
-### 3.4 Ambiente do Usuário
+### 4.3. Ambiente do Usuário
 
 O sistema será suportado pelos sistemas operacionais Windows 7 ou superior e Ubuntu 14.04 ou superior. Também se faz necessario o acesso à Internet para acesso da ferramenta.
 
-### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
+### 4.4. Principais Necessidades dos Usuários ou dos Envolvidos
 
 | Necessidade | Problema | Prioridade | Solução Atual | Solução Proposta |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Definição de Prioridades
 
 ***
 
-## 4. Stakeholders
+## 5. Stakeholders
 
 Stakeholders são as partes interessadas no projeto. Aqui temos a descrição dos mesmos bem como suas respectivas responsabilidades.
 
@@ -82,15 +82,15 @@ Stakeholders são as partes interessadas no projeto. Aqui temos a descrição do
 
 ***
 
-## 5. Visão Geral do Produto
+## 6. Visão Geral do Produto
 
 A implementação do produto permitirá a realização de pregões on-line em tempo real, para que assim o gerente do mercado possa encontrar fornecedores, e obter os melhores preços para cada produto.
 
-### 5.1. Perspectiva do Produto
+### 6.1. Perspectiva do Produto
 
 A solução visa informatizar a atividade de escolha de fornecedores para um mercado, para diminuir o esforço do gerente do mercado, além de expandir as possiblidades de escolha de fornecedores.
 
-### 5.2. Resumo das Capacidades do Sistema
+### 6.2. Resumo das Capacidades do Sistema
 
 * Cadastro de Fornecedores: Permite o cadastro de vários fornecedores, para que estes possam ofertar seus produtos para o mercado.
 
@@ -101,3 +101,10 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 * Pedido de Produtos: Com o encerramento do pregão, e os fornecedores definidos, o gerente do mercado poderá solicitar a compra dos produtos, informando quais produtos necessita e a sua quantidade.
 
 * Relatório de Pregões: Ao final do pregão um relatório com todos os lances e os produtos presentes será gerado, para que o gerente possa fazer um acompanhamento das ofertas posteriormente.
+
+***
+
+## 7. Referências Bibliográficas
+
+[Artefato: Visão](http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm)
+[Documento de Visão - IBM Knowledge Center](http://www-01.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br)
