@@ -14,3 +14,26 @@ Este é um caso de uso onde o sistema, após ter sido encerrado a solicitação 
 
 ### 2. Ator
 Fornecedor
+
+***
+
+### 3. Pré-condições
+
+***
+
+### 4. Pós-condições
+
+***
+
+### 5. Fluxo de Eventos
+
+#### 5.1 Fluxo Principal
+
+#### 5.2 Fluxo Alternativo
+
+#### 5.3 Fluxo de Exceção
+
+***
+
+### 6. Regras de Negócio
+
