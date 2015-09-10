@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
+| 09/09/2015 | 1.0 | Descrição das fronteiras && Descrição dos Requisitos | Tiago |
 
 ## 1. Introdução
 Modelo de Caso de Uso para apresentar os casos de uso elicitados no projeto SisCot na fase de concepção.
@@ -37,16 +38,16 @@ O sistema tem interface com os seguintes atores:
 O sistema é responsável por fazer o pregão dos produtos solicitados aos fornecedores, automatizando o processo de verificação dos vencedores ao final do prazo estipulado pelo gerente.
 
 ### 2.1. Especificação dos Casos de Uso
-UC01 - Efetuar Login
-UC02 - Aprovar Cadastro do Fornecedor
-UC03 - Solicitar Fornecimento de Produtos
-UC04 - Encerrar Solicitações de Produtos
-UC05 - Manter Produtos
-UC06 - Gerar Relatórios da Solicitação
-UC07 - Acompanhar Ofertas
-UC08 - Fazer Oferta de Fornecimento
-UC09 - Realizar Cadastro
-UC10 - Notificar Resultado de Solicitação de Produto
+UC01 - Efetuar Login <br>
+UC02 - Aprovar Cadastro do Fornecedor<br>
+UC03 - Solicitar Fornecimento de Produtos<br>
+UC04 - Encerrar Solicitações de Produtos<br>
+UC05 - Manter Produtos<br>
+UC06 - Gerar Relatórios da Solicitação<br>
+UC07 - Acompanhar Ofertas<br>
+UC08 - Fazer Oferta de Fornecimento<br>
+UC09 - Realizar Cadastro<br>
+UC10 - Notificar Resultado de Solicitação de Produto<br>
 
 ### 2.2. Diagrama de Caso de Uso
 [Diagrama](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)
