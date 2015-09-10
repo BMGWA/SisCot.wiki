@@ -77,3 +77,21 @@ O projeto está ligado com algumas interfaces externas que influenciam no andame
 | Milene Serrano, Docente da UnB | Interessada<br> |
 | Alex Lima, Dono do Produto |Interessado<br> |
 | Tiago Assunção, Engenheiro de Software Júnior | Agile DBA <br> Agile Modeler<br>  Developer<br> Project Manager<br> Reviewer<br> |
+
+## 4. Processo de Gerenciamento
+### 4.1 Estimativas do Projeto
+
+O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
+
+>ETA = CH x QE x MHD x DD <br><br>
+> <strong>Onde:</strong><br>
+> ET = Esforço Total Aproximado<br>
+> CH = Custo de uma hora de um Estudante<br>
+> QE = Quantidade de estudantes no projeto<br>
+> MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia<br>
+> DD = Dias de Desenvolvimento<br>
+
+Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 90 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
+
+ETA = 10 x 3 x 4 x 90
+ETA = R$ 10800,00
