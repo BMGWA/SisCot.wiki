@@ -45,19 +45,19 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Reunião para escolha do escopo | Todos | 25/08/2015 | 25/08/2015 | 100% |
 | Início do Projeto | Todos | 05/09/2015 | 05/09/2015 | 100% |
 | Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 | 100% |
-| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 100% |
+| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 50% |
 | Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 | 100% |
 | Preparar Kanban | Tiago | 09/09/2015 | 09/09/2015 | 100% | 
 | Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 | 100% |
 | Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
 | Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
 | Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
-| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 |
+| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 50% |
 | Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 |
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
-| Desenvolvimento da Folha de Estilos | Iago | 10/09/2015 | 11/09/2015 |
+| Desenvolvimento da Folha de Estilos | Iago | 10/09/2015 | 11/09/2015 | 50% |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 | 100% |
 | Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 |
 | Preparar Ambiente de Desenvolvimento | Todos | 10/09/2015 | 11/09/2015 |
