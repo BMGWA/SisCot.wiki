@@ -134,8 +134,9 @@ Cada Iteração tem como objetivo gerar um incremento de software funcional para
 
 No nosso projeto temos três releases, separadas pelos marcos de entrega de software para os interessados.
 
+<br>
 |Release|Data de Finalização|Iterações|
-|:---:|---|
-| 1 | 09/10/2015 |1<br>2<br>3<br>4<br>|
-| 2 | 26/10/2015 |5<br>6<br>7<br>|
-| 3 | 23/11/2015|8<br>9<br>10<br>|
+|:---:|---|---|
+| 1 | 09/10/2015 |1<br>2<br>3<br>4|
+| 2 | 26/10/2015 |5<br>6<br>7|
+| 3 | 23/11/2015|8<br>9<br>10|
