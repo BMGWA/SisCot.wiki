@@ -6,7 +6,7 @@
 ## 1. Introdução
 Plano de Desenvolvimento de Software reúne todas as informações necessárias ao gerenciamento do projeto. Ele inclui vários artefatos separados, desenvolvidos durante a Fase de Iniciação, e é mantido durante todo o projeto.
 
-### 1.1 Finalidade
+### 1.1. Finalidade
 A finalidade do Plano de Desenvolvimento de Software é reunir todas as informações necessárias ao controle do projeto. Ele descreve a abordagem dada ao desenvolvimento do software.
 
 O Plano de Desenvolvimento de Software é usado por estas pessoas:
@@ -44,12 +44,12 @@ Planos e Diretrizes Aplicáveis - fornecem uma visão geral do processo de desen
 ### 2.1 Finalidade, Escopo e Objetivos do Projeto
 O projeto tem por finalidade construir uma solução de software para automatizar o processo de pregões na compra de produtos de fornecedores por parte de qualquer comércio demandante de produtos. <br>
 Tem-se como objetivo facilitar o processo de negociação entre gerentes de mercado e fornecedores na compra e venda de produtos.
-### 2.2 Suposições e Restrições
+### 2.2. Suposições e Restrições
 O projeto de desenvolvimento será cancelado nas seguintes situações:
 * Greve por tempo indeterminado, culminando no cancelamento do presente semestre
 * Desistência de dois ou mais membros da equipe de desenvolvimento
 * Cancelamento do trabalho pelo docente por motivos de força maior
-### 2.3 Produtos Liberados do Projeto
+### 2.3. Produtos Liberados do Projeto
 Os produtos gerados pelo projeto estão especificados em [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
 
 
@@ -59,7 +59,7 @@ Os produtos gerados pelo projeto estão especificados em [Lista de Itens de Trab
 ### 3.1. Estrutura Organizacional
 
 A equipe de três integrantes citada no [Visão](https://github.com/BMGWA/SisCot/wiki/Documento-de-Vis%C3%A3o) adere o padrão de gerência horizontal, onde, todos assumem suas tarefas e seus compromissos sem a necessidade de um gerente propriamente dito para redigir os afazers a cada membro. As atividades são levantadas e cada membro assume uma por livre vontade, desde que seja feito o máximo para que todas estejam terminadas até o término do prazo estabelecido.
-### 3.3. Interfaces Externas
+### 3.2. Interfaces Externas
 O projeto está ligado com algumas interfaces externas que influenciam no andamento do projeto. Essas ligações podem ser vistas a seguir.
 
 
@@ -67,3 +67,5 @@ O projeto está ligado com algumas interfaces externas que influenciam no andame
 |:-------:|:------:|:------:|
 |Corpo Docente |Equipe de Desenvolvimento | O corpo docente da Universidade de Brasília está constantemente opinando e solucionando dúvidas, a fim de colaborar para a qualidade final do trabalho|
 | Estudantes da UnB | Equipe de Desenvolvimento | Dado que a equipe de desenvolvimento faz parte do corpo de alunos da UnB, estes sempre estão em contato, favorecendo a troca de ideias e opiniões sobre as soluções e problemas do projeto |
+
+### 3.3. Papéis e Responsabilidades
