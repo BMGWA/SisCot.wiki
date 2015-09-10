@@ -7,29 +7,29 @@
 
 ***
 
-## 1 Introdução
+## 1. Introdução
 
-### 1.1 Propósito
+### 1.1. Propósito
 
 Este documento tem como objetivo definir a intenção estratégica do programa. Descrevendo as necessidades de alto nível dos usuários, as principais partes interessadas, e as capacidades gerais do sistema necessários estes usuários.
 
-### 1.2 Visão Geral da Solução
+### 1.2. Visão Geral da Solução
 
 O sistema tem por objetivo informatizar a escolha de fornecedores de produtos para um mercado. Esse sistema é capaz de gerar um pregão com produtos solicitados e permite que fornecedores cadastrados ofertem os valores que eles possuem para um ou mais produtos. Assim, o gerente do mercado pode escolher de quais fornecedores ele vai adquirir cada produto.
 
 ***
 
-## 2 Problema
+## 2. Problema
 
-### 2.1 Visão Geral
+### 2.1. Visão Geral
 
 Este projeto beneficiará o mercado através da informatização da escolha de fornecedores, tornando possível a escolha destes sem realizar uma pesquisa presencial, o que consome tempo, além de permitir a participação de fornecedores que antes o mercado não tinha acesso, como por exemplo, um geograficamente distante.
 
-### 2.2 Descrição do Problema
+### 2.2. Descrição do Problema
 
 Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os melhores preços de cada produto que ele necessitava no mercado, isso consumia tempo e esforço do gerente. Além disso, dentro dessa pesquisa estaria apenas os fornecedores que ele tinha acesso.
 
-### 2.3 Levantamento do Problema
+### 2.3. Levantamento do Problema
 
 | | |
 | :---: | :--- |
@@ -40,19 +40,19 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 
 ***
 
-## 3 Descrição dos Usuários
+## 3. Descrição dos Usuários
 
-### 3.2 Gerente
+### 3.2. Gerente
 
 É o responsável por montar o pregão, composto pelos produtos que deseja comprar. Possibilitando assim que os interessados em venderem aquele produto possam se manifestar.
 
-### 3.3 Fornecedores
+### 3.3. Fornecedores
 
 São os vendedores de produtos. Capazes de fornecer ao mercado o produto desejado em grande quantidade.
 
 ***
 
-## 4 Stakeholders
+## 4. Stakeholders
 
 Stakeholders são as partes interessadas no projeto. Aqui temos a descrição dos mesmos bem como suas respectivas responsabilidades.
 
@@ -64,15 +64,15 @@ Stakeholders são as partes interessadas no projeto. Aqui temos a descrição do
 
 ***
 
-## 5 Visão Geral do Produto
+## 5. Visão Geral do Produto
 
 A implementação do produto permitirá a realização de pregões on-line em tempo real, para que assim o gerente do mercado possa encontrar fornecedores, e obter os melhores preços para cada produto.
 
-### 5.1 Perspectiva do Produto
+### 5.1. Perspectiva do Produto
 
 A solução visa informatizar a atividade de escolha de fornecedores para um mercado, para diminuir o esforço do gerente do mercado, além de expandir as possiblidades de escolha de fornecedores.
 
-### 5.2 Resumo das Capacidades do Sistema
+### 5.2. Resumo das Capacidades do Sistema
 
 * Cadastro de Fornecedores: Permite o cadastro de vários fornecedores, para que estes possam ofertar seus produtos para o mercado.
 
@@ -86,7 +86,7 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 
 ***
 
-## 7 Definições, Termos e Abreviações
+## 7. Definições, Termos e Abreviações
 
 | Termo | Descrição |
 | :---: | :---: |
