@@ -1,7 +1,7 @@
 ### Histórico de Revisão
 
 | Data | Versão | Descrição | Autor(es) |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | --- | :---: |
 | 08/09/2015 | 0.1 | Elaboração Inicial | Iago Rodrigues |
 | 09/09/2015 | 0.2 | Levantamento do Problema, Descrição dos Usuários, Definições & Termos & Abreviações  | Jonathan Rufino |
 
@@ -49,6 +49,24 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 ### 3.3. Fornecedores
 
 São os vendedores de produtos. Capazes de fornecer ao mercado o produto desejado em grande quantidade.
+
+### 3.4 Ambiente do Usuário
+
+O sistema será suportado pelos sistemas operacionais Windows 7 ou superior e Ubuntu 14.04 ou superior. Também se faz necessario o acesso à Internet para acesso da ferramenta.
+
+### 3.5 Principais Necessidades dos Usuários ou dos Envolvidos
+
+| Necessidade | Problema | Prioridade | Solução Atual | Solução Proposta |
+| --- | --- | --- | --- | --- |
+| Encontrar Fornecedores de Produtos para o mercado | Caso o gerente deseje adquirir novos produtos, ele precisa procurar por fornecedores que possuem tal produto | Baixa | Entrar em contato com o Sindicado dos Mercados para obter uma lista de possíveis fornecedores | Possibilitar que fornecedores se cadastram na plataforma SisCOT |
+| Obter o menor preço para um dado produto | O preços obtidos não são os menores possíveis | Alta | O gerente deve ligar e negociar com todos os possíveis fornecedores afim de obter o melhor preço | Uma espécie de pregão, onde cada fornecedor oferece seu preço, e os demais competidores podem refazer sua oferta baseada na oferta considerada mais baixa |
+| Manter um registro dos fornecedores, seus respectivos produtos e informações | A falta de um registro informatizado dificulta a obtenção de tais informações | Média | As informações relativas aos fornecedores são registradas em papel | Um banco de dados com tais registros, que pode ser acessado de forma facilitada, além permitir uma melhor manutenção dos dados |
+
+
+Definição de Prioridades
+> * **Alta:** Essencial ao sistema, sem este tipo de funcionalidade o sistema não atende às necessidades para as quais foi projetado.<br>
+> * **Média:** Não são essenciais ao sistema, mas causam uma grande melhoria na solução proposta.<br>
+> * **Baixa:** Funcionalidades que podem ser descartadas, não afetando negativamente a qualidade final do sistema, porém se presentes, afetam positivamente a qualidade final.
 
 ***
 
