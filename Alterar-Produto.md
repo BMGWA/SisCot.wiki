@@ -1,4 +1,4 @@
-##Especificação de Caso de Uso: Alterar Produtos
+##Especificação de Caso de Uso: Alterar Produto
 
 ###Histórico de Revisão
 
