@@ -1,4 +1,4 @@
-##Especificação de Caso de Uso: Cadastrar Produto
+##Especificação de Caso de Uso: Gerar Relatório da Solicitação
 
 ###Histórico de Revisão
 
