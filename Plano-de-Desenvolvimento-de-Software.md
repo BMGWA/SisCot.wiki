@@ -51,3 +51,10 @@ O projeto de desenvolvimento será cancelado nas seguintes situações:
 * Cancelamento do trabalho pelo docente por motivos de força maior
 ### 2.3 Produtos Liberados do Projeto
 Os produtos gerados pelo projeto estão especificados em [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)
+## 3. Organização do Projeto
+### 3.1. Estrutura Organizacional
+A equipe de três integrantes citada no [Visão](https://github.com/BMGWA/SisCot/wiki/Documento-de-Vis%C3%A3o) adere o padrão de gerência horizontal, onde, todos assumem suas tarefas e seus compromissos sem a necessidade de um gerente propriamente dito para redigir os afazers a cada membro. As atividades são levantadas e cada membro assume uma por livre vontade, desde que seja feito o máximo para que todas estejam terminadas até o término do prazo estabelecido.
+### 3.3. Interfaces Externas
+O projeto está ligado com algumas interfaces externas que influenciam no andamento do projeto. Essas ligações podem ser vistas a seguir.
+| Interfaces Externas|Interfaces Internas |
+|:-------:|:------:|
