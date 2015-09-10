@@ -123,7 +123,19 @@ Dessa forma, separamos em várias iterações de sete dias cada até o término 
 
 ### 4.2.2. Objetivos das Iterações
 
+Cada Iteração tem como objetivo gerar um incremento de software funcional para o cliente. Dessa maneira, nosso objetivo de cada iteração são casos de uso.
+
 |Iteração|Casos de Uso|
 |:---:|---|
 | 1 | Manter Produtos|
 | 2 | Fazer Login |
+
+### 4.2.3. Releases
+
+No nosso projeto temos três releases, separadas pelos marcos de entrega de software para os interessados.
+
+|Release|Data de Finalização|
+|:---:|---|
+| 1 | 09/10/2015 |
+| 2 | 26/10/2015 |
+| 3 | 23/11/2015|
