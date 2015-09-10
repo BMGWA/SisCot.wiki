@@ -49,3 +49,4 @@ UC09 - Realizar Cadastro
 UC10 - Notificar Resultado de Solicitação de Produto
 
 ### 2.2. Diagrama de Caso de Uso
+[Diagrama](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)
