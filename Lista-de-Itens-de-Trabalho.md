@@ -29,7 +29,7 @@ Os pontos abordados neste documento serão os seguintes ao longo do projeto:
 
 ***
 
-# Itens Gerados
+# 2. Itens Gerados
 Ao longo da iteração 1: Concepção, serão gerados alguns produtos de trabalho que são de extrema importância para o desenvolvimento do projeto. Seguem os artefatos que serão gerados:
 
 | Artefato | Descrição | Responsável |
