@@ -10,7 +10,7 @@
 
 ### 1. Descrição
 
-Este caso de uso permite ao gerente que ele visualize as requisições de cadastros do tipo Fornecedor, e aprove ou reprove os cadastros no sistema.
+Este caso de uso permite ao gerente que visualize as requisições de cadastros do tipo Fornecedor, e aprove ou reprove os cadastros no sistema.
 
 ### 2. Ator
 Gerente
