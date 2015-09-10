@@ -56,7 +56,7 @@ Os produtos gerados pelo projeto estão especificados em [Lista de Itens de Trab
 
 ## 3. Organização do Projeto
 
-
+Esta seção trás diretrizes sobre como nosso projeto foi organizado para desenvolver a solução de Software SisCot.
 ### 3.1. Estrutura Organizacional
 
 A equipe de três integrantes citada no [Visão](https://github.com/BMGWA/SisCot/wiki/Documento-de-Vis%C3%A3o) adere o padrão de gerência horizontal, onde, todos assumem suas tarefas e seus compromissos sem a necessidade de um gerente propriamente dito para redigir os afazers a cada membro. As atividades são levantadas e cada membro assume uma por livre vontade, desde que seja feito o máximo para que todas estejam terminadas até o término do prazo estabelecido.
@@ -79,7 +79,8 @@ O projeto está ligado com algumas interfaces externas que influenciam no andame
 | Tiago Assunção, Engenheiro de Software Júnior | Agile DBA <br> Agile Modeler<br>  Developer<br> Project Manager<br> Reviewer<br> |
 
 ## 4. Processo de Gerenciamento
-### 4.1 Estimativas do Projeto
+Essa seção traz diretrizes sobre como será gerenciado o projeto, trazendo características e estimativas.
+### 4.1. Estimativas do Projeto
 
 O time estabeleceu uma fórmula para calcular o preço do projeto executado conforme a seguir:
 
@@ -91,7 +92,30 @@ O time estabeleceu uma fórmula para calcular o preço do projeto executado conf
 > MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia<br>
 > DD = Dias de Desenvolvimento<br>
 
-Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 90 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
+Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 76 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
 
-ETA = 10 x 3 x 4 x 90
+ETA = 10 x 3 x 4 x 76
 ETA = R$ 10800,00
+
+## 4.2. Plano do Projeto
+### 4.2.1. Plano do Fase
+Nosso projeto tem uma duração total entre o dia que foi iniciado e o dia da sua última entrega:
+|Data de Início | Data de Término|
+|---|---|
+| 07/09/2015 | 23/11/2015 |
+
+Dessa forma, separamos em várias iterações de sete dias cada até o término do Projeto.
+
+|Iteração|Data de Início | Data de Término|
+|---|---|---|
+| 1 | 07/09/2015 | 13/09/2015 |
+| 2 | 14/09/2015 | 20/09/2015 |
+| 3 | 21/09/2015 | 27/09/2015 |
+| 4 | 03/10/2015 | 04/10/2015 |
+| 5 | 10/10/2015 | 11/10/2015 |
+| 6 | 17/10/2015 | 18/10/2015 |
+| 7 | 24/10/2015 | 25/10/2015 |
+| 8 | 31/10/2015 | 01/11/2015 |
+| 9 | 07/11/2015 | 08/11/2015 |
+| 10 | 14/11/2015 | 15/11/2015 |
+| 11 | 21/11/2015 | 22/11/2015 |
