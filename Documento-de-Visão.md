@@ -106,5 +106,5 @@ A solução visa informatizar a atividade de escolha de fornecedores para um mer
 
 ## 7. Referências Bibliográficas
 
-[Artefato: Visão](http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm)<br>
-[Documento de Visão - IBM Knowledge Center](http://www-01.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br)
+[http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm](http://www.wthreex.com/rup/webtmpl/templates/req/rup_vision.htm)<br>
+[http://www-01.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br](http://www-01.ibm.com/support/knowledgecenter/SSCP65_4.0.7/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html?lang=pt-br)
