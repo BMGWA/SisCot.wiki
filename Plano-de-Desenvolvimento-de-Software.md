@@ -63,5 +63,7 @@ A equipe de três integrantes citada no [Visão](https://github.com/BMGWA/SisCot
 O projeto está ligado com algumas interfaces externas que influenciam no andamento do projeto. Essas ligações podem ser vistas a seguir.
 
 
-| Interfaces Externas|Interfaces Internas |
-|:-------:|:------:|
+| Interfaces Externas|Interfaces Internas | Ligação |
+|:-------:|:------:|:------:|
+|Corpo Docente |Equipe de Desenvolvimento | O corpo docente da Universidade de Brasília está constantemente opinando e solucionando dúvidas, a fim de colaborar para a qualidade final do trabalho|
+| Estudantes da UnB | Equipe de Desenvolvimento | Dado que a equipe de desenvolvimento faz parte do corpo de alunos da UnB, estes sempre estão em contato, favorecendo a troca de ideias e opiniões sobre as soluções e problemas do projeto |
