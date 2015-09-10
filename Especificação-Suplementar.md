@@ -83,8 +83,13 @@ O sistema será desenvolvido utilizando a linguagem de programação Java, vers�
 O sistema utilizará o SGBD MySQL, versão 5.5.44, para a persistência de dados
 
 ***
+
 ## 7 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
 
+***
+
 ## 8 Interfaces
+
+***
 
 ## 9 Padrões Aplicáveis
