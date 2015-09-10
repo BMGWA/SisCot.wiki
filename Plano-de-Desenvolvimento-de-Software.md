@@ -94,17 +94,18 @@ O time estabeleceu uma fórmula para calcular o preço do projeto executado conf
 
 Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 76 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
 
-ETA = 10 x 3 x 4 x 76
+ETA = 10 x 3 x 4 x 76<br>
 ETA = R$ 10800,00
 
 ## 4.2. Plano do Projeto
 ### 4.2.1. Plano do Fase
 Nosso projeto tem uma duração total entre o dia que foi iniciado e o dia da sua última entrega:
+
 |Data de Início | Data de Término|
 |---|---|
 | 07/09/2015 | 23/11/2015 |
 
-Dessa forma, separamos em várias iterações de sete dias cada até o término do Projeto.
+Dessa forma, separamos em várias iterações de sete dias cada até o término do Projeto.<br>
 
 |Iteração|Data de Início | Data de Término|
 |---|---|---|
