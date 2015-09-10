@@ -2,7 +2,7 @@
 
 [Home](https://github.com/BMGWA/SisCot/wiki)
 
-> Projeto
+> ### Projeto
 
 >> [Documento de Visão](https://github.com/BMGWA/SisCot/wiki/Documento-de-Vis%C3%A3o)
 
@@ -16,7 +16,7 @@
 
 >> [Plano de Iteração 1: Concepção](https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o---Concep%C3%A7%C3%A3o)
 
-> Implementação
+> ### Implementação
 
 >> [Diagrama de Classe](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Classe)
 >> [Diagrama de Fluxo](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Fluxo)
