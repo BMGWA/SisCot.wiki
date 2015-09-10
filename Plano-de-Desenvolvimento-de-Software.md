@@ -69,3 +69,10 @@ O projeto está ligado com algumas interfaces externas que influenciam no andame
 | Estudantes da UnB | Equipe de Desenvolvimento | Dado que a equipe de desenvolvimento faz parte do corpo de alunos da UnB, estes sempre estão em contato, favorecendo a troca de ideias e opiniões sobre as soluções e problemas do projeto |
 
 ### 3.3. Papéis e Responsabilidades
+| Integrante da Equipe | Papel(is) no AUP |
+|:---:|:---:|
+| Iago Rodrigues | Agile Modeler<br> Configuration Maneger <br> Reviewer<br> Tester <br>|
+| Jonathan Rufino | Agile Modeler<br> Deployer <br>Configuration Maneger <br> Reviewer<br>Tester <br>|
+| Milene Serrano | Interessada<br> |
+| Alex Lima | Dono do Produto <br>Interessado<br> |
+| Tiago Assunção | Agile DBA <br> Agile Modeler<br>  Developer<br> Project Manager<br> Reviewer<br> |
