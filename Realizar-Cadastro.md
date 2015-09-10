@@ -13,4 +13,4 @@
 Este caso de uso permite ao fornecedor que realize seu cadastro no sistema.
 
 ### 2. Ator
-Gerente
+Fornecedor.
