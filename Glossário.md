@@ -6,7 +6,6 @@
 | 10/09/2015 | 1.2 | Adição de Definições, Acrônimos e Abreviações | Tiago |
 
 
-# Fazer essa introdução, todo o capitulo 1, iago:
 ## 1. Introdução
 
 Glossário contendo os conceitos, siglas, e finalidade de artefatos utilizados no projeto.
