@@ -32,7 +32,7 @@ Não se aplica.
 ### 5. Fluxo de Eventos
 
 #### 5.1 Fluxo Principal
->P1: O usuário seleciona a opção de consultar produtos.
+>P1: O usuário seleciona a opção de consultar produtos.<br>
 >P2: O sistema mostra uma lista com todos os produtos já registrados na aplicação, com seus respectivos atributos.
 
 #### 5.2 Fluxo Alternativo
