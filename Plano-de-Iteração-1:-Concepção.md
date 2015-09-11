@@ -89,7 +89,10 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 
 ## 4. Casos de Uso
 Na Iteração 1: Concepção serão desenvolvidos os primeiros casos de uso do projeto, dentre eles:
-* UC01: Manter Produto
+>UC01 - [Cadastrar Produto] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Produtos)<br>
+>UC02 - [Consultar Produto] (https://github.com/BMGWA/SisCot/wiki/Consultar-Produto)<br>
+>UC03 - [Alterar Produto] (https://github.com/BMGWA/SisCot/wiki/Alterar-Produto)<br>
+>UC04 - [Excluir Produto] (https://github.com/BMGWA/SisCot/wiki/Excluir-Produto)<br>
 
 
 ***
