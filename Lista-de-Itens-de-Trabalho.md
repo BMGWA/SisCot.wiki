@@ -50,5 +50,5 @@ Ao longo da iteração 1: Concepção, serão gerados alguns produtos de trabalh
 | Caderno de Arquitetura | Este artefato descreve o contexto para o desenvolvimento do software. Ele contém as decisões, o raciocínio, as suposições, as explicações e as implicações da formação da arquitetura. | Jonathan |
 | Modelo de Domínio | Modelo que representa as entidades do sistema, seus relacionamentos e atributos no nível de negócios. | Jonathan |
 | Diagrama de Sequência | Diagrama que representa o funcionamento do sistema de maneiro cronológica, indicando em qual momento uma dada atividade é executada | Jonathan |
-| Folha de Estilos | Representa uma série de características que os desenvolvedores vão seguir no momento de implementar o código, a fim de padronizar o estilo de codificação da equipe | iago |
+| Folha de Estilos | Representa uma série de características que os desenvolvedores vão seguir no momento de implementar o código, a fim de padronizar o estilo de codificação da equipe | Iago |
 
