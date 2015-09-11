@@ -52,6 +52,10 @@ O sistema é responsável por fazer o pregão dos produtos solicitados aos forne
 >UC11 - [Realizar Cadastro] (https://github.com/BMGWA/SisCot/wiki/Realizar-Cadastro)<br>
 >UC12 - [Notificar Resultado da Solicitação de Produto] (https://github.com/BMGWA/SisCot/wiki/Notificar-Resultado-da-Solicita%C3%A7%C3%A3o-de-Produto)<br>
 >UC13 - Efetuar Login
+>UC14 - [Cadastrar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Fornecedor)<br>
+>UC15 - [Consultar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Consultar-Fornecedor)<br>
+>UC16 - [Alterar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Alterar-Fornecedor)<br>
+>UC17 - [Excluir Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
 
 ### 2.2. Diagrama de Caso de Uso
 [Diagrama](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)
