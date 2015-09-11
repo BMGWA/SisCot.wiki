@@ -63,6 +63,8 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Stakeholders |  |
 | Produto |  |
 | Cotação |  |
+| Pedido |  |
+| Venda |  |
 | RUP | Rational Unified Process. É um processo de desenvolvimento de software criada pela Rational Software Corporation |
 | AUP |  |
 | Plano de Iteração 1: Concepção | Plano que descreve a primeira Iteração do projeto, que ocorrerá na concepção. Esta descreve as atividades executadas durante este período de tempo, suas datas de início e fim, seus responsáveis. Bem como seu esforço, produtos a serem gerados e critérios para a sua aceitação. | 
