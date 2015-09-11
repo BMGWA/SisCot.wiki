@@ -9,23 +9,25 @@
 # Fazer essa introdução, todo o capitulo 1, iago:
 ## 1. Introdução
 
-[A introdução do Glossário de Negócios deve fornecer uma visão geral de todo o documento. Apresente todas as informações de que o leitor pode precisar para entender o documento nesta seção. Este documento é usado para definir a terminologia específica do domínio de problema, explicando termos que podem não ser familiares para o leitor das descrições de casos de uso ou de outros documentos do projeto. Geralmente, este documento pode ser usado como um dicionário de dados informal, capturando definições de dados para que as descrições de casos de uso e outros documentos do projeto possam se concentrar no que o sistema deve fazer com as informações. Este documento deve ser salvo em um arquivo denominado Glossário de Negócios.]
+Glossário contendo os conceitos, siglas, e finalidade de artefatos utilizados no projeto.
 
 ### 1.1. Finalidade
 
-[Especifique a finalidade deste Glossário de Negócios.]
+O Glossário é um documento que busca explicar e definir os conceitos que não são de domínio do cliente ou dos desenvolvedores. São retratados neles os conceitos que serão utilizados amplamente no projeto, como outros documentos utilizados, conceitos do domínio do problema, siglas utilizadas, entre outros.
 
 ### 1.2. Escopo
 
-[Uma breve descrição do escopo deste Glossário de Negócios; o(s) Projeto(s) ao(s) qual(is) ele está associado e tudo o que é afetado ou influenciado por este documento.]
+Glossário do projeto aplica-se ao projeto SisCot, no processo de entendimento entre os conceitos utilizados no projeto para as partes interessadas. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
 
 ### 1.3. Referências
 
-[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Glossário de Negócios. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+Este glossário foi escrito de acordo com as diretrizes e templates apresentados pelo RUP e estão descritos nas seguintes bibliotecas:
+* WThreex: http://www.wthreex.com/rup/
+* Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
 
 ### 1.4. Visão Geral
 
-[Esta subseção deve descrever o conteúdo restante do Glossário de Negócios e explicar como o documento está organizado.]
+A seguir no documento, está uma lista dos termos utilizados ao longo do projeto, e ao seu lado a descrição dele.
 
 ## 2. Definições 
 Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações utilizadas neste projeto.
@@ -40,9 +42,9 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Pregão | Espécie de Leilão, onde quem oferta o menor valor ganha a disputa |
 | UC | Caso de Uso |
 | SGBD | Sistema de Gerenciamento de Banco de Dados |
-| Corpo Docente |  |
-| Artefatos |  |
-| Fase de Iniciação |  |
+| Corpo Docente | Conjunto de professores em uma instituição de ensino |
+| Artefatos | São os produtos gerados durante um projeto. Devem possuir um objetivo e valor de negócio |
+| Fase de Iniciação | Uma das fases do Processo Unificado (UP). É nela que são buscado o entendimento do problema, definido inicialmente o escopo do projeto, e detectado os requisitos essenciais do sistema |
 | Fase de Elaboração |  |
 | Fase de Construção |  |
 | Fase de Implantação |  |
