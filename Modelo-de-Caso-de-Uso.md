@@ -48,6 +48,18 @@ UC07 - Acompanhar Ofertas<br>
 UC08 - Fazer Oferta de Fornecimento<br>
 UC09 - Realizar Cadastro<br>
 UC10 - Notificar Resultado de Solicitação de Produto<br>
+UC01 - >[Cadastrar Produto] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Produtos)<br>
+UC01 - >[Consultar Produto] (https://github.com/BMGWA/SisCot/wiki/Consultar-Produto)<br>
+UC01 - >[Alterar Produto] (https://github.com/BMGWA/SisCot/wiki/Alterar-Produto)<br>
+UC01 - >[Excluir Produto] (https://github.com/BMGWA/SisCot/wiki/Excluir-Produto)<br>
+UC01 - >[Aprovar Cadastro do Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Aprovar-Cadastro-do-UC01 - Fornecedor)<br>
+UC01 - >[Solicitar Fornecimento de Produtos] (https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos)<br>
+UC01 - >[Encerrar Solicitação de Produtos] (https://github.com/BMGWA/SisCot/wiki/Encerrar-Solicita%C3%A7%C3%A3o-de-Produtos)<br>
+UC01 - >[Gerar Relatório da Solicitação] (https://github.com/BMGWA/SisCot/wiki/Gerar-Relat%C3%B3rio-da-Solicita%C3%A7%C3%A3o)<br>
+UC01 - >[Acompanhar Ofertas] (https://github.com/BMGWA/SisCot/wiki/Acompanhar-Ofertas)<br>
+UC01 - >[Fazer Oferta de Fornecimento] (https://github.com/BMGWA/SisCot/wiki/Fazer-Oferta-de-Fornecimento)<br>
+UC01 - >[Realizar Cadastro] (https://github.com/BMGWA/SisCot/wiki/Realizar-Cadastro)<br>
+UC01 - >[Notificar Resultado da Solicitação de Produto] (https://github.com/BMGWA/SisCot/wiki/Notificar-Resultado-da-Solicita%C3%A7%C3%A3o-de-Produto)<br>
 
 ### 2.2. Diagrama de Caso de Uso
 [Diagrama](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)
