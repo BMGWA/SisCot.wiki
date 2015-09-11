@@ -1,24 +1,34 @@
-Fazer, iago:
-1.                  Introdução
+### Histórico de Atualização
+| Data | Versão | Descrição | Responsável |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| 09/09/2015 | 1.0 | Criação do Documento | Iago |
+| 09/09/2015 | 1.1 | Definição de Definições, Acrônimos e Abreviações | Iago |
+| 10/09/2015 | 1.2 | Adição de Definições, Acrônimos e Abreviações | Tiago |
+
+
+# Fazer essa introdução, todo o capitulo 1, iago:
+## 1. Introdução
 
 [A introdução do Glossário de Negócios deve fornecer uma visão geral de todo o documento. Apresente todas as informações de que o leitor pode precisar para entender o documento nesta seção. Este documento é usado para definir a terminologia específica do domínio de problema, explicando termos que podem não ser familiares para o leitor das descrições de casos de uso ou de outros documentos do projeto. Geralmente, este documento pode ser usado como um dicionário de dados informal, capturando definições de dados para que as descrições de casos de uso e outros documentos do projeto possam se concentrar no que o sistema deve fazer com as informações. Este documento deve ser salvo em um arquivo denominado Glossário de Negócios.]
 
-1.1               Finalidade
+### 1.1. Finalidade
 
 [Especifique a finalidade deste Glossário de Negócios.]
 
-1.2               Escopo
+### 1.2. Escopo
 
 [Uma breve descrição do escopo deste Glossário de Negócios; o(s) Projeto(s) ao(s) qual(is) ele está associado e tudo o que é afetado ou influenciado por este documento.]
 
-1.3               Referências
+### 1.3. Referências
 
 [Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Glossário de Negócios. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]
 
-1.4               Visão Geral
+### 1.4. Visão Geral
 
 [Esta subseção deve descrever o conteúdo restante do Glossário de Negócios e explicar como o documento está organizado.]
 
+## 2. Definições 
+Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações utilizadas neste projeto.
 | Termo | Descrição |
 | --- | --- |
 | DSW | Disciplina de Desenho de Software |
