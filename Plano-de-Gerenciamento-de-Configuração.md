@@ -1,3 +1,10 @@
+### Histórico de Revisão
+
+| Data | Versão | Descrição | Autor(es) |
+| :---: | :---: | --- | :---: |
+| 10/09/2015 | 1.0 | Elaboração Inicial | Jonathan |
+
+
 ### 1. Estrutura
 
 A equipe do projeto definiu uma política de branchs para facilitar o controle do código, além de manter a qualidade do mesmo.
