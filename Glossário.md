@@ -43,6 +43,9 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Corpo Docente |  |
 | Artefatos |  |
 | Fase de Iniciação |  |
+| Fase de Elaboração |  |
+| Fase de Construção |  |
+| Fase de Implantação |  |
 |  WThreex |  |
 | Equipe de Desenvolvimento |  |
 | Agile Modeler |  |
@@ -73,7 +76,7 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Caso de Teste | Este artefato é a especificação de um conjunto de entradas de teste, condições de execução e resultados esperados, identificados com a finalidade de fazer a avaliação de algum aspecto particular de um cenário. | 
 | Plano do Projeto | Este artefato registra todas as informações necessárias para gerenciar o projeto. Sua principal parte consiste em um plano genérico, contendo as fases e os marcos do projeto. | 
 | Lista de Itens de Trabalho | Este artefato contém uma lista de todo trabalho agendado para ser feito dentro do projeto, bem como o trabalho proposto que pode afetar o produto neste ou em projetos futuros. Cada Item de trabalho pode conter referências a informações que sejam relevantes para realizar o trabalho descrito no item. | 
-| Caderno de Arquitetura | Este artefato descreve o contexto para o desenvolvimento do software. Ele contém as decisões, o raciocínio, as suposições, as explicações e as implicações da formação da arquitetura. | |
+| Caderno de Arquitetura | Este artefato descreve o contexto para o desenvolvimento do software. Ele contém as decisões, o raciocínio, as suposições, as explicações e as implicações da formação da arquitetura. |
 | Modelo de Domínio | Modelo que representa as entidades do sistema, seus relacionamentos e atributos no nível de negócios. | 
 | Diagrama de Sequência | Diagrama que representa o funcionamento do sistema de maneiro cronológica, indicando em qual momento uma dada atividade é executada |
 | Folha de Estilos | Representa uma série de características que os desenvolvedores vão seguir no momento de implementar o código, a fim de padronizar o estilo de codificação da equipe |
