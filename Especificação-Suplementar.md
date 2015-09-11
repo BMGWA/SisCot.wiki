@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 09/09/2015 | 0.1 | Criação do Documento | Jonathan Rufino |
+| 11/09/2015 | 1.0 | Restrições de Design, Padrões aplicáveis | Jonathan Rufino |
 
 ***
 
