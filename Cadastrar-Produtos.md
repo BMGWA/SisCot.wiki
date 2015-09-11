@@ -21,7 +21,7 @@ Gerente
 ***
 
 ### 3. Pré-condições
-O gerente deve estar logado na aplicação para poder ter os privilégios de conta de gerente para poder usar essa funcionalidade
+O usuário deverá estar logado na aplicação com uma conta do tipo "Gerente" para poder usar essa funcionalidade
 
 ***
 
