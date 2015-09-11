@@ -93,10 +93,10 @@ O time estabeleceu uma fórmula para calcular o preço do projeto executado conf
 > MHD = Média de horas utilizadas com o desenvolvimento do projeto em um dia<br>
 > DD = Dias de Desenvolvimento<br>
 
-Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média duas horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 76 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
+Serão alocados três estudantes da Universidade de Brasília - Faculdade Gama - FGA para o desenvolvimento do projeto, que trabalham em média 5 horas por dia durante uma semana. Estimasse que a hora de trabalho de um estudante da UnB custa 10 reais. O projeto tem uma duração de 76 dias. Sendo assim, é possível determinar o Esforço Total Aproximado:
 
-ETA = 10 x 3 x 4 x 76<br>
-ETA = R$ 10800,00
+ETA = 10 x 3 x 5 x 76<br>
+ETA = R$ 11400,00
 
 ## 4.2. Plano do Projeto
 ### 4.2.1. Plano do Fase
