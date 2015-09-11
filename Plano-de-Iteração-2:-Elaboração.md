@@ -44,32 +44,12 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 2: 
 | Encontrar e Detalhar os Requisitos | Todos | 14/09/2015 | 20/09/2015 | 0% |
 | Criar Casos de Teste | Iago | 14/09/2015 | 15/09/2015 | 100% |
 | Desenvolver Arquitetura | Tiago | 14/09/2015 | 15/09/2015 | 100% |
-| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 50% |
-| Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 | 100% |
-| Preparar Kanban | Tiago | 09/09/2015 | 09/09/2015 | 100% | 
-| Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 | 100% |
-| Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
-| Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
-| Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
-| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 50% |
-| Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 |
-| Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
-| Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 |
-| Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
-| Desenvolvimento da Folha de Estilos | Iago | 10/09/2015 | 11/09/2015 | 50% |
-| Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 | 100% |
-| Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 |
-| Preparar Ambiente de Desenvolvimento | Todos | 10/09/2015 | 11/09/2015 |
-| Desenvolvimento Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
-| Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 |
-| Desenvolvimento do Incremento de Software | Jonathan | 11/09/2015 | 13/09/2015 |
-| Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
-| Desenvolvimento do Diagrama de Sequências | Jonathan | 11/09/2015 | 13/09/2015 |
-| Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 |
-| Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
-| Produção da Apresentação dos Resultados | Tiago | 12/09/2015 | 12/09/2015 |
-| Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
-| Apresentação do Incremento do Software | Todos | 14/09/2015 | 14/09/2015 |
+| Desenvolver Incremento da Solução | Todos | 14/09/2015 | 15/09/2015 | 100% |
+| Planejamento da Iteração | Iago |14/09/2015 | 14/09/2015 | 100% |
+| Gerenciar Iteração | Tiago | 14/09/2015 | 20/09/2015 | 100% | 
+| Produção da Apresentação dos Resultados | Tiago | 19/09/2015 | 20/09/2015 | 100% |
+| Avaliação dos Resultados | Todos | 20/09/2015 | 20/09/2015 | 100% |
+| Apresentação do Incremento do Software | Todos | 21/09/2015 | 21/09/2015 | 100% |
 
 ***
 
