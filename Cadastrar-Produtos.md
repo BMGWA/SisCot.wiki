@@ -48,4 +48,6 @@ O Produto cadastrado deve estar registrado no sistema e acessível para os usuá
 
 #### 5.3 Fluxo de Exceção
 
+Não se aplica.
+
 ***
