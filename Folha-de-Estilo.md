@@ -1,3 +1,10 @@
+### Histórico de Atualização
+| Data | Versão | Descrição | Responsável |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| 09/09/2015 | 1.0 | Criação do Documento | Jonathan |
+| 09/09/2015 | 1.1 | Definição dos Estilos | Tiago |
+| 10/09/2015 | 1.2 | Revisão | Tiago |
+
 ### 1. Names
 
 - Every variable must have their names in english;
