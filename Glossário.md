@@ -83,3 +83,4 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Modelo de Domínio | Modelo que representa as entidades do sistema, seus relacionamentos e atributos no nível de negócios. | 
 | Diagrama de Sequência | Diagrama que representa o funcionamento do sistema de maneiro cronológica, indicando em qual momento uma dada atividade é executada |
 | Folha de Estilos | Representa uma série de características que os desenvolvedores vão seguir no momento de implementar o código, a fim de padronizar o estilo de codificação da equipe |
+| MVC | Model - View - Controller, padrão de projeto utilizado para desenvolvimento de aplicações Web |
