@@ -68,8 +68,7 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 
 ## 4. Casos de Uso
 Na Iteração 1: Concepção serão desenvolvidos os primeiros casos de uso do projeto, dentre eles:
-* UC01: Fazer Login
-* UC02: Autenticar Fornecedor
+>UC11 - [Realizar Cadastro] (https://github.com/BMGWA/SisCot/wiki/Realizar-Cadastro)<br>
 
 ***
 
