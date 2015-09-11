@@ -19,7 +19,7 @@
 > [Diagrama de Classe](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Classe)<br>
 > [Diagrama de Fluxo](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Fluxo)<br>
 > [Folha de Estilo](https://github.com/BMGWA/SisCot/wiki/Folha-de-Estilo)<br>
-> [Política de Branchs]()<br>
+> [Política de Branchs](https://github.com/BMGWA/SisCot/wiki/Pol%C3%ADtica-de-Branchs)<br>
 
 ### Iterações
 
