@@ -19,21 +19,27 @@ Gerente
 
 ### 3. Pré-condições
 
+ O usuário deverá estar logado na aplicação com uma conta do tipo "Gerente" para poder usar essa funcionalidade.
+
 ***
 
 ### 4. Pós-condições
+
+Não se aplica.
 
 ***
 
 ### 5. Fluxo de Eventos
 
 #### 5.1 Fluxo Principal
+>P1: O usuário seleciona a opção de consultar produtos.
+>P2: O sistema mostra uma lista com todos os produtos já registrados na aplicação, com seus respectivos atributos.
 
 #### 5.2 Fluxo Alternativo
+Não se aplica.
 
 #### 5.3 Fluxo de Exceção
+Não se aplica.
 
 ***
-
-### 6. Regras de Negócio
 
