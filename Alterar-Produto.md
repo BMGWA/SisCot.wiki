@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 10/09/2015 | 1.0 | Elaboração Inicial | Iago Rodrigues |
+| 10/09/2015 | 1.0 | Detalhamento da Especificação | Iago Rodrigues |
 
 ***
 
@@ -43,7 +44,7 @@ As alterações realizadas pelo usuário estão persistidas no sistema.
 >A1.1: No passo P6 do fluxo principal, se o sistema perceber que um dos campos está vazio, o sistema notifica o usuário que existe um campo vazio e que ele precisa preencher todos para que a alteração seja efetuada. O sistema não efetiva a alteração.
 
 ##### A2. Produto já existente
-A2.1: No passo P6 do fluxo principal, se o sistema perceber que o novo nome do produto já existe entre os produtos cadastrados, ele informa ao usuário que este produto já esta cadastrado e não efetiva a alteração.
+>A2.1: No passo P6 do fluxo principal, se o sistema perceber que o novo nome do produto já existe entre os produtos cadastrados, ele informa ao usuário que este produto já esta cadastrado e não efetiva a alteração.
 
 #### 5.3 Fluxo de Exceção
 Não se aplica.
