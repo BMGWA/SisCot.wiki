@@ -29,6 +29,8 @@
 
 ## 2. Definições 
 Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações utilizadas neste projeto.
+
+
 | Termo | Descrição |
 | --- | --- |
 | DSW | Disciplina de Desenho de Software |
