@@ -57,7 +57,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 | 50% |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
-| Desenvolvimento da Folha de Estilos | Iago | 10/09/2015 | 11/09/2015 | 50% |
+| Desenvolvimento da Folha de Estilos | Jonathan | 10/09/2015 | 11/09/2015 | 100% |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 | 100% |
 | Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 |
 | Preparar Ambiente de Desenvolvimento | Todos | 10/09/2015 | 11/09/2015 |
