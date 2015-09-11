@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 10/09/2015 | 1.0 | Elaboração Inicial | Iago Rodrigues |
+| 10/09/2015 | 1.0 | Detalhamento da Especificação | Iago Rodrigues |
 
 ***
 
