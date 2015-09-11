@@ -32,12 +32,13 @@ O Produto cadastrado deve estar registrado no sistema e acessível para os usuá
 ### 5. Fluxo de Eventos
 
 #### 5.1 Fluxo Principal
+>P1: O ator escolhe a opção de cadastrar produto.
+>P2: O sistema mostra uma página com os dados que devem ser preenchidos pelo ator para cadastrar o produto: Nome, Descrição e Categoria.
+>P3: O usuário preenche todos os dados corretamente e confirma o cadastro.
+>P4: O sistema faz uma validação dos dados. Se estiverem corretos, o sistema salva o produto cadastrado no banco de dados.
 
 #### 5.2 Fluxo Alternativo
 
 #### 5.3 Fluxo de Exceção
 
 ***
-
-### 6. Regras de Negócio
-
