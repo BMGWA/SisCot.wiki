@@ -82,7 +82,7 @@ class SchoolEnade {
 ````
 ***
 
-5) Spacing:
+### 5. Spacing:
 - It must be put a blank (' ') on the following cases:   
 
 1. Conditionals (after if and between the variables):
@@ -122,7 +122,7 @@ void schoolDepartmentRanking(int &referenceVariable)
 
 ***
 
-6) Line break
+### 6. Line break
 - There should not be an extra line break between a function declaration and the begining of the code:   
 
             if(quantityProduct == quantityStorage)
@@ -165,7 +165,7 @@ void schoolDepartmentRanking(int &referenceVariable)
 
 ***
 
-7) Comments:
+### 7. Comments:
 - Every function must have an explanatory comment block in english starting with ‘/*’ and ending with ‘*/’:   
 
             /* This function calculates the profit
@@ -176,7 +176,7 @@ void schoolDepartmentRanking(int &referenceVariable)
 
 ***
 
-8) Header:
+### 8. Header:
 - Every file must have a header containing one line with the name of the file and another with the purpose of the file:     
 
              /************************************************
