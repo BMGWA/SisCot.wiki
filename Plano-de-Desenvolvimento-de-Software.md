@@ -129,7 +129,11 @@ Cada Iteração tem como objetivo gerar um incremento de software funcional para
 |Iteração|Casos de Uso|
 |:---:|---|
 | 1 | Manter Produtos|
-| 2 | Fazer Login |
+| 2 |>UC14 - [Cadastrar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Fornecedor)<br>
+>UC15 - [Consultar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Consultar-Fornecedor)<br>
+>UC16 - [Alterar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Alterar-Fornecedor)<br>
+>UC17 - [Excluir Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>|
+
 
 ### 4.2.3. Releases
 
