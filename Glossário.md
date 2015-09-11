@@ -1,3 +1,24 @@
+Fazer, iago:
+1.                  Introdução
+
+[A introdução do Glossário de Negócios deve fornecer uma visão geral de todo o documento. Apresente todas as informações de que o leitor pode precisar para entender o documento nesta seção. Este documento é usado para definir a terminologia específica do domínio de problema, explicando termos que podem não ser familiares para o leitor das descrições de casos de uso ou de outros documentos do projeto. Geralmente, este documento pode ser usado como um dicionário de dados informal, capturando definições de dados para que as descrições de casos de uso e outros documentos do projeto possam se concentrar no que o sistema deve fazer com as informações. Este documento deve ser salvo em um arquivo denominado Glossário de Negócios.]
+
+1.1               Finalidade
+
+[Especifique a finalidade deste Glossário de Negócios.]
+
+1.2               Escopo
+
+[Uma breve descrição do escopo deste Glossário de Negócios; o(s) Projeto(s) ao(s) qual(is) ele está associado e tudo o que é afetado ou influenciado por este documento.]
+
+1.3               Referências
+
+[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Glossário de Negócios. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+
+1.4               Visão Geral
+
+[Esta subseção deve descrever o conteúdo restante do Glossário de Negócios e explicar como o documento está organizado.]
+
 | Termo | Descrição |
 | --- | --- |
 | DSW | Disciplina de Desenho de Software |
@@ -7,42 +28,26 @@
 | Pregão | Espécie de Leilão, onde quem oferta o menor valor ganha a disputa |
 | UC | Caso de Uso |
 | SGBD | Sistema de Gerenciamento de Banco de Dados |
-| Plano de Desenvolvimento de Software |  |
+| Corpo Docente |  |
 | Artefatos |  |
 | Fase de Iniciação |  |
-|  Plano de Iteração |  |
-| Documento de Visão |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+|  WThreex |  |
+| Equipe de Desenvolvimento |  |
+| Agile Modeler |  |
+| Configuration Maneger |  |
+| Reviewer |  |
+| Tester |  |
+| Deployer |  |
+| Interessado |  |
+| Dono do Produto |  |
+| Engenheiro de Software Júnior |  |
+| Agile DBA  |  |
+| Project Manager |  |
+| Stakeholders |  |
+| Produto |  |
+| Cotação |  |
+| RUP |  |
+| AUP |  |
 | Plano de Iteração 1: Concepção | Plano que descreve a primeira Iteração do projeto, que ocorrerá na concepção. Esta descreve as atividades executadas durante este período de tempo, suas datas de início e fim, seus responsáveis. Bem como seu esforço, produtos a serem gerados e critérios para a sua aceitação. | 
 | Cronograma | Meio utilizado pelo time para a organização interna da equipe do projeto, resposável por descrever as atividades executas em baixo nível, possibilitando uma interação do time quanto ao que tem para ser feito, que está sendo feito e o que temos para fazer. | 
 | Especificação de Casos de Uso | Descrição de cada Caso de Uso, como unidade funcional do sistema, identificado na elicitação de requisitos, onde consta o(s) altor(es) que interfaceiam consigo, as pré-condições e pós-condições, fluxos normais, fluxos alternativos, fluxos de exceções e a narrativa do que ocorre no sistema quando este ocorre. | 
