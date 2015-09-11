@@ -45,10 +45,10 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Corpo Docente | Conjunto de professores em uma instituição de ensino |
 | Artefatos | São os produtos gerados durante um projeto. Devem possuir um objetivo e valor de negócio |
 | Fase de Iniciação | Uma das fases do Processo Unificado (UP). É nela que são buscado o entendimento do problema, definido inicialmente o escopo do projeto, e detectado os requisitos essenciais do sistema |
-| Fase de Elaboração |  |
-| Fase de Construção |  |
-| Fase de Implantação |  |
-|  WThreex |  |
+| Fase de Elaboração | Uma das fases do Processo Unificado (UP). É nela que é complementado os requisitos levantados na fase de iniciação.|
+| Fase de Construção | Uma das fases do Processo Unificado (UP). O foco dessa fase é o desenvolvimento do software. |
+| Fase de Implantação | Uma das fases do Processo Unificado (UP). É nela que ocorre a entrega do software ao cliente |
+|  WThreex | Site onde é disponível as definições e templates dos conceitos e artefatos utilizados no RUP |
 | Equipe de Desenvolvimento |  |
 | Agile Modeler |  |
 | Configuration Maneger |  |
@@ -63,7 +63,7 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Stakeholders |  |
 | Produto |  |
 | Cotação |  |
-| RUP |  |
+| RUP | Rational Unified Process. É um processo de desenvolvimento de software criada pela Rational Software Corporation |
 | AUP |  |
 | Plano de Iteração 1: Concepção | Plano que descreve a primeira Iteração do projeto, que ocorrerá na concepção. Esta descreve as atividades executadas durante este período de tempo, suas datas de início e fim, seus responsáveis. Bem como seu esforço, produtos a serem gerados e critérios para a sua aceitação. | 
 | Cronograma | Meio utilizado pelo time para a organização interna da equipe do projeto, resposável por descrever as atividades executas em baixo nível, possibilitando uma interação do time quanto ao que tem para ser feito, que está sendo feito e o que temos para fazer. | 
