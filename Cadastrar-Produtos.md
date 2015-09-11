@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 10/09/2015 | 1.0 | Elaboração Inicial | Iago Rodrigues |
+| 10/09/2015 | 1.1 | Detalhamento da especificação | Iago Rodrigues |
 
 ***
 
@@ -38,6 +39,12 @@ O Produto cadastrado deve estar registrado no sistema e acessível para os usuá
 >P4: O sistema faz uma validação dos dados. Se estiverem corretos, o sistema salva o produto cadastrado no banco de dados.<br>
 
 #### 5.2 Fluxo Alternativo
+
+##### A1. Usuário deixou um dos atributos vazio
+>A1.1: No passo P4 do fluxo principal, se o sistema perceber que um dos campos está vazio, ele mostra uma mensagem informando ao usuário que existe um campo vazio e que ele precisa preencher todos para efetuar o cadastro e não efetiva o mesmo.
+
+##### A2. Produto já existente
+>A2.1: No passo P4 do fluxo principal, se o sistema perceber que o nome do produto já existe entre os produtos cadastrados, ele informa ao usuário que este produto já esta cadastrado e não registra o novo cadastro.
 
 #### 5.3 Fluxo de Exceção
 
