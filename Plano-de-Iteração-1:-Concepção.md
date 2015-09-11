@@ -64,7 +64,6 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Desenvolvimento Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento do Incremento de Software | Jonathan | 11/09/2015 | 13/09/2015 |
-| Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Diagrama de Sequências | Jonathan | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 |
 | Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
