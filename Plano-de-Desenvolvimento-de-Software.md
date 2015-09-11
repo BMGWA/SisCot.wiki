@@ -4,6 +4,7 @@
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
 | 09/09/2015 | 1.1 | Definição dos Objetivos do Projeto | Tiago |
 | 10/09/2015 | 1.2 | Especificação das Capacidades Individuais | Tiago |
+| 10/09/2015 | 1.3 | Organização e Planejamento do Projeto | Tiago |
 ## 1. Introdução
 Plano de Desenvolvimento de Software reúne todas as informações necessárias ao gerenciamento do projeto. Ele inclui vários artefatos separados, desenvolvidos durante a Fase de Iniciação, e é mantido durante todo o projeto.
 
