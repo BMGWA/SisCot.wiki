@@ -20,10 +20,12 @@ Gerente
 ***
 
 ### 3. Pré-condições
+O gerente deve estar logado na aplicação para poder ter os privilégios de conta de gerente para poder usar essa funcionalidade
 
 ***
 
 ### 4. Pós-condições
+O Produto cadastrado deve estar registrado no sistema e acessível para os usuários, de acordo com seus privilégios de conta.
 
 ***
 
