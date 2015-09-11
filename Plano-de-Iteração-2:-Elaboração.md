@@ -42,14 +42,14 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 2: 
 | Atividade | Responsável | Início | Término | Status |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|:---:|
 | Encontrar e Detalhar os Requisitos | Todos | 14/09/2015 | 20/09/2015 | 0% |
-| Criar Casos de Teste | Iago | 14/09/2015 | 15/09/2015 | 100% |
-| Desenvolver Arquitetura | Tiago | 14/09/2015 | 15/09/2015 | 100% |
-| Desenvolver Incremento da Solução | Todos | 14/09/2015 | 15/09/2015 | 100% |
-| Planejamento da Iteração | Iago |14/09/2015 | 14/09/2015 | 100% |
-| Gerenciar Iteração | Tiago | 14/09/2015 | 20/09/2015 | 100% | 
-| Produção da Apresentação dos Resultados | Tiago | 19/09/2015 | 20/09/2015 | 100% |
-| Avaliação dos Resultados | Todos | 20/09/2015 | 20/09/2015 | 100% |
-| Apresentação do Incremento do Software | Todos | 21/09/2015 | 21/09/2015 | 100% |
+| Criar Casos de Teste | Iago | 14/09/2015 | 15/09/2015 | 0% |
+| Desenvolver Arquitetura | Tiago | 14/09/2015 | 15/09/2015 | 0% |
+| Desenvolver Incremento da Solução | Todos | 14/09/2015 | 15/09/2015 | 0% |
+| Planejamento da Iteração | Iago |14/09/2015 | 14/09/2015 | 0% |
+| Gerenciar Iteração | Tiago | 14/09/2015 | 20/09/2015 | 0% | 
+| Produção da Apresentação dos Resultados | Tiago | 19/09/2015 | 20/09/2015 | 0% |
+| Avaliação dos Resultados | Todos | 20/09/2015 | 20/09/2015 | 0% |
+| Apresentação do Incremento do Software | Todos | 21/09/2015 | 21/09/2015 | 0% |
 
 ***
 
