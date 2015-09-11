@@ -52,7 +52,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Levantamento dos UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
 | Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
 | Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
-| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 50% |
+| Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
 | Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 | 50% |
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 | 50% |
