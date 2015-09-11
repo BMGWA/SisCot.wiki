@@ -84,12 +84,12 @@ O sistema utilizará o SGBD MySQL, versão 5.5.44, para a persistência de dados
 
 ***
 
-## 7 Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+## 7 Padrões Aplicáveis
 
-***
+O sistema será desenvolvido utilizando o padrão MVC, que é um padrão de projeto arquitetural onde as classes são divididas em 3 camadas:
 
-## 8 Interfaces
+> **Model:** é a camada que representa os seus dados, provendo meios de acesso (leitura e escrita) à esses dados. Tudo que diz respeito à escrita, validação e leitura dos dados está dentro da camada model, não necessariamente dentro do model em si, mas dentro da camada model.
 
-***
+> **View:** é na view que o sistema interage com o usuário. Tudo que ele ver (HTML / XML / RSS / CSV) deve ser gerado e exibido através dessa camada. A view, por sua vez, tem como responsabilidade manipular os dados para - e apenas para - exibição; exibir os dados.
 
-## 9 Padrões Aplicáveis
+> **Controller:** No controller é onde temos os métodos públicos que são chamados de actions, cada action é responsável por uma página do sistema. É a controller quem decide qual model usar; quais pedidos fazer para a model; qual combinação de views será usada para exibir os dados retornados pelo model.
