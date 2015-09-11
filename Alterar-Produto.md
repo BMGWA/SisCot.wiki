@@ -18,16 +18,24 @@ Gerente
 ***
 
 ### 3. Pré-condições
+ O usuário deverá estar logado na aplicação com uma conta do tipo "Gerente" para poder usar essa funcionalidade.
 
 ***
 
 ### 4. Pós-condições
+As alterações realizadas pelo usuário estão persistidas no sistema.
 
 ***
 
 ### 5. Fluxo de Eventos
 
 #### 5.1 Fluxo Principal
+>P1: O usuário seleciona a opção de alterar produto.
+>P2: O sistema mostra uma lista com os produtos já cadastrados no sistema.
+>P3: O usuário seleciona o produto que ele deseja alterar.
+>P4: O sistema mostra uma página com os atributos no estado atual do produto selecionado.
+>P5: O usuário altera um ou mais dados que ele deseja.
+>P6: O sistema faz uma validação dos novos dados. Se estiverem corretos, ele persiste as alterações no banco de dados.
 
 #### 5.2 Fluxo Alternativo
 
