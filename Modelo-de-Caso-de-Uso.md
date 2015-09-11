@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Tiago |
-| 09/09/2015 | 1.0 | Descrição das fronteiras && Descrição dos Requisitos | Tiago |
+| 09/09/2015 | 1.1 | Descrição das fronteiras && Descrição dos Requisitos | Tiago |
 
 ## 1. Introdução
 Modelo de Caso de Uso para apresentar os casos de uso elicitados no projeto SisCot na fase de concepção.
