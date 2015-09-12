@@ -55,14 +55,14 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
 | Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 | 50% |
 | Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
-| Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 | 50% |
+| Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 | 100% |
 | Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
 | Desenvolvimento da Folha de Estilos | Jonathan | 10/09/2015 | 11/09/2015 | 100% |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 | 100% |
 | Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 |
 | Preparar Ambiente de Desenvolvimento | Todos | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
-| Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 |
+| Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 | 50% |
 | Desenvolvimento do Incremento de Software | Jonathan | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Diagrama de Sequências | Jonathan | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 |
