@@ -49,7 +49,7 @@ A tabela a seguir, mostra as informações que cada produto possui:
 | Código | Número único de 5 dígitos | Sim |
 | Nome | String de até 100 caracteres | Sim |
 | Preço | Número não inteiro, sem restrição de tamanho | Sim |
-| Imagem | Arquivo em formato jpg, jpeg e png | Sim |
+| Fornecedor | String de até 100 caracteres | Sim |
 | Descrição | Texto de até 400 caracteres | Sim |
 
 ### 2.4. RN04 - Aprovar Cadastro de Fornecedor
