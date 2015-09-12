@@ -65,7 +65,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 | 50% |
 | Desenvolvimento do Incremento de Software | Jonathan | 11/09/2015 | 13/09/2015 |
 | Desenvolvimento do Diagrama de Sequências | Jonathan | 11/09/2015 | 13/09/2015 |
-| Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 |
+| Desenvolvimento do Contrato de Operações | Iago | 11/09/2015 | 13/09/2015 | 50% |
 | Plano de Desenvolvimento de Software| Tiago | 11/09/2015 | 13/09/2015 |
 | Produção da Apresentação dos Resultados | Tiago | 12/09/2015 | 12/09/2015 |
 | Avaliação dos Resultados | Todos | 13/09/2015 | 13/09/2015 |
