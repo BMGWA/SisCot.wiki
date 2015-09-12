@@ -29,13 +29,9 @@ A tabela a seguir, mostra as informações necessárias para que o cadastro de u
 | CNPJ | String de 14 dígitos | Sim |
 | Email | String de até 150 caracteres | Sim |
 | Senha | String de até 20 caracteres | Sim |
-| Confirmação de Senha | String de até 20 caracteres (deve ser igual a senha) | Sim |
 | DDD principal | Número de 2 dígitos | Sim |
 | Telefone principal | Número de 8 dígitos | Sim |
 | Endereço | String de até 150 caracteres | Sim |
-| Número | Número de até 3 dígitos | Sim |
-| Complemento | String de até 50 caracteres | Não |
-| Bairro | String de até 50 caracteres | Não |
 | Cidade | String de até 50 caracteres | Sim |
 | Estado | String de 2 caracteres |Sim |
 | CEP | Número de 8 dígitos | Sim |
