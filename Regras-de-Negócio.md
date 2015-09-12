@@ -26,7 +26,7 @@ A tabela a seguir, mostra as informações necessárias para que o cadastro de u
 | Campo | Fomato | Obrigatorieade |
 | --- | --- | :---: |
 | Nome completo | String de até 50 caracteres | Sim |
-| CNPJ | Número de 14 dígitos | Sim |
+| CNPJ | String de 14 dígitos | Sim |
 | Email | String de até 150 caracteres | Sim |
 | Senha | String de até 20 caracteres | Sim |
 | Confirmação de Senha | String de até 20 caracteres (deve ser igual a senha) | Sim |
