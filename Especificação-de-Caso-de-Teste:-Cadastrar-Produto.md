@@ -32,10 +32,10 @@
 ***
 
 ### TestCase 3 – Cadastrar produto com nome já existente na aplicação
->**Descrição**: Nesse caso de teste será testado se durante o cadastro, caso o usuário coloque no campo “nome” um nome de produto que já existe dentro da aplicação, o sistema não salve o cadastro e informe o usuário que aquele produto já existe.
->**Pré-condições**: Estar logado na aplicação com uma conta do tipo “Gerente”. Existir pelo menos um produto cadastrado para poder ser testado essa condição.
->**Pós-condições**: O sistema informa ao usuário que já existe um produto com aquele nome. O sistema não salva o cadastro.
->**Dados requeridos**: Nome do produto, Descrição do produto, Categoria.
+>**Descrição**: Nesse caso de teste será testado se durante o cadastro, caso o usuário coloque no campo “nome” um nome de produto que já existe dentro da aplicação, o sistema não salve o cadastro e informe o usuário que aquele produto já existe. <br>
+>**Pré-condições**: Estar logado na aplicação com uma conta do tipo “Gerente”. Existir pelo menos um produto cadastrado para poder ser testado essa condição.<br>
+>**Pós-condições**: O sistema informa ao usuário que já existe um produto com aquele nome. O sistema não salva o cadastro.<br>
+>**Dados requeridos**: Nome do produto, Descrição do produto, Categoria.<br>
 
 | Passo # | Ações do passo |Resultado esperado |
 | :--: | :--: | :--: |
