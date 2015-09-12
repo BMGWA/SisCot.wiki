@@ -20,9 +20,11 @@ O sistema tem por objetivo informatizar a escolha de fornecedores de produtos pa
 
 ***
 
-## 2. Problema
+## 2. Posicionamento
 
-### 2.1. Visão Geral
+### 2.1. Oportunidade de Negócio
+
+Os exercem um grande esforço buscando fornecedores para seus produtos, pois para isso é necessário entrar em contato com os mesmos e realizar diversas negociações, e em alguns casos deve-se voltar a falar com o mesmo fornecedor dado que uma proposta melhor foi realizada por um concorrente.
 
 Este projeto beneficiará o mercado através da informatização da escolha de fornecedores, tornando possível a escolha destes sem realizar uma pesquisa presencial, o que consome tempo, além de permitir a participação de fornecedores que antes o mercado não tinha acesso, como por exemplo, um geograficamente distante.
 
@@ -39,21 +41,41 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 | Cujo impacto é | Desperdício de tempo do gerente, e grande esforço |
 | Uma solução bem sucedida seria | Um sistema informatizado que permita que os fornecedores indiquem seus preços para os produtos que o gerente tem interesse em comprar |
 
+### 2.4 Sentença do Produto
+
+| Para | gerentes de mercado |
+| Que | necessitam obter os produtos mais baratos |
+| O | SisCOT |
+| Que | é uma aplicação Web |
+| Nosso produto | permite aos gerentes de mercados encontrarem fornecedores e obter o menor preço de compra para os produtos de seus mercados |
+
 ***
 
-## 4. Descrição dos Usuários
+## 4. Descrição dos Usuários e dos Stakeholders
 
-### 4.1. Gerente
+### 4.1. Resumo dos Usuários
+
+### 4.1.1. Gerente
 
 É o responsável por montar o pregão, composto pelos produtos que deseja comprar. Possibilitando assim que os interessados em venderem aquele produto possam se manifestar.
 
-### 4.2. Fornecedores
+### 4.1.2. Fornecedores
 
 São os vendedores de produtos. Capazes de fornecer ao mercado o produto desejado em grande quantidade.
 
-### 4.3. Ambiente do Usuário
+### 4.2. Ambiente do Usuário
 
-O sistema será suportado pelos sistemas operacionais Windows 7 ou superior e Ubuntu 14.04 ou superior. Também se faz necessario o acesso à Internet para acesso da ferramenta.
+A aplicação poderá ser utilizada por computadores com os sistemas operacionais Windows 7 ou superiores e Linux, além disso é necessária a utilização de um navegador web, e acesso à internet, os navegadores suportados são Google Chrome 45, e Mozilla Firefox 40.
+
+### 4.3 Stakeholders
+
+Stakeholders são as partes interessadas no projeto. Aqui temos a descrição dos mesmos bem como suas respectivas responsabilidades.
+
+| Nome | Descrição | Responsabilidade |
+| :---: | :---: | :---: |
+| Equipe de Desenvolvimento | Estudantes da disciplina de Desenho de Software (DS) | Identificar os requisitos e desenvolver uma solução de software que atenda aos mesmos |
+| Professora/Orientadora | Professora da disciplina de Desenho de Software (DS) | Orientar a equipe e verificar e validar os artefatos e a solução gerada |
+| Gerente do Mercado | Cliente da Equipe de Desenvolvimento | Prover informações do processo de escolha de fornecedor |
 
 ### 4.4. Principais Necessidades dos Usuários ou dos Envolvidos
 
@@ -68,18 +90,6 @@ Definição de Prioridades
 > * **Alta:** Essencial ao sistema, sem este tipo de funcionalidade o sistema não atende às necessidades para as quais foi projetado.<br>
 > * **Média:** Não são essenciais ao sistema, mas causam uma grande melhoria na solução proposta.<br>
 > * **Baixa:** Funcionalidades que podem ser descartadas, não afetando negativamente a qualidade final do sistema, porém se presentes, afetam positivamente a qualidade final.
-
-***
-
-## 5. Stakeholders
-
-Stakeholders são as partes interessadas no projeto. Aqui temos a descrição dos mesmos bem como suas respectivas responsabilidades.
-
-| Nome | Descrição | Responsabilidade |
-| :---: | :---: | :---: |
-| Equipe de Desenvolvimento | Estudantes da disciplina de Desenho de Software (DS) | Identificar os requisitos e desenvolver uma solução de software que atenda aos mesmos |
-| Professora/Orientadora | Professora da disciplina de Desenho de Software (DS) | Orientar a equipe e verificar e validar os artefatos e a solução gerada |
-| Gerente do Mercado | Cliente da Equipe de Desenvolvimento | Prover informações do processo de escolha de fornecedor |
 
 ***
 
