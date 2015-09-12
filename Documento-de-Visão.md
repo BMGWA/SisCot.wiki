@@ -42,7 +42,8 @@ Visto que o gerente do mercado deveria realizar uma pesquisa manual sobre os mel
 | Uma solução bem sucedida seria | Um sistema informatizado que permita que os fornecedores indiquem seus preços para os produtos que o gerente tem interesse em comprar |
 
 ### 2.4 Sentença do Produto
-
+| | | |
+| --- | --- | --- |
 | Para | gerentes de mercado |
 | Que | necessitam obter os produtos mais baratos |
 | O | SisCOT |
