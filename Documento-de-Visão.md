@@ -4,7 +4,9 @@
 | :---: | :---: | --- | :---: |
 | 08/09/2015 | 0.1 | Elaboração Inicial | Iago Rodrigues |
 | 09/09/2015 | 0.2 | Problema, Usuários, Stakeholders  | Jonathan Rufino |
-| 10/09/2015 | 1.0 | Visão Geral do Produto, Referências | Jonathan Rufino |
+| 10/09/2015 | 0.3 | Visão Geral do Produto, Referências | Jonathan Rufino |
+| 12/09/2015 | 1.0 | Sentença do Produto | Jonathan Rufino
+
 
 ***
 
