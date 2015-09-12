@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 11/09/2015 | 0.1 | Criação do Documento | Jonathan Rufino |
+| 11/09/2015 | 1.0 | Criação do Documento | Jonathan Rufino |
 
 ***
 
