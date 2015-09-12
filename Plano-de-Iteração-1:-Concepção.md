@@ -45,7 +45,7 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Reunião para escolha do escopo | Todos | 25/08/2015 | 25/08/2015 | 100% |
 | Início do Projeto | Todos | 05/09/2015 | 05/09/2015 | 100% |
 | Reunião de Fechamento do Escopo | Tiago | 08/09/2015 | 08/09/2015 | 100% |
-| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 50% |
+| Definição da Visão | Jonathan | 05/09/2015 | 09/09/2015 | 100% |
 | Planejamento da Iteração | Tiago | 09/09/2015 | 09/09/2015 | 100% |
 | Preparar Kanban | Tiago | 09/09/2015 | 09/09/2015 | 100% | 
 | Desenvolver Lista dos Itens de Trabalho | Tiago | 09/09/2015 | 09/09/2015 | 100% |
@@ -53,13 +53,13 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 1: 
 | Desenvolvimento do Modelo de Domínio | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
 | Elaboração do Diagrama de UC | Iago | 09/09/2015 | 09/09/2015 | 100% |
 | Especificação dos Requisitos Suplementares | Jonathan | 09/09/2015 | 10/09/2015 | 100% |
-| Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 | 50% |
-| Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 |
+| Especificação dos UC | Iago | 09/09/2015 | 10/09/2015 | 100% |
+| Reunião de Verificação com os Interessados | Tiago | 09/09/2015 | 09/09/2015 | 100% |
 | Definição do Glossário | Iago | 09/09/2015 | 10/09/2015 | 100% |
-| Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 |
+| Gerenciamento da Iteração | Tiago | 09/09/2015 | 13/09/2015 | 70% |
 | Desenvolvimento da Folha de Estilos | Jonathan | 10/09/2015 | 11/09/2015 | 100% |
 | Desenvolvimento do Modelo de UC | Tiago | 09/09/2015 | 10/09/2015 | 100% |
-| Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 |
+| Desenvolvimento das Regras de Negócio | Jonathan | 09/09/2015 | 10/09/2015 | 80% |
 | Preparar Ambiente de Desenvolvimento | Todos | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Caderno de Arquitetura | Jonathan | 10/09/2015 | 11/09/2015 |
 | Desenvolvimento Casos de Testes | Iago | 10/09/2015 | 11/09/2015 | 50% |
