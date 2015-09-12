@@ -60,7 +60,7 @@ O sistema é responsável por fazer o pregão dos produtos solicitados aos forne
 ### 2.2. Especificação dos Casos de Teste
 >CT1 - [ Cadastrar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Cadastrar-Produto)<br>
 >CT2 - [ Consultar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Consultar-Produto) <br>
->CT3 - [ Alterar Produto ]
+>CT3 - [ Alterar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Alterar-Produto)<br>
 >CT4 - [Excluir Produto ]
 
 ### 2.3. Diagrama de Caso de Uso
