@@ -48,24 +48,24 @@ Nessa tabela segue as descrições das Definições, Acrônimos e Abreviações 
 | Fase de Construção | Uma das fases do Processo Unificado (UP). O foco dessa fase é o desenvolvimento do software. |
 | Fase de Implantação | Uma das fases do Processo Unificado (UP). É nela que ocorre a entrega do software ao cliente |
 |  WThreex | Site onde é disponível as definições e templates dos conceitos e artefatos utilizados no RUP |
-| Equipe de Desenvolvimento |  |
-| Agile Modeler |  |
-| Configuration Maneger |  |
-| Reviewer |  |
-| Tester |  |
-| Deployer |  |
-| Interessado |  |
-| Dono do Produto |  |
-| Engenheiro de Software Júnior |  |
-| Agile DBA  |  |
-| Project Manager |  |
-| Stakeholders |  |
-| Produto |  |
-| Cotação |  |
-| Pedido |  |
-| Venda |  |
+| Equipe de Desenvolvimento | Equipe responsável pelo desenvolvimento do software. Estudantes da disciplina de Desenho de Software |
+| Agile Modeler | Pessoa que cria e evolui os modelos no projeto, de forma colaborativa |
+| Configuration Maneger | Pessoa responsável por prover uma infraestrutura e ambiente configurado para o time de desenvolvimento |
+| Reviewer | Pessoa responsável por revisar os produtos gerados e alguns em produção, e dar a opinião sobre eles |
+| Tester | Pessoa responsável por desenvolver os testes de software |
+| Deployer | Pessoa responsável pela implantação do produto em ambientes de pré-produção e produção. |
+| Interessado | Qualquer parte que possui um interesse no projeto. Geralmente compõe o cliente, os usuários do software, entre outros. A mesma definição vale para stakeholder. |
+| Dono do Produto | Pessoa, organização ou instituição que está pagando pelo produto gerado no projeto |
+| Engenheiro de Software Júnior | Engenheiros de Software ainda em formação. A equipe de desenvolvimento é composta por eles. |
+| Agile DBA  | Administrador do banco de dados. |
+| Project Manager | Pessoa responsável por gerenciar o projeto, seus membros, interagir com os interessados entre outros |
+| Stakeholders | Engloba a mesma definição de "Interessado" já presente neste glossário. |
+| Produto | No contexto desse projeto, o produto é visto como uma definição de produto de industria e de economia. Produto de industria é o resultado de atividades e projeto. Produto para economia é algo que pode ser oferecido no mercado para satisfazer uma necessidade ou um desejo. |
+| Cotação | No nosso contexto, é o termo usado para se referir a atividade dos fornecedores ofertarem o seu preço de determinados produtos para o mercado. |
+| Pedido | Solicitação de algo. No nosso contexto, refere-se a solicitação de produtos para os fornecedores |
+| Venda | No nosso contexto, refere-se a venda realizada pelos fornecedores para o mercado |
 | RUP | Rational Unified Process. É um processo de desenvolvimento de software criada pela Rational Software Corporation |
-| AUP |  |
+| AUP | Agile Unified Process |
 | Plano de Iteração 1: Concepção | Plano que descreve a primeira Iteração do projeto, que ocorrerá na concepção. Esta descreve as atividades executadas durante este período de tempo, suas datas de início e fim, seus responsáveis. Bem como seu esforço, produtos a serem gerados e critérios para a sua aceitação. | 
 | Cronograma | Meio utilizado pelo time para a organização interna da equipe do projeto, resposável por descrever as atividades executas em baixo nível, possibilitando uma interação do time quanto ao que tem para ser feito, que está sendo feito e o que temos para fazer. | 
 | Especificação de Casos de Uso | Descrição de cada Caso de Uso, como unidade funcional do sistema, identificado na elicitação de requisitos, onde consta o(s) altor(es) que interfaceiam consigo, as pré-condições e pós-condições, fluxos normais, fluxos alternativos, fluxos de exceções e a narrativa do que ocorre no sistema quando este ocorre. | 
