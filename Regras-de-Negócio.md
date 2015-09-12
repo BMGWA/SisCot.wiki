@@ -87,5 +87,7 @@ Ao término de um pregão uma notificação deve ser enviada apenas aos forneced
 ## 3. Referências Bibliográficas
 
 http://www.wthreex.com/rup/webtmpl/templates/bm/rup_brul.htm
+
 http://walderson.com/IBM/RUP7/LargeProjects/extend.bus_model/guidances/guidelines/business_rules_E6E7173.html
+
 https://fa7-estagio2-20101.googlecode.com/files/fa7%20-%20template%20-%20Especificacao%20de%20regra%20de%20negocio.doc
