@@ -13,7 +13,7 @@
 > [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)<br>
 > [Plano de Desenvolvimento de Software](https://github.com/BMGWA/SisCot/wiki/Plano-de-Desenvolvimento-de-Software)<br>
 > [Regras de Negócio](https://github.com/BMGWA/SisCot/wiki/Regras-de-Neg%C3%B3cio)<br>
-
+> [Contrato de Operações](https://github.com/BMGWA/SisCot/wiki/Contrato-de-Opera%C3%A7%C3%B5es)
 
 ### Implementação
 
