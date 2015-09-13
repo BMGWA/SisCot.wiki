@@ -49,3 +49,7 @@ Essa arquitetura existe para incentivar a reutilização de código e separaçã
 ## 3. Escolha da Arquitetura
 Essa arquitetura foi escolhida pela equipe por ser a mais recomendada para aplicações webs e por a equipe já possuir experiência nessa arquitetura.<br>
 Além disso, ela facilita o desenvolvimento e manutenção do código no momento em que ela separa os dados de seus layouts, possibilitando assim a reorganização de um sem precisar mudar no outro.
+
+## 4. Estrutura da Arquitetura
+![](https://github.com/BMGWA/SisCot/blob/artifacts/images/MVC%20image.png)<br>
+Essa é uma imagem ilustrativa da estrutura da arquitetura. Basicamente, ela mostra como cada camada se relaciona com a outra. A view não interage diretamente com a Model ou a DAO. Para isso, ela deve interagir com a controller que esta irá interagir com a Model ou a DAO.
