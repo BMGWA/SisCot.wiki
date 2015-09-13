@@ -8,6 +8,7 @@
 > [Especificação Suplementar](https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-Suplementar)<br>
 > [Glossário](https://github.com/BMGWA/SisCot/wiki/Gloss%C3%A1rio)<br>
 > [Diagrama de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)<br>
+> [Diagrama de Sequência](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 > [Modelagem de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Modelo-de-Caso-de-Uso)<br>
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Dom%C3%ADnio)<br>
 > [Lista de Itens de Trabalho](https://github.com/BMGWA/SisCot/wiki/Lista-de-Itens-de-Trabalho)<br>
