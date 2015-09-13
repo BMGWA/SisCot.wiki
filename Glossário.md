@@ -3,7 +3,8 @@
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 09/09/2015 | 1.0 | Criação do Documento | Iago |
 | 09/09/2015 | 1.1 | Definição de Definições, Acrônimos e Abreviações | Iago |
-| 10/09/2015 | 1.2 | Adição de Definições, Acrônimos e Abreviações | Tiago |
+| 09/09/2015 | 1.2 | Adição de Definições, Acrônimos e Abreviações | Jonathan Rufino |
+| 10/09/2015 | 1.3 | Adição de Definições, Acrônimos e Abreviações | Tiago |
 
 
 ## 1. Introdução
