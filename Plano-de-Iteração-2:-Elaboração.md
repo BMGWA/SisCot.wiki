@@ -41,9 +41,9 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 2: 
 
 | Atividade | Responsável | Início | Término | Status |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|:---:|
-| Encontrar e Detalhar os Requisitos | Todos | 14/09/2015 | 20/09/2015 | 0% |
+| Encontrar e Detalhar os Requisitos | Jonathan | 14/09/2015 | 20/09/2015 | 0% |
 | Criar Casos de Teste | Iago | 14/09/2015 | 15/09/2015 | 0% |
-| Desenvolver Arquitetura | Tiago | 14/09/2015 | 15/09/2015 | 0% |
+| Desenvolver Arquitetura | Jonathan | 14/09/2015 | 15/09/2015 | 0% |
 | Desenvolver Incremento da Solução | Todos | 14/09/2015 | 15/09/2015 | 0% |
 | Planejamento da Iteração | Iago |14/09/2015 | 14/09/2015 | 0% |
 | Gerenciar Iteração | Tiago | 14/09/2015 | 20/09/2015 | 0% | 
