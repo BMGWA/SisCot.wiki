@@ -35,6 +35,7 @@ As solicitações de cadastro de fornecedores irão permitir que a conta entre e
 >P2: O sistema mostra uma lista com todas as solicitações ainda não resolvidas de cadastro de fornecedores. <br>
 >P3: O ator seleciona um fornecedor e aprova o seu cadastro. <br>
 >P4: O sistema mostra uma mensagem informando que aquela conta foi aprovada e já está em vigor. <br>
+
 #### 5.2 Fluxo Alternativo
 
 ##### A1. Cadastro Recusado.
