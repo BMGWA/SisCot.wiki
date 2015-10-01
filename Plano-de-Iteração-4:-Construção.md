@@ -41,6 +41,7 @@ Na Construção do projeto serão abordados alguns pontos, dentre eles:
 ### 2.2. Tabela de Representação das Atividades
 A seguinte tabela apresenta as atividades executadas ao longo da Interação 4: Construção, bem como suas respectivas datas de início e término e seus responsáveis.
 
+![Descrição das Atividades](https://github.com/BMGWA/SisCot/blob/artifacts/images/Desenho%20-%20Itera%C3%A7%C3%A3o%204.png)
 
 ***
 
