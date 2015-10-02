@@ -55,10 +55,10 @@ O sistema é responsável por fazer o pregão dos produtos solicitados aos forne
 >UC14 - [Cadastrar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Cadastrar-Fornecedor)<br>
 >UC15 - [Consultar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Consultar-Fornecedor)<br>
 >UC16 - [Alterar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Alterar-Fornecedor)<br>
->UC17 - [Cadastrar Cotação] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
->UC18 - [Alterar  Cotação] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
->UC19 - [Excluir Cotação] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
->UC20 - [Listar Cotação] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
+>UC17 - [Cadastrar Cotação] <br>
+>UC18 - [Alterar  Cotação]<br>
+>UC19 - [Excluir Cotação] <br>
+>UC20 - [Listar Cotação] <br>
 
 ### 2.2. Especificação dos Casos de Teste
 >CT1 - [ Cadastrar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Cadastrar-Produto)<br>
