@@ -56,7 +56,8 @@ O sistema é responsável por fazer o pregão dos produtos solicitados aos forne
 >UC15 - [Consultar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Consultar-Fornecedor)<br>
 >UC16 - [Alterar Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Alterar-Fornecedor)<br>
 >UC17 - [Excluir Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
-
+>UC17 - [Excluir Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
+>UC17 - [Excluir Fornecedor] (https://github.com/BMGWA/SisCot/wiki/Excluir-Fornecedor)<br>
 ### 2.2. Especificação dos Casos de Teste
 >CT1 - [ Cadastrar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Cadastrar-Produto)<br>
 >CT2 - [ Consultar Produto ] (https://github.com/BMGWA/SisCot/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Teste:-Consultar-Produto) <br>
