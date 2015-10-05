@@ -4,8 +4,8 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| 10/09/2015 | 1.0 | Elaboração Inicial | Tiago Ribeiro |
-| 10/09/2015 | 1.1 | Detalhamento da especificação | Tiago Ribeiro |
+| 05/10/2015 | 1.0 | Elaboração Inicial | Tiago Ribeiro |
+| 05/10/2015 | 1.1 | Detalhamento da especificação | Tiago Ribeiro |
 
 ***
 
