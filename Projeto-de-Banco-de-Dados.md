@@ -19,13 +19,13 @@ Modelagem e implementação de um banco de dados relacional, com intuito de aten
 
 ## Atributos das Entidades:
 
-•	FORNECEDOR: cdFornecedor, dsFornecedor.
-•	MARCA: cdMarca, dsMarca.
-•	TIPO_PEÇA: cdTipo, dsTipo.
-•	PEÇA: tecido, nomePeça, preço, tamanho, cdEtiqueta.
-•	VENDA: dataPagamento, cdVenda.
-•	BOLETO: numeroBoleto.
-•	CARTAOCREDITO: quantidadeParcela, numCartao, valorCompra.
-•	CLIENTE: cpf, telefones, endereço{numero, cidade, bairro}, nomeCliente.
+* FORNECEDOR: cdFornecedor, dsFornecedo
+* MARCA: cdMarca, dsMarca.
+* TIPO_PEÇA: cdTipo, dsTipo.
+* PEÇA: tecido, nomePeça, preço, tamanho, cdEtiqueta.
+* VENDA: dataPagamento, cdVenda.
+* BOLETO: numeroBoleto.
+* CARTAOCREDITO: quantidadeParcela, numCartao, valorCompra.
+* CLIENTE: cpf, telefones, endereço{numero, cidade, bairro}, nomeCliente.
 
 ## 	Identificando Relacionamentos:
