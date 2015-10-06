@@ -26,6 +26,7 @@
 > [Diagrama de Fluxo](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Fluxo)<br>
 > [Folha de Estilo](https://github.com/BMGWA/SisCot/wiki/Folha-de-Estilo)<br>
 > [Plano de Gerenciamento de Configuração](https://github.com/BMGWA/SisCot/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)<br>
+> [Projeto de Banco de Dados](https://github.com/BMGWA/SisCot/wiki/Projeto-de-Banco-de-Dados)
 
 ### Iterações
 
