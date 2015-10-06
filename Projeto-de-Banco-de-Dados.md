@@ -21,3 +21,23 @@ Modelagem e implementação de um banco de dados relacional, com intuito de aten
 4.	COTAÇÃO: id, managerName, quotationDate;
 
 ## 	Identificando Relacionamentos:
+
+### FORNECEDOR ganha PRODUTO;
+1 FORNECEDOR ganha 1  PRODUTO;
+1 PRODUTO é de 1  FORNECEDOR;
+1 FORNECEDOR ganha N PRODUTOS;
+
+### GERENTE cadastra PRODUTO;
+1 GERENTE cadastra 1  PRODUTO;
+1 PRODUTO é cadastrado por 1  GERENTE ;
+1 GERENTE cadastra N PRODUTOS;
+
+### GERENTE cadastra COTAÇÃO;
+1 GERENTE cadastra 1  COTAÇÃO;
+1 COTAÇÃO é cadastrado por 1  GERENTE ;
+1 GERENTE cadastra N COTAÇÕES;
+
+### PRODUTO forma COTAÇÃO;
+1 PRODUTO forma 1  COTAÇÃO;
+1 COTAÇÃO é formada por 1  PRODUTO ;
+1 COTAÇÃO é formada por N PRODUTOS;
