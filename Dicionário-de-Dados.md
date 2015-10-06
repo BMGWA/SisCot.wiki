@@ -1,3 +1,13 @@
+### Histórico de Atualização
+| Data | Versão | Descrição | Responsável |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| 06/10/2015 | 1.0 | Criação do Documento | Tiago |
+| 06/10/2015 | 1.1 | Elaboração do Documento| Tiago |
+
+
+***
+
+
 001 - Entidade: COTAÇÃO
 Aglomerado de Produtos que o gerente deseja disponibilizar para que os  fornecedores disputem o menor preço.
 
