@@ -33,7 +33,7 @@
 >**Pós-Condições**: Uma cotação foi criada com um conjunto de produtos associados. Os atributos managerName e quotationDate devem ser, respectivamente, o nome da conta atual que criou a cotação e a data atual do sistema. Esses atributos não podem ser setados manualmente.<br>
 
 
-### Contrato de Operação 3 - Criar Cotação
+### Contrato de Operação 3 - Alterar Cotação
 
 >**Operação**: Alterar Cotação()<br>
 >**Referências Cruzadas**: Caso de Uso-> Alterar Cotação<br>
