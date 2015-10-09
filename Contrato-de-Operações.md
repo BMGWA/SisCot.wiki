@@ -21,3 +21,12 @@
 >**Referências Cruzadas**: Caso de Uso-> Alterar Produto<br>
 >**Pré-Condições**: Um produto foi selecionado para ser alterado;<br>
 >**Pós-Condições**: As alterações feitas no produto foram salvas; Apenas os atributos Nome, Descrição e Categoria podem ter sido alterados.<br>
+
+***
+
+### Contrato de Operação 3 - Criar Cotação
+
+>**Operação**: Criar Cotação()<br>
+>**Referências Cruzadas**: Caso de Uso-> Criar Cotação<br>
+>**Pré-Condições**: Estar logado com uma conta do tipo gerente;<br>
+>**Pós-Condições**: Uma cotação foi criada com um conjunto de produtos associados. Os atributos managerName e quotationDate devem ser, respectivamente, o nome da conta atual que criou a cotação e a data atual do sistema. Esses atributos não podem ser setados manualmente.<br>
