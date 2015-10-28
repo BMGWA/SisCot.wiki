@@ -12,7 +12,7 @@ Plano de Iteração 5 para apresentar as etapas em ordem cronológica do desenvo
 Tem como finalidade deixar transparente para todos os interessados quais são as etapas de desenvolvimento na fase de Construção do projeto.
 
 ### 1.2. Escopo
-Plano de Iteração 4 da Construção do projeto aplica-se ao projeto SisCot, no processo de continuação da  construção do software, este vai sendo desenvolvido e padrões de projeto vão sendo aplicados. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
+Plano de Iteração 6 da Construção do projeto aplica-se ao projeto SisCot, no processo de continuação da  construção do software, este vai sendo desenvolvido e padrões de projeto vão sendo aplicados. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
 
 ### 1.3. Definições, Acrônimos e Abreviações
 Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
