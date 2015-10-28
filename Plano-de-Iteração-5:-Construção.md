@@ -69,12 +69,12 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 ***
 
 ## 4. Casos de Uso
-Na Iteração 4: Construção serão desenvolvidos alguns casos de uso do projeto, dentre eles:
+Na Iteração 5: Construção serão desenvolvidos alguns casos de uso do projeto, dentre eles:
 
 > UC [Solicitar Fornecimento de Produtos](https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos) <br>
 
 ***
 
 ## 5. Critérios de Avaliação
-A iteração 4: Construção tem como objetivo o Desenvolvimento do projeto a fim de gerar um incremento de software.
+A iteração 5: Construção tem como objetivo o Desenvolvimento do projeto a fim de gerar um incremento de software.
 Sendo assim, esta iteração será aceita mediante aceitação da arquitetura testada por parte da equipe de Desenvolvimento  e 90% de cobertura de testes aceitos no código.
