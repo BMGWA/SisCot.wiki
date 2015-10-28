@@ -39,9 +39,19 @@ Na Construção do projeto serão abordados alguns pontos, dentre eles:
 * Aplicação de Padrões GoF no Software
 
 ### 2.2. Tabela de Representação das Atividades
-A seguinte tabela apresenta as atividades executadas ao longo da Interação 4: Construção, bem como suas respectivas datas de início e término e seus responsáveis.
+A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: Construção, bem como suas respectivas datas de início e término e seus responsáveis.
 
-![Descrição das Atividades](https://github.com/BMGWA/SisCot/blob/artifacts/images/Desenho%20-%20Itera%C3%A7%C3%A3o%204.png)
+| Atividade | Responsável | Início | Término |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| Mostrar produtos para realizar uma cotação | Jonathan | 05/10/2015 | 12/10/2015 | 
+| Criar Casos de Teste | Iago | 05/10/2015 | 12/10/2015 | 
+| Escrever Casos de Uso | Jonathan | 05/10/2015 | 12/10/2015 | 
+| Associar Produtos a uma Cotação | Todos |  05/10/2015 | 12/10/2015 | 
+| Planejamento da Iteração | Iago | 05/10/2015 | 12/10/2015 | 
+| Gerenciar Iteração | Tiago |  05/10/2015 | 12/10/2015 | 
+| Produção da Apresentação dos Resultados | Tiago | 05/10/2015 | 12/10/2015 | 
+| Avaliação dos Resultados | Todos | 05/10/2015 | 12/10/2015 | 
+| Apresentação do Incremento do Software | Todos | 05/10/2015 | 12/10/2015 | 
 
 ***
 
@@ -60,7 +70,8 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 
 ## 4. Casos de Uso
 Na Iteração 4: Construção serão desenvolvidos alguns casos de uso do projeto, dentre eles:
-> UC [Cadastrar Cotação](https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos) <br>
+
+> UC [Solicitar Fornecimento de Produtos](https://github.com/BMGWA/SisCot/wiki/Solicitar-Fornecimento-de-Produtos) <br>
 
 ***
 
