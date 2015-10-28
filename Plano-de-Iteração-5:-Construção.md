@@ -3,7 +3,7 @@
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 26/10/2015 | 1.0 | Criação do Documento | Tiago |
 | 26/10/2015 | 1.1 | Planejamento da Iteração | Tiago |
-
+| 28/10/2015 | 1.2 | Adaptação do Planejamento da Iteração | Tiago |
 
 ## 1. Introdução
 Plano de Iteração 5 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de Construção.
