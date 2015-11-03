@@ -37,9 +37,6 @@
 https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-4:-Constru%C3%A7%C3%A3o)
 >[Iteração 5: Construção] (
 https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-5:-Constru%C3%A7%C3%A3o)
-
 >[Iteração 6: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-6:-Constru%C3%A7%C3%A3o)
-
 >[Iteração 7: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-7:-Constru%C3%A7%C3%A3o)
-
 >[Iteração 8: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-8:-Constru%C3%A7%C3%A3o)
