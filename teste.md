@@ -28,6 +28,7 @@ A aplicação SisCot foi desenvolvida primordialmente na linguagem Java 8, além
 
 Para a utilização da aplicação, apenas algumas dessas ferramentas necessitam de instalação, as demais já são implantadas dentro do código.
 
+### JDK
 Primeiramente será feita a instalação do JDK.
 <br>
 `sudo apt-get install python-software-properties` <br>
@@ -35,6 +36,7 @@ Primeiramente será feita a instalação do JDK.
 `sudo apt-get update`<br>
 `sudo apt-get install oracle-java8-installer`<br>
 
+### JRE
 Pronto, agora vamos ao jre.
 <br><br>
 `su -`<br>
@@ -45,44 +47,51 @@ Pronto, agora vamos ao jre.
 `apt-get install oracle-java7-installer`<br>
 `exit`<br>
 
+### MySQL
 O ambiente Java está pronto. Agora adicionaremos o banco de dados.
 
 1&deg; passo:
 <br/><br/>
-<strong>nano /etc/apt/sources.list</strong>
+<strong>`nano /etc/apt/sources.list`</strong>
 <br/><br/>
 <div class="codigo">
-deb http://ftp.br.debian.org/debian stable main<br/>
-deb-src http://ftp.br.debian.org/debian stable main
+`deb http://ftp.br.debian.org/debian stable main`<br/>
+`deb-src http://ftp.br.debian.org/debian stable main`
 </div><br/>
 Salvar o arquivo: Ctrl+c S
 <br/><br/>
 2&deg; passo:
 <br/><br/>
-<strong> apt-get update<br/>
-aptitude install mysql-server mysql-client</strong>
+<strong> `apt-get update`<br/>
+`aptitude install mysql-server mysql-client`</strong>
 <br/><br/>
 Será instalada a versão 5.0 do MySQL.
 <br/><br/>
 3&deg; passo:
 <br/><br/>
-<strong> nano /etc/apt/sources.list</strong>
+<strong> `nano /etc/apt/sources.list`</strong>
 <br/><br/>
 <div class="codigo">
-<span class="comentario">deb http://ftp.br.debian.org/debian stable main</span><br/>
-<span class="comentario">deb-src http://ftp.br.debian.org/debian stable main</span><br/>
-deb http://packages.dotdeb.org lenny all
+<span class="comentario">`deb http://ftp.br.debian.org/debian stable main`</span><br/>
+<span class="comentario">`deb-src http://ftp.br.debian.org/debian stable main`</span><br/>
+`deb http://packages.dotdeb.org lenny all`
 </div><br/>
 Salvar o arquivo e em seguida:
 <br/><br/>
-<strong> apt-get remove mysql-server-5.0<br/>
- apt-get remove mysql-client-5.0<br/>
+<strong> `apt-get remove mysql-server-5.0`<br/>
+ `apt-get remove mysql-client-5.0`<br/>
 <br/>
- apt-get update<br/>
- apt-get install mysql-server-5.1<br/>
- apt-get install mysql-client-5.1</strong>
+ `apt-get update`<br/>
+ `apt-get install mysql-server-5.1`<br/>
+ `apt-get install mysql-client-5.1`</strong>
 <br/><br/>
 
+### Apache Tomcat
+ <p>Baixe o Tomcat 7 em <code><a href="http://tomcat.apache.org/" rel=nofollow>http://tomcat.apache.org/</a></code> na página de downloads da versão que escolher, você precisa de uma "Binary Distribution". Mesmo no windows, dê preferência a versão <strong>.zip</strong>, para você entender melhor o processo de inicialização do servidor. A versão executável é apenas um <em>wrapper</em> para executar a JVM, já que o Tomcat é 100% Java.</p> <p>O Tomcat foi por muito tempo considerado implementação padrão e referência das novas versões da API de servlets. Ele também é o servlet container padrão utilizado pelo JBoss. Ele continua em primeira posição no mercado, mas hoje tem esse lugar disputado pelo Jetty e pelo Grizzly (esse último é o servlet container que faz parte do servidor de aplicação da Oracle/Sun, o Glassfish).</p> <p>Entre no diretório de instalação e execute o script <code>startup.sh</code>:</p> <pre><div class="highlight"><pre>cd apache-tomcat&lt;TAB&gt;/bin
+./startup.sh
+</pre></div></pre> <p>Entre no diretório de instalação do tomcat e rode o programa <code>shutdown.sh</code>:</p> <pre><div class="highlight"><pre>cd apache-tomcat&lt;TAB&gt;/bin
+./shutdown.sh
+</pre></div></pre>
 
 ## BMGWA Developers
 Somos um time de Desenvilvimento de Software, estudantes da Universidade de Brasília Unidade Gama - UnB FGA. Desenvolvemos aplicações e sistemas de acordo com a necessidade do cliente, sempre com o objetivo de satisfazê-lo.
