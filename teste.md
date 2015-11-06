@@ -32,8 +32,8 @@ Primeiramente será feita a instalação do JDK.
 <br>
 `sudo apt-get install python-software-properties` <br>
 
-'sudo add-apt-repository ppa:webupd8team/java' <br>
-'sudo apt-get update'<br>
+`sudo add-apt-repository ppa:webupd8team/java` <br>
+`sudo apt-get update`<br>
 
 
 ## BMGWA Developers
