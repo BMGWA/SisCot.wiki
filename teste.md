@@ -13,3 +13,10 @@ Nós Desenvolvemos um sistema de acesso fácil e intuitivo, melhorando a sua sen
 
 ## BMGWA Developers
 Somos um time de Desenvilvimento de Software, estudantes da Universidade de Brasília Unidade Gama - UnB FGA. Desenvolvemos aplicações e sistemas de acordo com a necessidade do cliente, sempre com o objetivo de satisfazê-lo.
+
+### Contato
+| Integrante | Usuário Git | Email para Contato |
+| --- | --- |---|
+| Iago Rodrigues | [@Makrau](https://github.com/Makrau) | iago006@hotmail.com |
+| Jonathan Rufino | [@JonathanRufino](https://github.com/JonathanRufino) | jonathan.rufinotkd@gmail.com |
+| Tiago Assunção | [@TiagoAssuncao](https://github.com/TiagoAssuncao) | thiagoribeironiquel@hotmail.com|
