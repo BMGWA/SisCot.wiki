@@ -29,9 +29,11 @@ A aplicação SisCot foi desenvolvida primordialmente na linguagem Java 8, além
 Para a utilização da aplicação, apenas algumas dessas ferramentas necessitam de instalação, as demais já são implantadas dentro do código.
 
 Primeiramente será feita a instalação do JDK.
-`sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get update`
+<br>
+`sudo apt-get install python-software-properties` <br>
+
+'sudo add-apt-repository ppa:webupd8team/java' <br>
+'sudo apt-get update'<br>
 
 
 ## BMGWA Developers
