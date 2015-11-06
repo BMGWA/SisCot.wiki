@@ -14,7 +14,8 @@ Nós Desenvolvemos um sistema de acesso fácil e intuitivo, melhorando a sua sen
 ## Guia de Instalação
 A aplicação SisCot foi desenvolvida primordialmente na linguagem Java 8, além de utilizar algumas ferramentas para apoiar o desenvolvimento. Neste software foram utilizadas as seguintes tecnologias e ferramentas:
 
-* Java 8
+* JRE 1.8
+* JDK 1.8
 * Eclipse 4.5.0
 * Apache Tomcat 7.0.64
 * Mysql 5.5
@@ -24,6 +25,14 @@ A aplicação SisCot foi desenvolvida primordialmente na linguagem Java 8, além
 * Materialize 0.97.1
 * JQuery 2.1.1
 * JSTL core
+
+Para a utilização da aplicação, apenas algumas dessas ferramentas necessitam de instalação, as demais já são implantadas dentro do código.
+
+Primeiramente será feita a instalação do JDK.
+`sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update`
+
 
 ## BMGWA Developers
 Somos um time de Desenvilvimento de Software, estudantes da Universidade de Brasília Unidade Gama - UnB FGA. Desenvolvemos aplicações e sistemas de acordo com a necessidade do cliente, sempre com o objetivo de satisfazê-lo.
