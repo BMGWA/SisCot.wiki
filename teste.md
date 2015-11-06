@@ -11,6 +11,20 @@ Utilizando sistema de cotações, sua organização pode acompanhar os menores p
 ### Facilidade de Acesso
 Nós Desenvolvemos um sistema de acesso fácil e intuitivo, melhorando a sua sensação de navegabilidade e facilitando a busca por informações. É extremamente simples participar de uma cotação e dar o seu melhor preço. Faça parte desse círculo de fornecedores Ágeis e competitivos.
 
+## Guia de Instalação
+A aplicação SisCot foi desenvolvida primordialmente na linguagem Java 8, além de utilizar algumas ferramentas para apoiar o desenvolvimento. Neste software foram utilizadas as seguintes tecnologias e ferramentas:
+
+* Java 8
+* Eclipse 4.5.0
+* Apache Tomcat 7.0.64
+* Mysql 5.5
+* OS Linux
+* JUnit 4.10
+* Eclemma
+* Materialize 0.97.1
+* JQuery 2.1.1
+* JSTL core
+
 ## BMGWA Developers
 Somos um time de Desenvilvimento de Software, estudantes da Universidade de Brasília Unidade Gama - UnB FGA. Desenvolvemos aplicações e sistemas de acordo com a necessidade do cliente, sempre com o objetivo de satisfazê-lo.
 
