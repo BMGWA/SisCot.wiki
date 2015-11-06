@@ -49,7 +49,7 @@ O ambiente Java está pronto. Agora adicionaremos o banco de dados.
 
 1&deg; passo:
 <br/><br/>
-<strong># nano /etc/apt/sources.list</strong>
+<strong>nano /etc/apt/sources.list</strong>
 <br/><br/>
 <div class="codigo">
 deb http://ftp.br.debian.org/debian stable main<br/>
@@ -59,28 +59,28 @@ Salvar o arquivo: Ctrl+c S
 <br/><br/>
 2&deg; passo:
 <br/><br/>
-<strong># apt-get update<br/>
-# aptitude install mysql-server mysql-client</strong>
+<strong> apt-get update<br/>
+aptitude install mysql-server mysql-client</strong>
 <br/><br/>
 Será instalada a versão 5.0 do MySQL.
 <br/><br/>
 3&deg; passo:
 <br/><br/>
-<strong># nano /etc/apt/sources.list</strong>
+<strong> nano /etc/apt/sources.list</strong>
 <br/><br/>
 <div class="codigo">
-<span class="comentario">#deb http://ftp.br.debian.org/debian stable main</span><br/>
-<span class="comentario">#deb-src http://ftp.br.debian.org/debian stable main</span><br/>
+<span class="comentario">deb http://ftp.br.debian.org/debian stable main</span><br/>
+<span class="comentario">deb-src http://ftp.br.debian.org/debian stable main</span><br/>
 deb http://packages.dotdeb.org lenny all
 </div><br/>
 Salvar o arquivo e em seguida:
 <br/><br/>
-<strong># apt-get remove mysql-server-5.0<br/>
-# apt-get remove mysql-client-5.0<br/>
+<strong> apt-get remove mysql-server-5.0<br/>
+ apt-get remove mysql-client-5.0<br/>
 <br/>
-# apt-get update<br/>
-# apt-get install mysql-server-5.1<br/>
-# apt-get install mysql-client-5.1</strong>
+ apt-get update<br/>
+ apt-get install mysql-server-5.1<br/>
+ apt-get install mysql-client-5.1</strong>
 <br/><br/>
 
 
