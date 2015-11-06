@@ -36,13 +36,13 @@ Primeiramente será feita a instalação do JDK.
 `sudo apt-get install oracle-java8-installer`<br>
 
 Pronto, agora vamos ao jre.
-`su -<br>
-echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee <br>/etc/apt/sources.list.d/webupd8team-java.list<br>
-echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list
-apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886
-apt-get update
-apt-get install oracle-java7-installer
-exit`
+`su -`<br>
+`echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee  /etc/apt/sources.list.d/webupd8team-java.list`<br>
+`echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list`<br>
+`apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886`<br>
+`apt-get update`<br>
+`apt-get install oracle-java7-installer`<br>
+`exit`<br>
 
 
 ## BMGWA Developers
