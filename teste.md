@@ -31,9 +31,18 @@ Para a utilização da aplicação, apenas algumas dessas ferramentas necessitam
 Primeiramente será feita a instalação do JDK.
 <br>
 `sudo apt-get install python-software-properties` <br>
-
 `sudo add-apt-repository ppa:webupd8team/java` <br>
 `sudo apt-get update`<br>
+`sudo apt-get install oracle-java8-installer`<br>
+
+Pronto, agora vamos ao jdk.
+`su -
+echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee /etc/apt/sources.list.d/webupd8team-java.list
+echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list
+apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886
+apt-get update
+apt-get install oracle-java7-installer
+exit`
 
 
 ## BMGWA Developers
