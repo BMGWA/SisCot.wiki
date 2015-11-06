@@ -102,7 +102,9 @@ Crie os usuários com os seguintes nomes e senhas:
 
 `FLUSH PRIVILEGES;`
 
-Agora adentre na pasta do SisCot/src/resouces e inicie o
+Agora adentre na pasta do SisCot/src/resouces e execute o arquivo siscot.sql com o MySql instalado.
+Dessa maneira sua base de dados estará configurada para persistir os dados da aplicação.
+
 ### Apache Tomcat
  <p>Baixe o Tomcat 7 em <code><a href="http://tomcat.apache.org/" rel=nofollow>http://tomcat.apache.org/</a></code> na página de downloads da versão que escolher, você precisa de uma "Binary Distribution". Mesmo no windows, dê preferência a versão <strong>.zip</strong>, para você entender melhor o processo de inicialização do servidor. A versão executável é apenas um <em>wrapper</em> para executar a JVM, já que o Tomcat é 100% Java.</p> <p>O Tomcat foi por muito tempo considerado implementação padrão e referência das novas versões da API de servlets. Ele também é o servlet container padrão utilizado pelo JBoss. Ele continua em primeira posição no mercado, mas hoje tem esse lugar disputado pelo Jetty e pelo Grizzly (esse último é o servlet container que faz parte do servidor de aplicação da Oracle/Sun, o Glassfish).</p> <p>Entre no diretório de instalação e execute o script <code>startup.sh</code>:</p> <pre><div class="highlight"><pre>cd apache-tomcat&lt;TAB&gt;/bin
 ./startup.sh
