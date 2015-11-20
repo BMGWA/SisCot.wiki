@@ -18,22 +18,23 @@ Fornecedor
 ***
 
 ### 3. Pré-condições
-
+Cotação fechada e relatório gerado.
 ***
 
 ### 4. Pós-condições
-
+Não se aplica
 ***
 
 ### 5. Fluxo de Eventos
 
 #### 5.1 Fluxo Principal
+1. O sistema Alerta para o fornecedor quando um cotação é fechada.
 
 #### 5.2 Fluxo Alternativo
+Não se aplica
 
 #### 5.3 Fluxo de Exceção
+Não se aplica
 
 ***
-
-### 6. Regras de Negócio
 
