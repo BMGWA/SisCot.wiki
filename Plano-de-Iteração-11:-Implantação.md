@@ -72,7 +72,7 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 ## 4. Casos de Uso
 Na Iteração 11: Construção serão desenvolvidos algumas atividades do projeto, dentre eles:
 
-> Implantação da aplicação na rede local do cliente
+> Implantação da aplicação na rede local do cliente <br>
 > Implantação de email no domínio sistemacot.com.br
 
 ***
