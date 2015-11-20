@@ -112,4 +112,4 @@ Assim, utilizando a solução do mesmo, tivemos a seguinte solução:
 
 O autor exemplifica este padrão da seguinte maneira em um diagrama de sequência:
 
-![](http://sistemacot.com.br/singleton.png)
+![](http://sistemacot.com.br/singleton.jpg)
