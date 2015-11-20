@@ -60,3 +60,7 @@ Nosso projeto utilizou o padrão controller, no qual divide as responsabilidades
 
 * Representa todo o “sistema”, um “objeto raiz”, um dispositivo dentro do qual o software está sendo executado
 * Representa um cenário de caso de uso dentro do qual a operação do sistema ocorre.
+
+O qual utilizamos a segunda representação para basear o nosso padrão de implementações. A figura a seguir representa a relação entre os casos de uso e as controllers implementadas:
+
+![Padrão GRASP Controller](http://sistemacot.com.br/controller.png)
