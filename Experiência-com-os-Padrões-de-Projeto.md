@@ -127,3 +127,12 @@ O siscot possuía um problema de que existiam dois relatórios distintos. Caso f
 ![Singleton Modelagem](http://sistemacot.com.br/strategy.png)
 
 Cotação possui dois clientes que são: Gerente e Fornecedor. Este, por sua vez, tem uma agregação com ConsultQuotation. Assim, é assumida uma estratégia para delegar as tarefas as seus filhos de acordo com a necessidade do sistema.
+
+### GoF - Facade
+No nosso projeto foi detectado que toda solicitação de requisição feita passava era tratada e chegava diretamente nas controllers para que fossem tratadas. Então, surgiu a dúvida de como era o funcionamento e direcionamento dessas requisições.
+
+Um estudo na documentação do java nas classes referentes à JavaWeb e observamos que possui um padrão de projeto GoF chamado de Facade, que intercepta todas as requisições e as redireciona de acordo com o nome setado no cabeçalho da classe (WebInfo). 
+
+Desenhamos um diagrama conceitual que ilustra a relação que as nossas classes tem com a classe pai HTTPServelt.
+
+![Conceitual Facade](![Singleton Modelagem](http://sistemacot.com.br/facade.png))
