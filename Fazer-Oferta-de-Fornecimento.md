@@ -32,8 +32,10 @@ Fornecedor concorrendo a determinados produtos de uma cotação.
 1. O fornecedor seleciona a cotação que deseja concorrer
 2. O fornecedor altera os valores que deseja competir no pregão.
 3. O sistema registra  os produtos daquele fornecedor que foram os menores em relação aos demais.
+
 #### 5.2 Fluxo Alternativo
 Não se aplica.
+
 #### 5.3 Fluxo de Exceção
 Não se aplica.
 ***
