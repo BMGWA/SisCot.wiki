@@ -39,13 +39,13 @@ Primeiramente será feita a instalação do JDK.
 ### JRE
 Pronto, agora vamos ao jre.
 <br><br>
-`su -`<br>
-`echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee  /etc/apt/sources.list.d/webupd8team-java.list`<br>
-`echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list`<br>
-`apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886`<br>
-`apt-get update`<br>
-`apt-get install oracle-java7-installer`<br>
-`exit`<br>
+> `su -`<br>
+> `echo "deb http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee  /etc/apt/sources.list.d/webupd8team-java.list`<br>
+> `echo "deb-src http://ppa.launchpad.net/webupd8team/java/ubuntu precise main" | tee -a /etc/apt/sources.list.d/webupd8team-java.list`<br>
+> `apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys EEA14886`<br>
+> `apt-get update`<br>
+> `apt-get install oracle-java7-installer`<br>
+> `exit`<br>
 
 ### MySQL
 O ambiente Java está pronto. Agora adicionaremos o banco de dados.
