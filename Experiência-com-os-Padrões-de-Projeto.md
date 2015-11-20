@@ -18,8 +18,22 @@ Este documento tem como finalidade deixar transparente os resultados e experiên
 Ao longo do desenvolvimento do projeto SisCot foram identificadas alguns pontos que poderiam ser solucionados com padrões de projeto GRASP. Os padrões que aplicamos na nossa aplicação foram:
 
 * Creator;
-* Low Coupling
-* Controller
-*  High Coehsion
-* Invenção Pura & Indireção
-* Polimorfismo 
+* Low Coupling;
+* Controller;
+* High Coehsion;
+* Invenção Pura & Indireção;
+* Polimorfismo.
+
+A seguir, será detalhado sobre como esses modelos GRASP foram utilizados dentro da nossa aplicação.
+
+### GRASP- Creator
+
+No sistema SisCot foi utilizado o padrão Creator na relação entre Cotação e Relatório. Mas em quais casos podemos utilizar este padrão? O Larman responde essa pergunta trazendo este quatro pontos:
+
+* É um criador quando, entre A e B?
+* B contém A, ou agrega A de forma composta.
+** B registra A
+** B usa A de maneira muito Próxima
+** B contém os dados iniciais de A
+
+
