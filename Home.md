@@ -31,10 +31,10 @@ Para a utilização da aplicação, apenas algumas dessas ferramentas necessitam
 ### JDK
 Primeiramente será feita a instalação do JDK.
 <br>
-`sudo apt-get install python-software-properties` <br>
-`sudo add-apt-repository ppa:webupd8team/java` <br>
-`sudo apt-get update`<br>
-`sudo apt-get install oracle-java8-installer`<br>
+> `sudo apt-get install python-software-properties` <br>
+> `sudo add-apt-repository ppa:webupd8team/java` <br>
+> `sudo apt-get update`<br>
+> `sudo apt-get install oracle-java8-installer`<br>
 
 ### JRE
 Pronto, agora vamos ao jre.
