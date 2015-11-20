@@ -78,3 +78,12 @@ Nossa aplicação necessitava de alguns serviços que não estavam diretamente l
 
 * Responsabilidades técnicas que o software necessita
 * Não ferir alta coesão e baixo acoplamento
+
+Um desses exemplos é na execução da atualização da sessão do fornecedor sempre que seus dados forem alterados. É óbvio que a manutenção da sessão não faz parte do domínio, mas sim, uma necessidade técnica. Assim, foi feita a indireção e a invenção pura de acordo com a figura a seguir:
+
+![Invencao pura](http://sistemacot.com.br/invencao.png)
+
+Pode-se ver que foi criada uma classe de Invenção Pura: Login, que também é uma indireção no código. 
+O código dessa classe pode ser visto a seguir:
+
+![](http://sistemacot.com.br/codigoinvencao.png)
