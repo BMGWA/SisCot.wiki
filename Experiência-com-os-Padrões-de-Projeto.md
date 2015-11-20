@@ -125,3 +125,5 @@ A implementação do método único pode ser visualizada na figura a seguir:
 O siscot possuía um problema de que existiam dois relatórios distintos. Caso fosse solicitado pelo fornecedor, deveria ser executado de uma maneira. Caso fosse executado pelo Gerente, deveria ser executada de outra. Porém, ainda sim seria o domínio relatório. Dessa maneira, foi estabelecida uma estratégia para mostrar o relatório para o gerente ou para o fornecedor. A solução proposta segunda Larman é implementar um padrão de projeto GoF - Stratagy. Nosso modelo conceitual de classes para o Stratagy foi representado da seguinte maneira:
 
 ![Singleton Modelagem](http://sistemacot.com.br/strategy.png)
+
+Cotação possui dois clientes que são: Gerente e Fornecedor. Este, por sua vez, tem uma agregação com ConsultQuotation. Assim, é assumida uma estratégia para delegar as tarefas as seus filhos de acordo com a necessidade do sistema.
