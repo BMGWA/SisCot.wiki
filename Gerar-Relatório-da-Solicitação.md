@@ -29,8 +29,10 @@ Relatório disponível para ser consultado pelo gerente ou fornecedor
 #### 5.1 Fluxo Principal
 1. O fornecedor ou o gerente seleciona a opção de visualizar o relatório de uma determinada cotação
 2. O sistema fornece dados relacionados a quais fornecedores ganharam cada produto da cotação.
+
 #### 5.2 Fluxo Alternativo
 Não se aplica.
+
 #### 5.3 Fluxo de Exceção
 Não se aplica
 ***
