@@ -4,7 +4,8 @@
 | :---: | :---: | --- | :---: |
 | 20/11/2015 | 1.0 | Criação do Documento | Tiago Assunção |
 | 20/11/2015 | 1.1 | Descrição dos Padrões de Projetos | Tiago Assunção |
-| 20/11/2015 | 2.0 | Detalhamento dos Padrões de Projetos | Tiago Assunção |
+| 20/11/2015 | 2.0 | Detalhamento dos Padrões de Projetos GRASP | Tiago Assunção |
+| 20/11/2015 | 2.0 | Detalhamento dos Padrões de Projetos GoF | Tiago Assunção |
 
 ***
 
@@ -111,5 +112,8 @@ Assim, utilizando a solução do mesmo, tivemos a seguinte solução:
 * Utilizar um Padrão GoF Singleton
 
 O autor exemplifica este padrão da seguinte maneira em um diagrama de sequência:
+![Singleton Modelagem](http://sistemacot.com.br/singleton.jpg)
 
-![](http://sistemacot.com.br/singleton.jpg)
+Para a modelagem, várias classes conforme o pacote de persistência foi desenhado fazendo conexão com a classe que cria uma instância única para o objeto. O diagrama pode ser visto a seguir:
+
+![Singleton Modelagem](http://sistemacot.com.br/singletonmodelagem.jpg)
