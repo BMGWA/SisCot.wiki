@@ -71,3 +71,10 @@ O nosso código foi sempre implementado pensando na alta coesão das classes. De
 ![Métricas de Coesão](http://sistemacot.com.br/coesao.png)
 
 Dessa forma, podemos verificar que a métrica de coesão está alta, demonstrando a eficiência dos padrões GRASP.
+
+### GRASP – Invenção Pura & Indireção
+
+Nossa aplicação necessitava de alguns serviços que não estavam diretamente ligado ao domínio. Desse forma, necessitávamos, de alguma, um processo de executar uma indireção no nosso código sem comprometer a coesão e o acoplamento. Dessa forma, o Larman citava as mesmas necessidades no padrão de Invenção pura e Indireção:
+
+* Responsabilidades técnicas que o software necessita
+* Não ferir alta coesão e baixo acoplamento
