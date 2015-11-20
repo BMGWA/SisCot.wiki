@@ -15,3 +15,11 @@ Este documento tem como finalidade deixar transparente os resultados e experiên
 ***
 
 ## 2. Padrões de Software para Atribuição de Responsabilidade Geral - GRASP
+Ao longo do desenvolvimento do projeto SisCot foram identificadas alguns pontos que poderiam ser solucionados com padrões de projeto GRASP. Os padrões que aplicamos na nossa aplicação foram:
+
+* Creator;
+* Low Coupling
+* Controller
+*  High Coehsion
+* Invenção Pura & Indireção
+* Polimorfismo 
