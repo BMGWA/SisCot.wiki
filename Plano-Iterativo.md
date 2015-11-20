@@ -52,4 +52,4 @@ https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-5:-Constru%C3%A
 
 # Monitoramento de Desenvolvimento
 
-![BurnDown](https://drive.google.com/file/d/0B6rsaQyJckqIbFZJRzFqWkhzbUk/view?usp=sharing)
+![BurnDown](https://drive.google.com/open?id=0B6rsaQyJckqIbFZJRzFqWkhzbUk)
