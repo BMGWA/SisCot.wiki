@@ -31,9 +31,11 @@ Autorização de login enviada para o gerente.
 2. O fornecedor preenche os dados necessários para efetuar o cadastro.
 3. O sistema retorna a confirmação do cadastro.
 4. O sistema informa que o cadastro foi enviado para a solicitação de autorização por parte do gerente.
+
 #### 5.2 Fluxo Alternativo
 2. a. 1. O fornecedor não informa todos os dados de maneira correta.
 2. a. 2. O sistema informa que existem dados preenchidos de forma errônea. 
+
 #### 5.3 Fluxo de Exceção
 
 ***
