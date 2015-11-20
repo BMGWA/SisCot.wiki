@@ -7,13 +7,13 @@
 | 20/11/2015 | 1.2 | Adaptação do Planejamento da Iteração | Tiago |
 
 ## 1. Introdução
-Plano de Iteração 11 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de Construção.
+Plano de Iteração 11 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de Implantação.
 
 ### 1.1 Finalidade
-Tem como finalidade deixar transparente para todos os interessados quais são as etapas de desenvolvimento na fase de Construção do projeto.
+Tem como finalidade deixar transparente para todos os interessados quais são as etapas de desenvolvimento na fase de Implantação do projeto.
 
 ### 1.2. Escopo
-Plano de Iteração 6 da Construção do projeto aplica-se ao projeto SisCot, no processo de continuação da  construção do software, este vai sendo desenvolvido e padrões de projeto vão sendo aplicados. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
+Plano de Iteração 11 da Implantação do projeto aplica-se ao projeto SisCot, no processo de continuação da  Implantação do software, este vai sendo desenvolvido e padrões de projeto vão sendo aplicados. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
 
 ### 1.3. Definições, Acrônimos e Abreviações
 Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
@@ -32,15 +32,15 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 ***
 
 ## 2. Plano
-Na Construção do projeto serão abordados alguns pontos, dentre eles:
+Na Implantação do projeto serão abordados alguns pontos, dentre eles:
 * Aprimoramento dos Requisitos
 * Refinamento dos Requisitos
 * Requisitos funcionais e não funcionais
-* Construção do  _software_
+* Implantação do  _software_
 * Aplicação de Padrões GoF no Software
 
 ### 2.2. Tabela de Representação das Atividades
-A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: Construção, bem como suas respectivas datas de início e término e seus responsáveis.
+A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: Implantação, bem como suas respectivas datas de início e término e seus responsáveis.
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
@@ -70,7 +70,7 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 ***
 
 ## 4. Casos de Uso
-Na Iteração 11: Construção serão desenvolvidos algumas atividades do projeto, dentre eles:
+Na Iteração 11: Implantação serão desenvolvidos algumas atividades do projeto, dentre eles:
 
 > Implantação da aplicação na rede local do cliente <br>
 > Implantação de email no domínio sistemacot.com.br
@@ -78,5 +78,5 @@ Na Iteração 11: Construção serão desenvolvidos algumas atividades do projet
 ***
 
 ## 5. Critérios de Avaliação
-A iteração 11: Construção tem como objetivo o Desenvolvimento do projeto a fim de gerar um incremento de software.
+A iteração 11: Implantação tem como objetivo o Desenvolvimento do projeto a fim de gerar um incremento de software.
 Sendo assim, esta iteração será aceita mediante aceitação da arquitetura testada por parte da equipe de Desenvolvimento.
