@@ -29,4 +29,4 @@
 > [Projeto de Banco de Dados](https://github.com/BMGWA/SisCot/wiki/Projeto-de-Banco-de-Dados)
 
 ### Relato do contato com os padrões de projeto
-[Experiência com Padrões de Projeto GRASP e GoF](https://github.com/BMGWA/SisCot/wiki/Experiência-com-os-Padrões-de-Projeto)
+> [Experiência com Padrões de Projeto GRASP e GoF](https://github.com/BMGWA/SisCot/wiki/Experiência-com-os-Padrões-de-Projeto)
