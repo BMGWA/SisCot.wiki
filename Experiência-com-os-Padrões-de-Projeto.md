@@ -54,3 +54,9 @@ No momento em que esse padrão foi aplicado no projeto, podemos verificar que n�
 A confirmação do baixo acoplamento entre os módulos de software foi obtida com o resultado das métricas analisadas a partir do código estático como pode ser visto na figura a seguir:
 
 ![Métricas Siscot](http://sistemacot.com.br/metricaslow.png)
+
+### GRASP - Controller
+Nosso projeto utilizou o padrão controller, no qual divide as responsabilidades com uma controller por caso de uso. Esse padrão foi utilizado baseado nas soluções levantadas por larman:
+
+* Representa todo o “sistema”, um “objeto raiz”, um dispositivo dentro do qual o software está sendo executado
+* Representa um cenário de caso de uso dentro do qual a operação do sistema ocorre.
