@@ -89,3 +89,27 @@ O código dessa classe pode ser visto a seguir:
 ![](http://sistemacot.com.br/codigoinvencao.png)
 
 Como pode ser visto no código, este apresenta todos os updates de atributos de um fornecedor específico.
+
+## 2. Gangue dos Quatro - GoFn
+Ao longo do desenvolvimento do projeto SisCot foram identificadas alguns pontos que poderiam ser solucionados com padrões de projeto GoF. Os padrões que aplicamos na nossa aplicação foram:
+
+* Singleton;
+* Strategy;
+* Facade;
+
+A seguir, será detalhado sobre como esses projetos GoF's foram utilizados dentro da nossa aplicação.
+
+### Singleton
+Ao desenvolver o projeto observamos que tínhamos alguns problemas quanto a instanciação de um objeto. Necessitávamos de apenas um objeto único para toda a aplicação. Onde barramos no problema proposto pelo Larman:
+
+* Uma instância da classe é a escolha mais conveniente- trata-se de um “objeto unitário”. 
+* Os objetos precisam de um ponto de acesso global e único.
+
+Assim, utilizando a solução do mesmo, tivemos a seguinte solução:
+
+* Definir um método estático da classe que retorne o objeto unitário.
+* Utilizar um Padrão GoF Singleton
+
+O autor exemplifica este padrão da seguinte maneira em um diagrama de sequência:
+
+![](http://sistemacot.com.br/singleton.png)
