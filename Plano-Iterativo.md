@@ -28,14 +28,23 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 ## 2. Plano Iterativo
 > [Iteração 1: Concepção](https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-1:-Concep%C3%A7%C3%A3o)<br>
 >[Iteração 2: Elaboração](https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-2:-Elabora%C3%A7%C3%A3o)
+
 >[Iteração 3: Elaboração] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-3:-Elabora%C3%A7%C3%A3o)
+
 >[Iteração 4: Construção] (
 https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-4:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 5: Construção] (
 https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-5:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 6: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-6:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 7: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-7:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 8: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-8:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 9: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-9:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 10: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-10:-Constru%C3%A7%C3%A3o)
+
 >[Iteração 11: Implementação] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-11:-Implanta%C3%A7%C3%A3o)
