@@ -43,15 +43,15 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: 
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Criar Casos de Teste | Iago | 27/10/2015 | 02/11/2015 | 
-| Escrever Casos de Uso | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Visualizar Andamento da Cotação | Todos | 27/10/2015 | 02/11/2015 | 
-| Planejamento da Iteração | Iago | 27/10/2015 | 02/11/2015 | 
-| Gerenciar Iteração | Tiago | 27/10/2015 | 02/11/2015 | 
-| Produção da Apresentação dos Resultados | Tiago | 27/10/2015 | 02/11/2015 | 
-| Avaliação dos Resultados | Todos | 27/10/2015 | 02/11/2015 | 
-| Apresentação do Incremento do Software | Todos | 27/10/2015 | 02/11/2015 | 
+| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 03/11/2015 | 09/11/2015 | 
+| Criar Casos de Teste | Iago | 03/11/2015 | 09/11/2015 |  
+| Escrever Casos de Uso | Jonathan | 03/11/2015 | 09/11/2015 | 
+| Visualizar Andamento da Cotação | Todos |03/11/2015 | 09/11/2015 | 
+| Planejamento da Iteração | Iago |03/11/2015 | 09/11/2015 | 
+| Gerenciar Iteração | Tiago |03/11/2015 | 09/11/2015 | 
+| Produção da Apresentação dos Resultados | Tiago |03/11/2015 | 09/11/2015 | 
+| Avaliação dos Resultados | Todos |03/11/2015 | 09/11/2015 | 
+| Apresentação do Incremento do Software | Todos |03/11/2015 | 09/11/2015 | 
 
 ***
 
