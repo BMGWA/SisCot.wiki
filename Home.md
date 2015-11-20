@@ -52,62 +52,62 @@ O ambiente Java está pronto. Agora adicionaremos o banco de dados.
 
 1&deg; passo:
 <br/><br/>
-<strong>`nano /etc/apt/sources.list`</strong>
+> <strong>`nano /etc/apt/sources.list`</strong>
 <br/><br/>
 <div class="codigo">
-`deb http://ftp.br.debian.org/debian stable main`<br/>
-`deb-src http://ftp.br.debian.org/debian stable main`
+> `deb http://ftp.br.debian.org/debian stable main`<br/>
+> `deb-src http://ftp.br.debian.org/debian stable main`
 </div><br/>
 Salvar o arquivo: Ctrl+c S
 <br/><br/>
 2&deg; passo:
 <br/><br/>
-<strong> `apt-get update`<br/>
-`aptitude install mysql-server mysql-client`</strong>
+> <strong> `apt-get update`<br/>
+> `aptitude install mysql-server mysql-client`</strong>
 <br/><br/>
 Será instalada a versão 5.0 do MySQL.
 <br/><br/>
 3&deg; passo:
 <br/><br/>
-<strong> `nano /etc/apt/sources.list`</strong>
+> <strong> `nano /etc/apt/sources.list`</strong>
 <br/><br/>
 <div class="codigo">
-<span class="comentario">`deb http://ftp.br.debian.org/debian stable main`</span><br/>
-<span class="comentario">`deb-src http://ftp.br.debian.org/debian stable main`</span><br/>
-`deb http://packages.dotdeb.org lenny all`
+> <span class="comentario">`deb http://ftp.br.debian.org/debian stable main`</span><br/>
+> <span class="comentario">`deb-src http://ftp.br.debian.org/debian stable main`</span><br/>
+> `deb http://packages.dotdeb.org lenny all`
 </div><br/>
 Salvar o arquivo e em seguida:
 <br/><br/>
-<strong> `apt-get remove mysql-server-5.0`<br/>
- `apt-get remove mysql-client-5.0`<br/>
+> <strong> `apt-get remove mysql-server-5.0`<br/>
+>  `apt-get remove mysql-client-5.0`<br/>
 <br/>
- `apt-get update`<br/>
- `apt-get install mysql-server-5.1`<br/>
- `apt-get install mysql-client-5.1`</strong>
+>  `apt-get update`<br/>
+>  `apt-get install mysql-server-5.1`<br/>
+>  `apt-get install mysql-client-5.1`</strong>
 <br/><br/>
 
 Acesse o mysql console utilizando os comandos e sua respectiva senha:
 
-`mysql -u root -p`
+> `mysql -u root -p`
 
 Crie uma nova base de dados com o nome SisCot: 
 
-`CREATE DATABASE biblioteca;`
+> `CREATE DATABASE biblioteca;`
 
 Crie os usuários com os seguintes nomes e senhas:
 
-`CREATE USER 'siscot'@'localhost' IDENTIFIED BY '12345';`
+> `CREATE USER 'siscot'@'localhost' IDENTIFIED BY '12345';`
 
-`GRANT ALL PRIVILEGES ON * . * TO 'siscot'@'localhost';`
+> `GRANT ALL PRIVILEGES ON * . * TO 'siscot'@'localhost';`
 
-`FLUSH PRIVILEGES;`
+> `FLUSH PRIVILEGES;`
 
 Agora adentre na pasta do SisCot/src/resouces e execute o arquivo siscot.sql com o MySql instalado.
 Dessa maneira sua base de dados estará configurada para persistir os dados da aplicação.
 
 ### Apache Tomcat
  <p>Baixe o Tomcat 7 em <code><a href="http://tomcat.apache.org/" rel=nofollow>http://tomcat.apache.org/</a></code> na página de downloads da versão que escolher, você precisa de uma "Binary Distribution". Mesmo no windows, dê preferência a versão <strong>.zip</strong>, para você entender melhor o processo de inicialização do servidor. A versão executável é apenas um <em>wrapper</em> para executar a JVM, já que o Tomcat é 100% Java.</p> <p>O Tomcat foi por muito tempo considerado implementação padrão e referência das novas versões da API de servlets. Ele também é o servlet container padrão utilizado pelo JBoss. Ele continua em primeira posição no mercado, mas hoje tem esse lugar disputado pelo Jetty e pelo Grizzly (esse último é o servlet container que faz parte do servidor de aplicação da Oracle/Sun, o Glassfish).</p> <p>Entre no diretório de instalação e execute o script <code>startup.sh</code>:</p> <pre><div class="highlight"><pre>cd apache-tomcat&lt;TAB&gt;/bin
-./startup.sh
+> ./startup.sh
 </pre></div></pre> 
 
 Desta forma o servidor estará iniciado na porta 8080 do endereço de IP utilizado
