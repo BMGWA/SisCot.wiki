@@ -64,3 +64,8 @@ Nosso projeto utilizou o padrão controller, no qual divide as responsabilidades
 O qual utilizamos a segunda representação para basear o nosso padrão de implementações. A figura a seguir representa a relação entre os casos de uso e as controllers implementadas:
 
 ![Padrão GRASP Controller](http://sistemacot.com.br/controller.png)
+
+### GRASP – High Coehsion
+O nosso código foi sempre implementado pensando na alta coesão das classes. Dessa maneira, a fim de verificar se estávamos cumprindo com o proposto, utilizamos uma ferramenta de análise estática de código para aferir a coesão do projeto. Os resultados podem ser vistos na imagem a baixo:
+
+![Métricas de Coesão](http://sistemacot.com.br/coesao.png)
