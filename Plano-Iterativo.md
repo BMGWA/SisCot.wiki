@@ -49,3 +49,7 @@ https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-5:-Constru%C3%A
 >[Iteração 10: Construção] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-10:-Constru%C3%A7%C3%A3o)
 
 >[Iteração 11: Implementação] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-11:-Implanta%C3%A7%C3%A3o)
+
+# Monitoramento de Desenvolvimento
+
+![BurnDown](https://drive.google.com/file/d/0B6rsaQyJckqIbFZJRzFqWkhzbUk/view?usp=sharing)
