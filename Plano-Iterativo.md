@@ -50,6 +50,7 @@ https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-5:-Constru%C3%A
 
 >[Iteração 11: Implementação] (https://github.com/BMGWA/SisCot/wiki/Plano-de-Itera%C3%A7%C3%A3o-11:-Implanta%C3%A7%C3%A3o)
 
-# Monitoramento de Desenvolvimento
+# 3. Monitoramento de Desenvolvimento
 
+Para monitorar a capacidade do time de desenvolvimento, foi desenhado um burndown com a relação entre as iterações (Timebox de Uma semana) e os casos de uso desenvolvido em cada uma delas.
 ![BurnDown](http://sistemacot.com.br/burndownsiscot.png)
