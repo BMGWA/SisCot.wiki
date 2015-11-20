@@ -44,15 +44,15 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: 
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Criar Casos de Teste | Iago | 27/10/2015 | 02/11/2015 | 
-| Escrever Casos de Uso | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Finalizar a Cotação | Todos | 27/10/2015 | 02/11/2015 | 
-| Planejamento da Iteração | Iago | 27/10/2015 | 02/11/2015 | 
-| Gerenciar Iteração | Tiago | 27/10/2015 | 02/11/2015 | 
-| Produção da Apresentação dos Resultados | Tiago | 27/10/2015 | 02/11/2015 | 
-| Avaliação dos Resultados | Todos | 27/10/2015 | 02/11/2015 | 
-| Apresentação do Incremento do Software | Todos | 27/10/2015 | 02/11/2015 | 
+| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 17/11/2015 | 23/11/2015 | 
+| Criar Casos de Teste | Iago | 17/11/2015 | 23/11/2015 | 
+| Escrever Casos de Uso | Jonathan |  17/11/2015 | 23/11/2015 | 
+| Finalizar a Cotação | Todos |  17/11/2015 | 23/11/2015 | 
+| Planejamento da Iteração | Iago |  17/11/2015 | 23/11/2015 | 
+| Gerenciar Iteração | Tiago | 17/11/2015 | 23/11/2015 | 
+| Produção da Apresentação dos Resultados | Tiago | 17/11/2015 | 23/11/2015 | 
+| Avaliação dos Resultados | Todos | 17/11/2015 | 23/11/2015 | 
+| Apresentação do Incremento do Software | Todos | 17/11/2015 | 23/11/2015 |  
 
 ***
 
@@ -70,9 +70,10 @@ O plano de Finanças foi descrito no [Plano de Desenvolvimento de Software](http
 ***
 
 ## 4. Casos de Uso
-Na Iteração 11: Construção serão desenvolvidos alguns casos de uso do projeto, dentre eles:
+Na Iteração 11: Construção serão desenvolvidos algumas atividades do projeto, dentre eles:
 
-> UC [Encerrar Fornecimento de Produtos](https://github.com/BMGWA/SisCot/wiki/Encerrar-Solicita%C3%A7%C3%A3o-de-Produtos) <br>
+> Implantação da aplicação na rede local do cliente
+> Implantação de email no domínio sistemacot.com.br
 
 ***
 
