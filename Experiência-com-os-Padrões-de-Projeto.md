@@ -87,3 +87,5 @@ Pode-se ver que foi criada uma classe de Invenção Pura: Login, que também é 
 O código dessa classe pode ser visto a seguir:
 
 ![](http://sistemacot.com.br/codigoinvencao.png)
+
+Como pode ser visto no código, este apresenta todos os updates de atributos de um fornecedor específico.
