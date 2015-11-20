@@ -31,6 +31,7 @@ Solicitação fechada e relatórios da mesma disponíveis.
 #### 5.1 Fluxo Principal
 1. O gerente solicita a opção de encerrar solicitação
 2. O sistema encerra a solicitação e disponibiliza os relatórios para o gerente e fornecedor.
+
 #### 5.2 Fluxo Alternativo
 Não se aplica
 
