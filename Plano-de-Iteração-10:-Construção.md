@@ -1,9 +1,9 @@
 ### Histórico de Atualização
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| 26/10/2015 | 1.0 | Criação do Documento | Tiago |
-| 26/10/2015 | 1.1 | Planejamento da Iteração | Tiago |
-| 28/10/2015 | 1.2 | Adaptação do Planejamento da Iteração | Tiago |
+| 20/11/2015 | 1.0 | Criação do Documento | Tiago |
+| 20/11/2015 | 1.1 | Planejamento da Iteração | Tiago |
+| 20/11/2015 | 1.2 | Adaptação do Planejamento da Iteração | Tiago |
 
 ## 1. Introdução
 Plano de Iteração 10 para apresentar as etapas em ordem cronológica do desenvolvimento do projeto SisCot na fase de Construção.
@@ -43,15 +43,15 @@ A seguinte tabela apresenta as atividades executadas ao longo da Interação 5: 
 
 | Atividade | Responsável | Início | Término |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Criar Casos de Teste | Iago | 27/10/2015 | 02/11/2015 | 
-| Escrever Casos de Uso | Jonathan | 27/10/2015 | 02/11/2015 | 
-| Finalizar a Cotação | Todos | 27/10/2015 | 02/11/2015 | 
-| Planejamento da Iteração | Iago | 27/10/2015 | 02/11/2015 | 
-| Gerenciar Iteração | Tiago | 27/10/2015 | 02/11/2015 | 
-| Produção da Apresentação dos Resultados | Tiago | 27/10/2015 | 02/11/2015 | 
-| Avaliação dos Resultados | Todos | 27/10/2015 | 02/11/2015 | 
-| Apresentação do Incremento do Software | Todos | 27/10/2015 | 02/11/2015 | 
+| Apresentar a possibilidade de encerramento da Cotação | Jonathan | 10/11/2015 | 16/11/2015 | 
+| Criar Casos de Teste | Iago | 10/11/2015 | 16/11/2015 |  
+| Escrever Casos de Uso | Jonathan | 10/11/2015 | 16/11/2015 | 
+| Executar Notificação das Cotações | Todos | 10/11/2015 | 16/11/2015 | 
+| Planejamento da Iteração | Iago | 10/11/2015 | 16/11/2015 | 
+| Gerenciar Iteração | Tiago | 10/11/2015 | 16/11/2015 | 
+| Produção da Apresentação dos Resultados | Tiago | 10/11/2015 | 16/11/2015 | 
+| Avaliação dos Resultados | Todos | 10/11/2015 | 16/11/2015 | 
+| Apresentação do Incremento do Software | Todos | 10/11/2015 | 16/11/2015 | 
 
 ***
 
