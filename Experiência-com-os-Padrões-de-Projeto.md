@@ -31,9 +31,9 @@ A seguir, será detalhado sobre como esses modelos GRASP foram utilizados dentro
 No sistema SisCot foi utilizado o padrão Creator na relação entre Cotação e Relatório. Mas em quais casos podemos utilizar este padrão? O Larman responde essa pergunta trazendo este quatro pontos:
 
 * É um criador quando, entre A e B?
-* B contém A, ou agrega A de forma composta.
-* * B registra A
-** B usa A de maneira muito Próxima
-** B contém os dados iniciais de A
+    * B contém A, ou agrega A de forma composta.
+    * B registra A
+    * B usa A de maneira muito Próxima
+    * B contém os dados iniciais de A
 
 
