@@ -50,3 +50,7 @@ E para esta pergunta também traz uma resposta conceitual para a resolução des
 No momento em que esse padrão foi aplicado no projeto, podemos verificar que não há muitas dependências e o acoplamento permanece baixo. Verifique neste diagrama de classes a seguir:
 
 ![Digrama de Classes](http://sistemacot.com.br/lowcounling.png)
+
+A confirmação do baixo acoplamento entre os módulos de software foi obtida com o resultado das métricas analisadas a partir do código estático como pode ser visto na figura a seguir:
+
+![Métricas Siscot](http://sistemacot.com.br/metricaslow.png)
