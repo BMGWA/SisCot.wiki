@@ -121,4 +121,4 @@ Somos um time de Desenvilvimento de Software, estudantes da Universidade de Bras
 | Iago Rodrigues | [@Makrau](https://github.com/Makrau) | iago006@hotmail.com |
 | Jonathan Rufino | [@JonathanRufino](https://github.com/JonathanRufino) | jonathan.rufinotkd@gmail.com |
 | Tiago Assunção | [@TiagoAssuncao](https://github.com/TiagoAssuncao) | thiagoribeironiquel@hotmail.com|
-
+| SisCot | [@SisCot](https://github.com/BMGWA/SisCot) | contato@sistemacot.com.br|
