@@ -32,10 +32,12 @@ Uma cotação criada com os produtos solicitados
 1. O gerente solicita o fornecimento de Produtos.
 2. O gerente seleciona quais produtos cadastrados na base de dados ele deseja solicitar.
 3. O gerente confirma a solicitação de produtos.
+
 #### 5.2 Fluxo Alternativo
 2. a. 1. O gerente não seleciona nenhum produto.
 2. a. 2. O gerente confirma a solicitação de produtos. 
 2. a. 3. O sistema retorna que não é possível cadastrar um fornecimento com essa quantidade de produtos.
+
 #### 5.3 Fluxo de Exceção
 
 ***
