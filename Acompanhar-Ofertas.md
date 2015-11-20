@@ -30,8 +30,10 @@ Não se aplica.
 #### 5.1 Fluxo Principal
 1. O gerente seleciona uma dada cotação que está em andamento.
 2. O sistema retorna para ele o relato dos produtos que já tiveram o preço lançado até o momento. 
+
 #### 5.2 Fluxo Alternativo
 Não se aplica
+
 #### 5.3 Fluxo de Exceção
 Não se aplica
 ***
