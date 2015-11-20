@@ -117,3 +117,6 @@ O autor exemplifica este padrão da seguinte maneira em um diagrama de sequênci
 Para a modelagem, várias classes conforme o pacote de persistência foi desenhado fazendo conexão com a classe que cria uma instância única para o objeto. O diagrama pode ser visto a seguir:
 
 ![Singleton Modelagem](http://sistemacot.com.br/singletonmodelagem.png)
+
+A implementação do método único pode ser visualizada na figura a seguir:
+![Singleton Modelagem](http://sistemacot.com.br/singletonimplementacao.png)
