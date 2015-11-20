@@ -27,3 +27,6 @@
 > [Folha de Estilo](https://github.com/BMGWA/SisCot/wiki/Folha-de-Estilo)<br>
 > [Plano de Gerenciamento de Configuração](https://github.com/BMGWA/SisCot/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o)<br>
 > [Projeto de Banco de Dados](https://github.com/BMGWA/SisCot/wiki/Projeto-de-Banco-de-Dados)
+
+### Relato do contato com os padrões de projeto
+[Experiência com Padrões de Projeto GRASP e GoF](https://github.com/BMGWA/SisCot/wiki/Experiência-com-os-Padrões-de-Projeto)
