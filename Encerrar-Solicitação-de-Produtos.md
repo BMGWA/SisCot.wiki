@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | 10/09/2015 | 1.0 | Elaboração Inicial | Iago Rodrigues |
+| 20/11/2015 | 2.0 | Detalhamento do Caso de Uso | Tiago Assunção |
 
 ***
 
