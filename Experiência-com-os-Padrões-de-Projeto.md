@@ -36,4 +36,17 @@ No sistema SisCot foi utilizado o padrão Creator na relação entre Cotação e
     * B usa A de maneira muito Próxima
     * B contém os dados iniciais de A
 
+Desta forma, temos que uma cotação contém um relatório, no primeiro caso citado pelo autor.
 
+### GRASP - Low Coupling
+Da mesma maneira, quando podemos saber sobre quando existe a necessidade de aplicação de um padrão GRASP - Low Coupling? O Larman traz a questão que gera a necessidade da sua utilização.
+
+* Como reduzir o impacto de modificação?
+
+E para esta pergunta também traz uma resposta conceitual para a resolução deste problema com o padrão Low Coupling: 
+
+* Atribuir responsabilidades de modo que o acoplamento permaneça baixo.
+
+No momento em que esse padrão foi aplicado no projeto, podemos verificar que não há muitas dependências e o acoplamento permanece baixo. Verifique neste diagrama de classes a seguir:
+
+![Digrama de Classes](http://sistemacot.com.br/lowcounling.png)
