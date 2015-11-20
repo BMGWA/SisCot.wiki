@@ -69,3 +69,5 @@ O qual utilizamos a segunda representação para basear o nosso padrão de imple
 O nosso código foi sempre implementado pensando na alta coesão das classes. Dessa maneira, a fim de verificar se estávamos cumprindo com o proposto, utilizamos uma ferramenta de análise estática de código para aferir a coesão do projeto. Os resultados podem ser vistos na imagem a baixo:
 
 ![Métricas de Coesão](http://sistemacot.com.br/coesao.png)
+
+Dessa forma, podemos verificar que a métrica de coesão está alta, demonstrando a eficiência dos padrões GRASP.
