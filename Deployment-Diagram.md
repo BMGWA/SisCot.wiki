@@ -27,5 +27,14 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 
 ***
 
+# Deployment Diagram
+
+O diagrama a seguir representa a relação entre os pacotes de serviços de implantação fornecidos pelo sistema de cotações. 
 
 ![Deploy](http://sistemacot.com.br/Deployment%20Diagram0.png)
+
+Como pode ser visto, este possui um servidor, que contém a aplicação e a API fornecida pelo JAVA pra a utilização de serviços Web.
+
+A aplicação, por sua vez, utiliza uma base de dados mySQL 5.5 com as entidades: Providers, Managers, Products e Quotations.
+
+O cliente, sendo o último módulo, através do browser, pode acessar a aplicação, que por sua vez, está ligada com a base de dados.
