@@ -7,10 +7,10 @@
 | 22/11/2015 | 2.1 | Contextualização do Diagrama | Tiago |
 
 ## 1. Introdução
-Diagrama de implantação do relacionamento entre clientes que desejam acessar a aplicação SisCot provida por um servidor.
+Diagrama de relação arquitetural do relacionamento entre os pacotes de serviços da aplicação SisCot provida por um servidor.
 
 ### 1.1 Finalidade
-Tem como finalidade permitir observar e estabelecer relação entre os componentes implantados em servidores.
+Tem como finalidade permitir observar e estabelecer relação entre os componentes utilizados pela aplicação, bem como a sua divisão.
 
 ### 1.2. Definições, Acrônimos e Abreviações
 Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
@@ -22,10 +22,8 @@ Este Plano de Itereção foi escrito de acordo com as diretrizes e templates apr
 
 ### 1.4. Visão Geral
 Os pontos abordados neste documento serão os seguintes ao longo da fase de concepção:
-* Servidores
-* Clientes
-* Protocolos
-* Base de Dados
+* Arquitetura do sistema
+* Pacotes Utilizados
 
 ***
 
