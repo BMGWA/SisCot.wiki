@@ -1,31 +1,29 @@
 ### Histórico de Atualização
 | Data | Versão | Descrição | Responsável |
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
-| 09/09/2015 | 1.0 | Criação do Documento | Tiago |
-| 09/09/2015 | 1.1 | Descrição das fronteiras && Descrição dos Requisitos | Tiago |
+| 22/11/2015 | 1.0 | Criação do Documento | Tiago |
+| 22/11/2015 | 1.1 | Elaboração da Introdução | Tiago |
 
 ## 1. Introdução
-Modelo de Caso de Uso para apresentar os casos de uso elicitados no projeto SisCot na fase de concepção.
+Diagrama de implantação do relacionamento entre clientes que desejam acessar a aplicação SisCot provida por um servidor.
 
 ### 1.1 Finalidade
-Tem como finalidade permitir observar e estabelecer relação entre os casos de uso e atores do sistema, bem como delimitar suas fronteiras.
+Tem como finalidade permitir observar e estabelecer relação entre os componentes implantados em servidores.
 
-### 1.2. Escopo
-Modelo de Caso de Uso da Concepção do projeto aplica-se ao projeto SisCot, no processo de visualização dos casos de uso. Descrito pelos alunos de graduação em Engenharia de Software da Universidade de Brasília - Faculdade Gama - FGA como requisito parcial para a aprovação da disciplina de Desenho de Software.
-
-### 1.3. Definições, Acrônimos e Abreviações
+### 1.2. Definições, Acrônimos e Abreviações
 Para acessar Definições, Acrônimos e Abreviações acesse o Glossário
 
-### 1.4. Referências
+### 1.3. Referências
 Este Plano de Itereção foi escrito de acordo com as diretrizes e templates apresentados pelo RUP e estão descritos nas seguintes bibliotecas:
 * WThreex: http://www.wthreex.com/rup/
 * Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
 
-### 1.5. Visão Geral
+### 1.4. Visão Geral
 Os pontos abordados neste documento serão os seguintes ao longo da fase de concepção:
-* Atores
-* Casos de Uso
-* Fronteiras do Sistema
+* Servidores
+* Clientes
+* Protocolos
+* Base de Dados
 
 ***
 
