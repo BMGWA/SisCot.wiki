@@ -1,0 +1,1 @@
+![Deploy](http://sistemacot.com.br/Deployment%20Diagram0.png)
