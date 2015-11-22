@@ -43,9 +43,9 @@ A solicitação de cadastro do fornecedor está pendente no sistema esperando ap
 >A1.1: No passo P4 do fluxo principal, se o sistema perceber que um dos campos está vazio, ele mostra uma mensagem informando ao usuário que existe um campo vazio e que ele precisa preencher todos para efetuar o cadastro e não efetiva o mesmo.
 
 ##### A2. Usuário informou dados no formato incorreto
->A2.1: No passo P4 do fluxo principal, o sistema percebeu que em campos que permitem um tipo específico de entrada de dados, como apenas números, possuem dados de outro formato.
->A2.2: O sistema mostra uma mensagem de erro avisando ao usuário que tal campo só permite tal tipo de entrada.
->A2.3: O sistema não efetiva o cadastro e permanece na mesma página.
+>A2.1: No passo P4 do fluxo principal, o sistema percebeu que em campos que permitem um tipo específico de entrada de dados, como apenas números, possuem dados de outro formato.<br>
+>A2.2: O sistema mostra uma mensagem de erro avisando ao usuário que tal campo só permite tal tipo de entrada.<br>
+>A2.3: O sistema não efetiva o cadastro e permanece na mesma página.<br>
 
 #### 5.3 Fluxo de Exceção
 
