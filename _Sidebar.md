@@ -19,6 +19,7 @@
 > [Diagrama de Caso de Uso](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Caso-de-Uso)<br>
 > [Diagrama de Sequência](https://github.com/BMGWA/SisCot/wiki/Diagrama-de-Sequ%C3%AAncia)<br>
 > [Modelo de Domínio](https://github.com/BMGWA/SisCot/wiki/Modelo-de-Dom%C3%ADnio)<br>
+> [Deployment Diagram](https://github.com/BMGWA/SisCot/wiki/Deployment-Diagram)
 
 ### Implementação
 
