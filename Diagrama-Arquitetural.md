@@ -30,7 +30,9 @@ Os pontos abordados neste documento serão os seguintes ao longo da fase de conc
 # 2 Diagrama Arquitetural
 
 O sistema de cotações utilizou um padrão dividido em cinco camadas, sendo que cada uma é responsável por um tipo de funcionalidade.
+
 O pacote de view foi utilizado para apresentar o sistema ao usuário, este, por sua vez, está ligado com a camada de aplicação, que controla os dados vindos da persistência e do domínio.
+
 O pacote de serviço é utilizado pela aplicação para realizar cálculos, validações e funcionalidades estreitamente técnicas, que não fazem parte do domínio.
 
 ![Pacotes](http://sistemacot.com.br/diagramapacotes.png)
