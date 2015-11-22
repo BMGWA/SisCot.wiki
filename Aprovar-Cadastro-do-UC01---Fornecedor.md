@@ -39,8 +39,8 @@ As solicitações de cadastro de fornecedores irão permitir que a conta entre e
 #### 5.2 Fluxo Alternativo
 
 ##### A1. Cadastro Recusado.
->A1.1: No passo P3 do fluxo principal, caso o ator em vez de aprovar ele escolhe a opção de reprovar o cadastro.
->A1.2: O sistema informa que aquela solicitação de cadastro foi rejeitada.
+>A1.1: No passo P3 do fluxo principal, caso o ator em vez de aprovar ele escolhe a opção de reprovar o cadastro.<br>
+>A1.2: O sistema informa que aquela solicitação de cadastro foi rejeitada.<br>
 
 #### 5.3 Fluxo de Exceção
 Não se aplica.
