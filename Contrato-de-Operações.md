@@ -4,6 +4,7 @@
 | :--: | :--: | :--: | :--: |
 | 12/09/2015 | 1.0 | Elaboração Inicial | Iago Rodrigues |
 | 08/10/2015 | 1.1 | Adicionado mais contratos | Iago Rodrigues |
+| 21/11/2915 | 1.2 | Adicionado mais contratos | Iago Rodrigues |
 
 ***
 
@@ -39,3 +40,10 @@
 >**Referências Cruzadas**: Caso de Uso-> Alterar Cotação<br>
 >**Pré-Condições**: Estar logado com uma conta do tipo gerente; Uma cotação foi selecionada para ser editada.<br>
 >**Pós-Condições**: A cotação recebe uma nova lista de produtos associadas a ela. Os atributos managerName e quotationDate não podem ser alterados.<br>
+
+### Contrato de Operação 4 - Cadastrar Fornecedor
+
+>**Operação**: Cadastrar Fornecedor()<br>
+>**Referências Cruzadas**: Caso de Uso-> Cadastrar Fornecedor<br>
+>**Pré-Condições**: não se aplica.<br>
+>**Pós-Condições**: O cadastro registrado fica pendente esperando a aprovação do gerente. A conta não pode estar disponível ainda.<br>
