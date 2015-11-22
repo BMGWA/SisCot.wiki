@@ -47,3 +47,11 @@
 >**Referências Cruzadas**: Caso de Uso-> Cadastrar Fornecedor<br>
 >**Pré-Condições**: não se aplica.<br>
 >**Pós-Condições**: O cadastro registrado fica pendente esperando a aprovação do gerente. A conta não pode estar disponível ainda.<br>
+
+### Contrato de Operação 5 - Aprovar Cadastro do Fornecedor Fornecedor
+
+>**Operação**: Aprovar Cadastro do Fornecedor()<br>
+>**Referências Cruzadas**: Caso de Uso-> Aprovar Cadastro do Fornecedor<br>
+>**Pré-Condições**: Estar logado com uma conta do tipo gerente.<br>
+>**Pós-Condições**: Caso seja aprovado, aquela conta deverá estar ativa, permitindo ao usuário logar naquela conta.<br>
+Caso seja reprovada, aquela conta deverá ser apagada do banco de dados e da lista de cadasdtro pendentes.<br>
