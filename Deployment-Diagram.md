@@ -3,6 +3,8 @@
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 22/11/2015 | 1.0 | Criação do Documento | Tiago |
 | 22/11/2015 | 1.1 | Elaboração da Introdução | Tiago |
+| 22/11/2015 | 2.0 | Elaboração do Diagrama | Tiago |
+| 22/11/2015 | 2.1 | Contextualização do Diagrama | Tiago |
 
 ## 1. Introdução
 Diagrama de implantação do relacionamento entre clientes que desejam acessar a aplicação SisCot provida por um servidor.
