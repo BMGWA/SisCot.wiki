@@ -1,1 +1,1 @@
-![](https://github.com/BMGWA/SisCot/blob/artifacts/images/COT_UseCase.png?raw=true)
+![](https://github.com/BMGWA/SisCot/blob/artifacts/images/COT_UseCase.png?raw=true) hue
