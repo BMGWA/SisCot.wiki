@@ -7,7 +7,7 @@ instantly realizing where work is needed.
 The code is at https://anonscm.debian.org/cgit/pet/pet3.git/,
 database dumps can be found at http://pet.43-1.org/~pet/db/.
 
-Discussions go on the [pet-devel](https://lists.alioth.debian.org/mailman/listinfo/pet-devel)pet-devel mailing list.
+Discussions go on the [pet-devel](https://lists.alioth.debian.org/mailman/listinfo/pet-devel) mailing list.
 
 You can install PET with two ways. With vagrant or without. Choise  the way and follow the next steps to install.
 
