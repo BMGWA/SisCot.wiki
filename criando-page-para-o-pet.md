@@ -9,21 +9,21 @@ database dumps can be found at http://pet.43-1.org/~pet/db/.
 
 Discussions go on the [pet-devel](https://lists.alioth.debian.org/mailman/listinfo/pet-devel) mailing list.
 
-You can install PET with two ways. With vagrant or without. Choise  the way and follow the next steps to install.
+There are two ways to install Pet. With or without vagrant. Choose one and follow the next steps to install.
 
-## Instalation using Vagrant
+## Installation using Vagrant
 
-Vagrant is a tool for building complete development environments. With an easy-to-use workflow and focus on automation, Vagrant lowers development environment setup time, increases development/production parity, and makes the "works on my machine" excuse a relic of the past. [Reference Oficial Site](https://www.vagrantup.com/).
+Vagrant is a tool for building complete development environments. With an easy-to-use workflow and focus on automation, Vagrant lowers development environment setup time, increases development/production parity, and makes the "works on my machine" excuse a relic of the past. [Official Site Reference](https://www.vagrantup.com/).
 
-Vagrant can be install with the binary file to your operation system. All the binarys are in this page [Vagrant Download](https://www.vagrantup.com/downloads.html).
+Vagrant can be installed with the binary file in your operation system. All the binaries are in this page [Vagrant Download](https://www.vagrantup.com/downloads.html).
 
-To install the PET, it's necessary clone the repository and up vagrant:
+To install PET, it is necessary to clone the repository and start vagrant:
 
 `$ git clone https://anonscm.debian.org/cgit/pet/pet3.git/`
 
 `$ cd pet/`
 
-Now, it's necessary up vagrant and get access. Follow this commands:
+Now, it is necessary to start vagrant up and access vagrants ssh. Follow this commands:
 `$ vagrant up`
 
 `$ vagrant ssh`
@@ -31,13 +31,13 @@ Now, it's necessary up vagrant and get access. Follow this commands:
 `$ sudo su - pet`
 
 
-To start the web interface:
+To start the web interface, execute:
 
 `$ ./pet-serve`
 
-To acess the site: [http://localhost:4567/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
+To access it: [http://localhost:4567/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
 
-## Instalation without Vagrant
+## Installation without Vagrant
 ### Requirements
 Install this softwares according to your operation system:
 * postgresql-9.4
@@ -102,19 +102,19 @@ To start the web interface:
 
 `$ ./pet-serve`
 
-To acess the site: [http://localhost:8080/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
+To access it: [http://localhost:8080/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
 
 # Update Repository
-To get the packages, it's necessary update your local repository. 
+To get the packages, it is necessary to update your local repository. 
 `$ update-repository x`
 
 x is a positive integer of the repository. e.g. pass 1.
-This command will returns any packages.
+This command will return all packages.
 
 Now, update the packages with the names printed on `$ update-repository x`. Follow this command:
 
 `$ update-package packages_name`
 
-After update all packages, run:
+After updating all packages, run:
 
 `$ ./update-bts`
