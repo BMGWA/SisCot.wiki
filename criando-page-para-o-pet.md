@@ -35,7 +35,7 @@ To start the web interface:
 
 `$ ./pet-serve`
 
-To acess the site: [http://localhost:8080/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
+To acess the site: [http://localhost:4567/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
 
 ## Instalation without Vagrant
 ### Requirements
@@ -104,4 +104,17 @@ To start the web interface:
 
 To acess the site: [http://localhost:8080/pkg-perl/pet.cgi](http://localhost:8080/pkg-perl/pet.cgi)
 
-# Updata Repository
+# Update Repository
+To get the packages, it's necessary update your local repository. 
+`$ update-repository x`
+
+x is a positive integer of the repository. e.g. pass 1.
+This command will returns any packages.
+
+Now, update the packages with the names printed on `$ update-repository x`. Follow this command:
+
+`$ update-package packages_name`
+
+After update all packages, run:
+
+`$ ./update-bts`
